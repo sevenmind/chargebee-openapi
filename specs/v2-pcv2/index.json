@@ -7,9 +7,9 @@
       "url": "https://www.chargebee.com",
       "email": "support@chargebee.com"
     },
-    "version": "2026-11-26.81995167413c",
-    "x-cb-api-version": 2,
-    "x-cb-product-catalog-version": 2
+    "version": "2026-12-01.af8845fcf547",
+    "x-cb-product-catalog-version": 2,
+    "x-cb-api-version": 2
   },
   "servers": [
     {
@@ -40354,9 +40354,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40369,9 +40369,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40390,9 +40390,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40405,9 +40405,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40426,9 +40426,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40441,9 +40441,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40462,9 +40462,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40477,9 +40477,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40498,9 +40498,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40513,9 +40513,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40534,9 +40534,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40549,9 +40549,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40570,9 +40570,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40585,9 +40585,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40606,9 +40606,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40621,9 +40621,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40642,9 +40642,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40657,9 +40657,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40678,9 +40678,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40693,9 +40693,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40714,9 +40714,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40729,9 +40729,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40750,9 +40750,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40765,9 +40765,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40786,9 +40786,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40801,9 +40801,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40822,9 +40822,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40837,9 +40837,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -40858,9 +40858,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -40873,9 +40873,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41502,9 +41502,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41517,9 +41517,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41538,9 +41538,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41553,9 +41553,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41574,9 +41574,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41589,9 +41589,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41610,9 +41610,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41625,9 +41625,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41646,9 +41646,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41661,9 +41661,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41682,9 +41682,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41697,9 +41697,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41718,9 +41718,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41733,9 +41733,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41754,9 +41754,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41769,9 +41769,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41790,9 +41790,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41805,9 +41805,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41826,9 +41826,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41841,9 +41841,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41862,9 +41862,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41877,9 +41877,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41898,9 +41898,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41913,9 +41913,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -41934,9 +41934,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -41949,9 +41949,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -55792,14 +55792,14 @@
               "deprecated": false,
               "example": "old_inv_001",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -55823,14 +55823,14 @@
                   "description": "This parameter is used to identify the PRN in the system and retrieve its corresponding payment information.\n**Note**:\nTo retrieve the PRN, the API requires either the invoice ID or the payment reference number to be provided by the user. If both values are missing, an error will be returned by the API.\n",
                   "example": "001234",
                   "properties": {
-                    "is": {
-                      "type": "string",
-                      "minLength": 1,
-                      "example": null
-                    },
                     "in": {
                       "type": "string",
                       "pattern": "^\\[(.*)(,.*)*\\]$",
+                      "example": null
+                    },
+                    "is": {
+                      "type": "string",
+                      "minLength": 1,
                       "example": null
                     }
                   }
@@ -108006,14 +108006,14 @@
               "deprecated": false,
               "example": "day-pass-USD",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -125417,17 +125417,6 @@
                         "description": "The execution status of the ramp. Use this filter to export ramps in a specific status, such as `scheduled`\n, `succeeded`\n, `failed`\n, or `draft`.\n",
                         "example": "SCHEDULED",
                         "properties": {
-                          "is": {
-                            "type": "string",
-                            "description": "* `scheduled` - Status of the subscription schedule on creation. \n* `succeeded` - The execution status of the schedule if success. \n* `failed` - The execution status of the schedule if failed. \n* `draft` - Status of the subscription schedule considering as draft",
-                            "enum": [
-                              "scheduled",
-                              "succeeded",
-                              "failed",
-                              "draft"
-                            ],
-                            "example": null
-                          },
                           "in": {
                             "type": "string",
                             "description": "* `scheduled` - Status of the subscription schedule on creation. \n* `succeeded` - The execution status of the schedule if success. \n* `failed` - The execution status of the schedule if failed. \n* `draft` - Status of the subscription schedule considering as draft",
@@ -125439,6 +125428,17 @@
                             ],
                             "pattern": "^\\[(scheduled|succeeded|failed|draft)(,(scheduled|succeeded|failed|draft))*\\]$",
                             "example": null
+                          },
+                          "is": {
+                            "type": "string",
+                            "description": "* `scheduled` - Status of the subscription schedule on creation. \n* `succeeded` - The execution status of the schedule if success. \n* `failed` - The execution status of the schedule if failed. \n* `draft` - Status of the subscription schedule considering as draft",
+                            "enum": [
+                              "scheduled",
+                              "succeeded",
+                              "failed",
+                              "draft"
+                            ],
+                            "example": null
                           }
                         }
                       },
@@ -125448,14 +125448,14 @@
                         "description": "The ID of the subscription for which the ramp was created. Use this filter to export ramps that belong to specific subscriptions.\n",
                         "example": "8gsnbYfsMLds",
                         "properties": {
-                          "is": {
-                            "type": "string",
-                            "minLength": 1,
-                            "example": null
-                          },
                           "in": {
                             "type": "string",
                             "pattern": "^\\[(.*)(,.*)*\\]$",
+                            "example": null
+                          },
+                          "is": {
+                            "type": "string",
+                            "minLength": 1,
                             "example": null
                           }
                         }
@@ -126253,11 +126253,6 @@
                     "description": "optional, string filter\n\nThe unique ID of the\n[business entity](/docs/api/business_entities)\nof this `item_family`.\n[Learn more](/docs/api/using_business_entity_filters_in_product_catalog_list_apis)\nabout all the scenarios before using this filter.\n\n**Supported operators :**\nis, is_present\n\n**Example →**\n*business_entity_id\\[is_present\\] = \"true\"*\n",
                     "example": "business_entity_id",
                     "properties": {
-                      "is": {
-                        "type": "string",
-                        "minLength": 1,
-                        "example": null
-                      },
                       "is_present": {
                         "type": "string",
                         "format": "boolean",
@@ -126265,6 +126260,11 @@
                           "true",
                           "false"
                         ],
+                        "example": null
+                      },
+                      "is": {
+                        "type": "string",
+                        "minLength": 1,
                         "example": null
                       }
                     }
@@ -127926,11 +127926,6 @@
                     "description": "optional, string filter\n\nThe unique ID of the\n[business entity](/docs/api/business_entities)\nof this `price_variant`.\n[Learn more](/docs/api/using_business_entity_filters_in_product_catalog_list_apis)\nabout all the scenarios before using this filter.\n\n**Supported operators :**\nis, is_present\n\n**Example →**\n*business_entity_id\\[is_present\\] = \"true\"*\n",
                     "example": "business_entity_id",
                     "properties": {
-                      "is": {
-                        "type": "string",
-                        "minLength": 1,
-                        "example": null
-                      },
                       "is_present": {
                         "type": "string",
                         "format": "boolean",
@@ -127938,6 +127933,11 @@
                           "true",
                           "false"
                         ],
+                        "example": null
+                      },
+                      "is": {
+                        "type": "string",
+                        "minLength": 1,
                         "example": null
                       }
                     }
@@ -128438,11 +128438,6 @@
                     "description": "optional, string filter\n\nThe unique ID of the\n[business entity](/docs/api/business_entities)\nof this `item`.\n[Learn more](/docs/api/using_business_entity_filters_in_product_catalog_list_apis)\nabout all the scenarios before using this filter.\n\n**Supported operators :**\nis, is_present\n\n**Example →**\n*business_entity_id\\[is_present\\] = \"true\"*\n",
                     "example": "business_entity_id",
                     "properties": {
-                      "is": {
-                        "type": "string",
-                        "minLength": 1,
-                        "example": null
-                      },
                       "is_present": {
                         "type": "string",
                         "format": "boolean",
@@ -128450,6 +128445,11 @@
                           "true",
                           "false"
                         ],
+                        "example": null
+                      },
+                      "is": {
+                        "type": "string",
+                        "minLength": 1,
                         "example": null
                       }
                     }
@@ -131555,14 +131555,14 @@
                         "description": "The `id` of the feature this entitlement grants. For example, `user-licenses`.\n**Supported operators:** is, in\n",
                         "example": "user-licenses",
                         "properties": {
-                          "is": {
-                            "type": "string",
-                            "minLength": 1,
-                            "example": null
-                          },
                           "in": {
                             "type": "string",
                             "pattern": "^\\[(.*)(,.*)*\\]$",
+                            "example": null
+                          },
+                          "is": {
+                            "type": "string",
+                            "minLength": 1,
                             "example": null
                           }
                         }
@@ -131573,18 +131573,6 @@
                         "description": "The type of entity that holds the entitlement. Possible values are `plan`, `addon`, `charge`, `plan_price`, and `addon_price`.\n**Supported operators:** is, in\n",
                         "example": "plan_price",
                         "properties": {
-                          "is": {
-                            "type": "string",
-                            "description": "* `plan` - Plan\n* `addon` - Addon\n* `charge` - Charge\n* `plan_price` - Plan Price\n* `addon_price` - Addon Price",
-                            "enum": [
-                              "plan",
-                              "addon",
-                              "charge",
-                              "plan_price",
-                              "addon_price"
-                            ],
-                            "example": null
-                          },
                           "in": {
                             "type": "string",
                             "description": "* `plan` - Plan\n* `addon` - Addon\n* `charge` - Charge\n* `plan_price` - Plan Price\n* `addon_price` - Addon Price",
@@ -131597,6 +131585,18 @@
                             ],
                             "pattern": "^\\[(plan|addon|charge|plan_price|addon_price)(,(plan|addon|charge|plan_price|addon_price))*\\]$",
                             "example": null
+                          },
+                          "is": {
+                            "type": "string",
+                            "description": "* `plan` - Plan\n* `addon` - Addon\n* `charge` - Charge\n* `plan_price` - Plan Price\n* `addon_price` - Addon Price",
+                            "enum": [
+                              "plan",
+                              "addon",
+                              "charge",
+                              "plan_price",
+                              "addon_price"
+                            ],
+                            "example": null
                           }
                         }
                       },
@@ -131606,14 +131606,14 @@
                         "description": "The `id` of the item or item price that holds the entitlement. For example, `usd-professional-monthly`.\n**Supported operators:** is, in\n",
                         "example": "usd-professional-monthly",
                         "properties": {
-                          "is": {
-                            "type": "string",
-                            "minLength": 1,
-                            "example": null
-                          },
                           "in": {
                             "type": "string",
                             "pattern": "^\\[(.*)(,.*)*\\]$",
+                            "example": null
+                          },
+                          "is": {
+                            "type": "string",
+                            "minLength": 1,
                             "example": null
                           }
                         }
@@ -135834,14 +135834,14 @@
                     "description": "optional, string filter\n\nList of itemPrice ids for which these coupons are applicable.\n\n**Supported operators :**\nin, is\n\n**Example →**\n*applicable_item_price_ids\\[in\\] = \"day-pass-USD\"*\n",
                     "example": "day-pass-USD",
                     "properties": {
-                      "is": {
-                        "type": "string",
-                        "minLength": 1,
-                        "example": null
-                      },
                       "in": {
                         "type": "string",
                         "pattern": "^\\[(.*)(,.*)*\\]$",
+                        "example": null
+                      },
+                      "is": {
+                        "type": "string",
+                        "minLength": 1,
                         "example": null
                       }
                     }
@@ -137606,11 +137606,6 @@
                     "description": "optional, string filter\n\nThe unique ID of the\n[business entity](/docs/api/business_entities)\nof this `item_price`.\n[Learn more](/docs/api/using_business_entity_filters_in_product_catalog_list_apis)\nabout all the scenarios before using this filter.\n\n**Supported operators :**\nis, is_present\n\n**Example →**\n*business_entity_id\\[is_present\\] = \"true\"*\n",
                     "example": "business_entity_id",
                     "properties": {
-                      "is": {
-                        "type": "string",
-                        "minLength": 1,
-                        "example": null
-                      },
                       "is_present": {
                         "type": "string",
                         "format": "boolean",
@@ -137618,6 +137613,11 @@
                           "true",
                           "false"
                         ],
+                        "example": null
+                      },
+                      "is": {
+                        "type": "string",
+                        "minLength": 1,
                         "example": null
                       }
                     }
@@ -141768,11 +141768,6 @@
               "deprecated": false,
               "example": "business_entity_id",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "is_present": {
                   "type": "string",
                   "format": "boolean",
@@ -141780,6 +141775,11 @@
                     "true",
                     "false"
                   ],
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -147489,11 +147489,6 @@
               "deprecated": false,
               "example": "business_entity_id",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "is_present": {
                   "type": "string",
                   "format": "boolean",
@@ -147501,6 +147496,11 @@
                     "true",
                     "false"
                   ],
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -150071,11 +150071,6 @@
               "deprecated": false,
               "example": "business_entity_id",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "is_present": {
                   "type": "string",
                   "format": "boolean",
@@ -150083,6 +150078,11 @@
                     "true",
                     "false"
                   ],
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -153946,11 +153946,6 @@
               "deprecated": false,
               "example": "business_entity_id",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "is_present": {
                   "type": "string",
                   "format": "boolean",
@@ -153958,6 +153953,11 @@
                     "true",
                     "false"
                   ],
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -159280,11 +159280,6 @@
               "deprecated": false,
               "example": "business_entity_id",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "is_present": {
                   "type": "string",
                   "format": "boolean",
@@ -159292,6 +159287,11 @@
                     "true",
                     "false"
                   ],
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -163788,15 +163788,6 @@
               "deprecated": false,
               "example": "active",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "description": "* `active` - The credit unit is active.\n* `archived` - The credit unit is archived; it can be reactivated.",
-                  "enum": [
-                    "active",
-                    "archived"
-                  ],
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "description": "* `active` - The credit unit is active.\n* `archived` - The credit unit is archived; it can be reactivated.",
@@ -163805,6 +163796,15 @@
                     "archived"
                   ],
                   "pattern": "^\\[(active|archived)(,(active|archived))*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "description": "* `active` - The credit unit is active.\n* `archived` - The credit unit is archived; it can be reactivated.",
+                  "enum": [
+                    "active",
+                    "archived"
+                  ],
                   "example": null
                 }
               }
@@ -163823,14 +163823,14 @@
               "deprecated": false,
               "example": "ai-tokens",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -167556,14 +167556,14 @@
               "deprecated": false,
               "example": "user-licenses",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -167582,18 +167582,6 @@
               "deprecated": false,
               "example": "plan_price",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "description": "* `plan` - Plan\n* `addon` - Addon\n* `charge` - Charge\n* `plan_price` - Plan Price\n* `addon_price` - Addon Price",
-                  "enum": [
-                    "plan",
-                    "addon",
-                    "charge",
-                    "plan_price",
-                    "addon_price"
-                  ],
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "description": "* `plan` - Plan\n* `addon` - Addon\n* `charge` - Charge\n* `plan_price` - Plan Price\n* `addon_price` - Addon Price",
@@ -167605,6 +167593,18 @@
                     "addon_price"
                   ],
                   "pattern": "^\\[(plan|addon|charge|plan_price|addon_price)(,(plan|addon|charge|plan_price|addon_price))*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "description": "* `plan` - Plan\n* `addon` - Addon\n* `charge` - Charge\n* `plan_price` - Plan Price\n* `addon_price` - Addon Price",
+                  "enum": [
+                    "plan",
+                    "addon",
+                    "charge",
+                    "plan_price",
+                    "addon_price"
+                  ],
                   "example": null
                 }
               }
@@ -167623,14 +167623,14 @@
               "deprecated": false,
               "example": "usd-professional-monthly",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -177737,18 +177737,6 @@
               "deprecated": false,
               "example": "subscription_reactivation",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions",
-                  "enum": [
-                    "unbilled_charges",
-                    "update_subscriptions",
-                    "backdating_subscriptions_and_invoices",
-                    "subscription_reactivation",
-                    "trial_end_actions"
-                  ],
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions",
@@ -177760,6 +177748,18 @@
                     "trial_end_actions"
                   ],
                   "pattern": "^\\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions))*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions",
+                  "enum": [
+                    "unbilled_charges",
+                    "update_subscriptions",
+                    "backdating_subscriptions_and_invoices",
+                    "subscription_reactivation",
+                    "trial_end_actions"
+                  ],
                   "example": null
                 }
               }
@@ -178380,18 +178380,6 @@
               "deprecated": false,
               "example": "subscription_reactivation",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions",
-                  "enum": [
-                    "unbilled_charges",
-                    "update_subscriptions",
-                    "backdating_subscriptions_and_invoices",
-                    "subscription_reactivation",
-                    "trial_end_actions"
-                  ],
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions",
@@ -178403,6 +178391,18 @@
                     "trial_end_actions"
                   ],
                   "pattern": "^\\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions))*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions",
+                  "enum": [
+                    "unbilled_charges",
+                    "update_subscriptions",
+                    "backdating_subscriptions_and_invoices",
+                    "subscription_reactivation",
+                    "trial_end_actions"
+                  ],
                   "example": null
                 }
               }
@@ -181708,17 +181708,6 @@
               "deprecated": false,
               "example": "SCHEDULED",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "description": "* `scheduled` - Status of the subscription schedule on creation. \n* `succeeded` - The execution status of the schedule if success. \n* `failed` - The execution status of the schedule if failed. \n* `draft` - Status of the subscription schedule considering as draft",
-                  "enum": [
-                    "scheduled",
-                    "succeeded",
-                    "failed",
-                    "draft"
-                  ],
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "description": "* `scheduled` - Status of the subscription schedule on creation. \n* `succeeded` - The execution status of the schedule if success. \n* `failed` - The execution status of the schedule if failed. \n* `draft` - Status of the subscription schedule considering as draft",
@@ -181729,6 +181718,17 @@
                     "draft"
                   ],
                   "pattern": "^\\[(scheduled|succeeded|failed|draft)(,(scheduled|succeeded|failed|draft))*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "description": "* `scheduled` - Status of the subscription schedule on creation. \n* `succeeded` - The execution status of the schedule if success. \n* `failed` - The execution status of the schedule if failed. \n* `draft` - Status of the subscription schedule considering as draft",
+                  "enum": [
+                    "scheduled",
+                    "succeeded",
+                    "failed",
+                    "draft"
+                  ],
                   "example": null
                 }
               }
@@ -181747,14 +181747,14 @@
               "deprecated": false,
               "example": "8gsnbYfsMLds",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -193166,7 +193166,7 @@
                   "pattern": "^\\d{10}$",
                   "example": null
                 },
-                "before": {
+                "on": {
                   "type": "string",
                   "format": "unix-time",
                   "pattern": "^\\d{10}$",
@@ -193177,7 +193177,7 @@
                   "pattern": "^\\[\\d{10},\\d{10}\\]$",
                   "example": null
                 },
-                "on": {
+                "before": {
                   "type": "string",
                   "format": "unix-time",
                   "pattern": "^\\d{10}$",
@@ -193205,7 +193205,7 @@
                   "pattern": "^\\d{10}$",
                   "example": null
                 },
-                "before": {
+                "on": {
                   "type": "string",
                   "format": "unix-time",
                   "pattern": "^\\d{10}$",
@@ -193216,7 +193216,7 @@
                   "pattern": "^\\[\\d{10},\\d{10}\\]$",
                   "example": null
                 },
-                "on": {
+                "before": {
                   "type": "string",
                   "format": "unix-time",
                   "pattern": "^\\d{10}$",
@@ -199295,14 +199295,14 @@
               "deprecated": false,
               "example": "HmaT0avT2mtbTL3mR",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -199321,14 +199321,14 @@
               "deprecated": false,
               "example": "einvoice_ref_123",
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -210128,9 +210128,9 @@
               "deprecated": false,
               "example": "us-east",
               "properties": {
-                "is": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
                 "in": {
@@ -210143,9 +210143,9 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "is": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 }
               }
@@ -216999,14 +216999,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
                   "example": null
                 }
               },
@@ -219605,23 +219605,6 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
-                  "type": "string",
-                  "description": "* `allocation` - Allocation Operation\n* `capture` - Capture Operation\n* `authorize` - Authorization Operation\n* `release_authorization` - Release Authorization Operation\n* `capture_authorization` - Capture Authorization Operation\n* `expiry` - Expiry Operation\n* `void` - Void Operation\n* `rollover` - Rollover Operation\n* `adjustment` - Overdraft Adjustment Operation\n* `overdraft_settlement` - Settle Overdraft Amount Operation",
-                  "enum": [
-                    "allocation",
-                    "capture",
-                    "authorize",
-                    "release_authorization",
-                    "capture_authorization",
-                    "expiry",
-                    "void",
-                    "rollover",
-                    "adjustment",
-                    "overdraft_settlement"
-                  ],
-                  "example": null
-                },
                 "in": {
                   "type": "string",
                   "description": "* `allocation` - Allocation Operation\n* `capture` - Capture Operation\n* `authorize` - Authorization Operation\n* `release_authorization` - Release Authorization Operation\n* `capture_authorization` - Capture Authorization Operation\n* `expiry` - Expiry Operation\n* `void` - Void Operation\n* `rollover` - Rollover Operation\n* `adjustment` - Overdraft Adjustment Operation\n* `overdraft_settlement` - Settle Overdraft Amount Operation",
@@ -219638,6 +219621,23 @@
                     "overdraft_settlement"
                   ],
                   "pattern": "^\\[(allocation|capture|authorize|release_authorization|capture_authorization|expiry|void|rollover|adjustment|overdraft_settlement)(,(allocation|capture|authorize|release_authorization|capture_authorization|expiry|void|rollover|adjustment|overdraft_settlement))*\\]$",
+                  "example": null
+                },
+                "is": {
+                  "type": "string",
+                  "description": "* `allocation` - Allocation Operation\n* `capture` - Capture Operation\n* `authorize` - Authorization Operation\n* `release_authorization` - Release Authorization Operation\n* `capture_authorization` - Capture Authorization Operation\n* `expiry` - Expiry Operation\n* `void` - Void Operation\n* `rollover` - Rollover Operation\n* `adjustment` - Overdraft Adjustment Operation\n* `overdraft_settlement` - Settle Overdraft Amount Operation",
+                  "enum": [
+                    "allocation",
+                    "capture",
+                    "authorize",
+                    "release_authorization",
+                    "capture_authorization",
+                    "expiry",
+                    "void",
+                    "rollover",
+                    "adjustment",
+                    "overdraft_settlement"
+                  ],
                   "example": null
                 }
               },
@@ -227585,10 +227585,10 @@
             "maxLength": 100,
             "example": null
           },
-          "author_name": {
+          "content": {
             "type": "string",
             "deprecated": false,
-            "maxLength": 150,
+            "maxLength": 65000,
             "example": null
           },
           "confidence_level": {
@@ -227602,15 +227602,15 @@
             ],
             "example": null
           },
+          "author_name": {
+            "type": "string",
+            "deprecated": false,
+            "maxLength": 150,
+            "example": null
+          },
           "created_at": {
             "type": "integer",
             "format": "unix-time",
-            "deprecated": false,
-            "example": null
-          },
-          "content": {
-            "type": "object",
-            "additionalProperties": true,
             "deprecated": false,
             "example": null
           }
@@ -237280,55 +237280,6 @@
         ],
         "example": null
       },
-      "DraftEstimate": {
-        "type": "object",
-        "properties": {
-          "status": {
-            "type": "string",
-            "deprecated": false,
-            "enum": [
-              "success",
-              "failed"
-            ],
-            "example": null
-          },
-          "http_status": {
-            "type": "integer",
-            "format": "int32",
-            "deprecated": false,
-            "example": null
-          },
-          "created_at": {
-            "type": "integer",
-            "format": "unix-time",
-            "deprecated": false,
-            "example": null
-          },
-          "result": {
-            "type": "object",
-            "additionalProperties": true,
-            "deprecated": false,
-            "example": null
-          },
-          "error_detail": {
-            "type": "object",
-            "additionalProperties": true,
-            "deprecated": false,
-            "example": null
-          },
-          "revision_version": {
-            "type": "integer",
-            "format": "unix-time",
-            "deprecated": false,
-            "example": null
-          }
-        },
-        "required": [
-          "created_at",
-          "status"
-        ],
-        "example": null
-      },
       "DraftRequest": {
         "type": "object",
         "properties": {
@@ -237350,10 +237301,19 @@
             "maxLength": 500,
             "example": null
           },
-          "operation_id": {
+          "reference_id": {
             "type": "string",
             "deprecated": false,
             "maxLength": 255,
+            "example": null
+          },
+          "type": {
+            "type": "string",
+            "deprecated": false,
+            "enum": [
+              "chargebee_api",
+              "tool"
+            ],
             "example": null
           },
           "status": {
@@ -237374,12 +237334,6 @@
           "created_at": {
             "type": "integer",
             "format": "unix-time",
-            "deprecated": false,
-            "example": null
-          },
-          "resource_version": {
-            "type": "integer",
-            "format": "int64",
             "deprecated": false,
             "example": null
           },
@@ -237503,12 +237457,6 @@
                   "additionalProperties": true,
                   "deprecated": false,
                   "example": null
-                },
-                "revision_version": {
-                  "type": "integer",
-                  "format": "unix-time",
-                  "deprecated": false,
-                  "example": null
                 }
               },
               "required": [
@@ -237523,8 +237471,9 @@
         "required": [
           "created_at",
           "id",
-          "operation_id",
+          "reference_id",
           "status",
+          "type",
           "updated_at"
         ],
         "example": null
@@ -244497,12 +244446,6 @@
           "error_detail": {
             "type": "object",
             "additionalProperties": true,
-            "deprecated": false,
-            "example": null
-          },
-          "revision_version": {
-            "type": "integer",
-            "format": "unix-time",
             "deprecated": false,
             "example": null
           }
@@ -264378,7 +264321,7 @@
           "network_transaction_reference": {
             "type": "object",
             "deprecated": false,
-            "description": "The original network transaction identifier stored on this payment source. Returned for card-based payment methods, such as cards, Apple Pay, and Google Pay. Chargebee sends it on merchant-initiated (MIT) payment requests when the gateway requires it. Some gateways manage the stored-credential chain internally, so not every MIT payment needs this value from Chargebee. Contains `original_network_transaction_id`. Omitted when none is stored.\n",
+            "description": "The original network transaction identifiers stored on this payment source. Returned for card-based payment methods, such as cards, Apple Pay, and Google Pay. Chargebee sends the network transaction identifier on merchant-initiated (MIT) payment requests when the gateway requires it, and sends the Mastercard Transaction Link ID only for gateways where this is enabled for your site. Some gateways manage the stored-credential chain internally, so not every MIT payment needs these values from Chargebee. Contains `original_network_transaction_id` and, for Mastercard cards, `original_mastercard_transaction_link_id`. Omitted when neither is stored.\n",
             "properties": {
               "original_network_transaction_id": {
                 "type": "string",
@@ -264390,6 +264333,7 @@
               "original_mastercard_transaction_link_id": {
                 "type": "string",
                 "deprecated": false,
+                "description": "The Mastercard Transaction Link ID (TLID) returned for the original customer-initiated transaction that established this stored-credential chain. Chargebee can send it on subsequent merchant-initiated (MIT) transactions to link them on the Mastercard network, for gateways where this is enabled. Stored only when the gateway returns a TLID, which happens for Mastercard cards; omitted when not stored.\n",
                 "maxLength": 100,
                 "example": null
               }
@@ -282538,7 +282482,7 @@
           "entity_id": {
             "type": "string",
             "deprecated": false,
-            "maxLength": 255,
+            "maxLength": 100,
             "example": null
           },
           "label": {
@@ -285055,6 +284999,7 @@
               "mastercard_transaction_link_id": {
                 "type": "string",
                 "deprecated": false,
+                "description": "The Mastercard Transaction Link ID (TLID) returned by the card network or gateway for this transaction. Returned only when the gateway provides a TLID, which happens for Mastercard transactions; omitted otherwise.\n",
                 "maxLength": 100,
                 "example": null
               },
@@ -288268,20 +288213,6 @@
           }
         }
       },
-      "draft-request-id": {
-        "name": "draft-request-id",
-        "in": "path",
-        "required": true,
-        "style": "simple",
-        "explode": false,
-        "schema": {
-          "type": "string",
-          "x-cb-references": {
-            "resource": "draft_request",
-            "attribute": "id"
-          }
-        }
-      },
       "task-dependency-id": {
         "name": "task-dependency-id",
         "in": "path",
@@ -289317,6 +289248,20 @@
         "schema": {
           "type": "string",
           "example": null
+        }
+      },
+      "desk-draft-request-id": {
+        "name": "desk-draft-request-id",
+        "in": "path",
+        "required": true,
+        "style": "simple",
+        "explode": false,
+        "schema": {
+          "type": "string",
+          "x-cb-references": {
+            "resource": "draft_request",
+            "attribute": "id"
+          }
         }
       },
       "collections-reminder-sequence-id": {
