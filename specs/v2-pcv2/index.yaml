@@ -5,7 +5,7 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-02.5e2ab8ed7138
+  version: 2026-12-03.9c3f8746eb62
   x-cb-product-catalog-version: 2
   x-cb-api-version: 2
 servers:
@@ -37568,10 +37568,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37583,6 +37579,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway
@@ -37604,10 +37604,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37619,6 +37615,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: status_code
@@ -37640,10 +37640,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37655,6 +37651,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: method
@@ -37676,10 +37676,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37691,6 +37687,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: url
@@ -37712,10 +37712,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37727,6 +37723,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: customer_handle
@@ -37748,10 +37748,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37763,6 +37759,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: invoice_handle
@@ -37784,10 +37784,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37799,6 +37795,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: transaction_handle
@@ -37820,10 +37820,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37835,6 +37831,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_method_handle
@@ -37856,10 +37856,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37871,6 +37867,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway_credential_handle
@@ -37892,10 +37892,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37907,6 +37903,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_attempt_handle
@@ -37928,10 +37928,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37943,6 +37939,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_intent_handle
@@ -37964,10 +37964,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -37979,6 +37975,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: operation_name
@@ -38000,10 +38000,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38015,6 +38011,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: operation_type
@@ -38036,10 +38036,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38051,6 +38047,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: source
@@ -38072,10 +38072,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38087,6 +38083,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: invocation_time
@@ -38597,10 +38597,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38612,6 +38608,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway
@@ -38633,10 +38633,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38648,6 +38644,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: status_code
@@ -38669,10 +38669,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38684,6 +38680,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: method
@@ -38705,10 +38705,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38720,6 +38716,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: url
@@ -38741,10 +38741,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38756,6 +38752,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: id_at_gateway
@@ -38777,10 +38777,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38792,6 +38788,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: customer_handle
@@ -38813,10 +38813,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38828,6 +38824,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: invoice_handle
@@ -38849,10 +38849,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38864,6 +38860,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: transaction_handle
@@ -38885,10 +38885,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38900,6 +38896,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_method_handle
@@ -38921,10 +38921,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38936,6 +38932,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway_credential_handle
@@ -38957,10 +38957,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38972,6 +38968,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_attempt_handle
@@ -38993,10 +38993,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39008,6 +39004,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_intent_handle
@@ -39029,10 +39029,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39044,6 +39040,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: received_at
@@ -117472,16 +117472,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -118896,16 +118896,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -119316,16 +119316,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -127908,16 +127908,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -131645,16 +131645,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -136356,16 +136356,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -138591,16 +138591,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -142029,16 +142029,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -146760,16 +146760,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -175051,7 +175051,11 @@ paths:
             deprecated: false
             example: "1777556762"
             properties:
-              after:
+              between:
+                type: string
+                pattern: ^\[\d{10},\d{10}\]$
+                example: null
+              before:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -175061,11 +175065,7 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              between:
-                type: string
-                pattern: ^\[\d{10},\d{10}\]$
-                example: null
-              before:
+              after:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -175091,7 +175091,11 @@ paths:
             deprecated: false
             example: "1777556271"
             properties:
-              after:
+              between:
+                type: string
+                pattern: ^\[\d{10},\d{10}\]$
+                example: null
+              before:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -175101,11 +175105,7 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              between:
-                type: string
-                pattern: ^\[\d{10},\d{10}\]$
-                example: null
-              before:
+              after:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -188575,10 +188575,6 @@ paths:
             deprecated: false
             example: us-east
             properties:
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -188590,6 +188586,10 @@ paths:
               is:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
       responses:
         "200":
@@ -225128,7 +225128,7 @@ components:
         entity_id:
           type: string
           deprecated: false
-          maxLength: 50
+          maxLength: 100
           example: null
         entity_type:
           type: string
@@ -225212,7 +225212,7 @@ components:
         entity_id:
           type: string
           deprecated: false
-          maxLength: 50
+          maxLength: 100
           example: null
         entity_type:
           type: string
@@ -225365,7 +225365,7 @@ components:
         entity_id:
           type: string
           deprecated: false
-          maxLength: 50
+          maxLength: 100
           example: null
         entity_type:
           type: string
@@ -260209,7 +260209,7 @@ components:
         entity_id:
           type: string
           deprecated: false
-          maxLength: 50
+          maxLength: 100
           example: null
         entity_type:
           type: string
@@ -260224,7 +260224,7 @@ components:
         item_price_id:
           type: string
           deprecated: false
-          maxLength: 50
+          maxLength: 100
           example: null
         subscription_item_quantity:
           type: integer
