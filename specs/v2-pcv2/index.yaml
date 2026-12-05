@@ -5,7 +5,7 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-03.9c3f8746eb62
+  version: 2026-12-04.a89538051d8d
   x-cb-product-catalog-version: 2
   x-cb-api-version: 2
 servers:
@@ -165719,6 +165719,15 @@ paths:
                       example: null
                     description:
                       type: array
+                      description: |
+                        A description for this manual discount that applies only to this ramp. When set, it is shown on customer-facing [invoices](/docs/api/invoices) instead of the auto-generated [invoice_name](/docs/api/ramps/ramp-object#discounts_to_add_invoice_name), such as `10% off`, once the ramp is applied. When not set, the auto-generated `invoice_name` is used.  
+                        **Prerequisites**
+
+                        * Manual discount descriptions are enabled for the site. Contact Chargebee [support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable it.  
+                        **Constraints**
+
+                        * Maximum length is 100 characters. An empty value is not allowed when this parameter is sent.
+                        * If manual discount descriptions are not enabled for the site, the API rejects the request when this parameter is provided.
                       items:
                         type: string
                         deprecated: false
@@ -167233,6 +167242,15 @@ paths:
                       example: null
                     description:
                       type: array
+                      description: |
+                        A description for this manual discount that applies only to this ramp. When set, it is shown on customer-facing [invoices](/docs/api/invoices) instead of the auto-generated [invoice_name](/docs/api/ramps/ramp-object#discounts_to_add_invoice_name), such as `10% off`, once the ramp is applied. When not set, the auto-generated `invoice_name` is used.  
+                        **Prerequisites**
+
+                        * Manual discount descriptions are enabled for the site. Contact Chargebee [support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable it.  
+                        **Constraints**
+
+                        * Maximum length is 100 characters. An empty value is not allowed when this parameter is sent.
+                        * If manual discount descriptions are not enabled for the site, the API rejects the request when this parameter is provided.
                       items:
                         type: string
                         deprecated: false
@@ -252685,11 +252703,17 @@ components:
                   of the discount. For example, it can be `10% off`
                   or `10$ off`
                   .
+
+                  When a `description` is set for the discount, invoices show the description instead, and this attribute continues to return the auto-generated name.
                 maxLength: 100
                 example: null
               description:
                 type: string
                 deprecated: false
+                description: |
+                  The description set for this discount. It is shown on customer-facing [invoices](/docs/api/invoices) instead of the auto-generated label once the ramp is applied. When a description is set, `invoice_name` continues to return the auto-generated label, such as `10% off`.
+
+                  This attribute is returned only when a description has been set for the discount and the feature is enabled for the site.
                 maxLength: 100
                 example: null
               type:
