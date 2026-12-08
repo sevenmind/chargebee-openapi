@@ -7,7 +7,7 @@
       "url": "https://www.chargebee.com",
       "email": "support@chargebee.com"
     },
-    "version": "2026-12-04.a89538051d8d",
+    "version": "2026-12-07.8712d7723686",
     "x-cb-product-catalog-version": 1,
     "x-cb-api-version": 2
   },
@@ -41426,6 +41426,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41434,11 +41439,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41462,6 +41462,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41470,11 +41475,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41498,6 +41498,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41506,11 +41511,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41534,6 +41534,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41542,11 +41547,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41570,6 +41570,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41578,11 +41583,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41606,6 +41606,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41614,11 +41619,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41642,6 +41642,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41650,11 +41655,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41678,6 +41678,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41686,11 +41691,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41714,6 +41714,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41722,11 +41727,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41750,6 +41750,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41758,11 +41763,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41786,6 +41786,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41794,11 +41799,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41822,6 +41822,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41830,11 +41835,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41858,6 +41858,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41866,11 +41871,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41894,6 +41894,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41902,11 +41907,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41930,6 +41930,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -41938,11 +41943,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42542,6 +42542,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42550,11 +42555,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42578,6 +42578,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42586,11 +42591,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42614,6 +42614,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42622,11 +42627,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42650,6 +42650,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42658,11 +42663,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42686,6 +42686,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42694,11 +42699,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42722,6 +42722,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42730,11 +42735,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42758,6 +42758,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42766,11 +42771,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42794,6 +42794,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42802,11 +42807,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42830,6 +42830,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42838,11 +42843,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42866,6 +42866,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42874,11 +42879,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42902,6 +42902,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42910,11 +42915,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42938,6 +42938,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42946,11 +42951,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -42974,6 +42974,11 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "is_not": {
                   "type": "string",
                   "minLength": 1,
@@ -42982,11 +42987,6 @@
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -56299,14 +56299,14 @@
               "deprecated": false,
               "example": "old_inv_001",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
@@ -56330,14 +56330,14 @@
                   "description": "This parameter is used to identify the PRN in the system and retrieve its corresponding payment information.\n**Note**:\nTo retrieve the PRN, the API requires either the invoice ID or the payment reference number to be provided by the user. If both values are missing, an error will be returned by the API.\n",
                   "example": "001234",
                   "properties": {
-                    "in": {
-                      "type": "string",
-                      "pattern": "^\\[(.*)(,.*)*\\]$",
-                      "example": null
-                    },
                     "is": {
                       "type": "string",
                       "minLength": 1,
+                      "example": null
+                    },
+                    "in": {
+                      "type": "string",
+                      "pattern": "^\\[(.*)(,.*)*\\]$",
                       "example": null
                     }
                   }
@@ -108259,14 +108259,14 @@
               "deprecated": false,
               "example": "day-pass-USD",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
@@ -128798,14 +128798,14 @@
                     "description": "List of itemPrice ids for which these coupons are applicable.\n",
                     "example": "day-pass-USD",
                     "properties": {
-                      "in": {
-                        "type": "string",
-                        "pattern": "^\\[(.*)(,.*)*\\]$",
-                        "example": null
-                      },
                       "is": {
                         "type": "string",
                         "minLength": 1,
+                        "example": null
+                      },
+                      "in": {
+                        "type": "string",
+                        "pattern": "^\\[(.*)(,.*)*\\]$",
                         "example": null
                       }
                     }
@@ -147876,14 +147876,14 @@
               "deprecated": false,
               "example": "HmaT0avT2mtbTL3mR",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
@@ -147902,14 +147902,14 @@
               "deprecated": false,
               "example": "einvoice_ref_123",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
@@ -159733,6 +159733,13 @@
         "additionalProperties": true,
         "description": "A [Credit Note](https://www.chargebee.com/docs/1.0/credit-notes.html) is a document that specifies the money owed by a business to its customer. The seller usually issues a Credit Note for the same or lower amount than the invoice, and then repays the money to the customer or set it off against other 'due' invoices.\n\n### Credit Note Types\n\nCredit notes in Chargebee are categorized into three types:\n1. `adjustment`: Adjustment credit notes are used to adjust the amount of an existing invoice in the `payment_due` or `not_paid` [status](/docs/api/v2/pcv-1/invoices/invoice-object#status). Use this type of credit note to reduce the invoice amount, typically as a discount to the customer.\n\nAdjustment credit notes are automatically created in the following cases:\n\n* When an invoice is written off.\n* When a subscription is modified with proration enabled, and the invoice for the current term is in the `payment_due` or `not_paid` [status](/docs/api/v2/pcv-1/invoices/invoice-object#status). 2. `refundable`: Refundable credit notes allow you to return a certain amount to the customer. These credits can be:\n* Retained for automatic application on future invoices.\n* Applied to existing unpaid invoices.\n* Refunded to the customer. Refundable credit notes are automatically created in the following cases:\n* When an invoice is refunded.\n* When a subscription is changed or canceled with proration enabled, the invoice for the current term is in the `paid` [status](/docs/api/v2/pcv-1/invoices/invoice-object#status). Refundable credits are applied to future invoices or can be refunded to the original payment method. 3. `store`: Store credit notes are created for `paid` or `partially_paid` invoice [status](/docs/api/v2/pcv-1/invoices/invoice-object#status) during subscription changes, such as upgrades, downgrades, or cancellations. Key characteristics of store credits:\n* No tax component is included at the time of creation.\n* A credit note document is generated, similar to refundable credits.\n* Store credits are applied before tax calculations on future invoices.\n\n**Note:**\nIf you have enabled *consolidated invoicing*\n, to know the subscriptions attached with a credit note you have to refer [line_item's](/docs/api/v2/pcv-1/credit_notes/credit_note-object#line_items)\n*subscription_id*\n. The credit note's *subscription_id*\nshould **not**\nbe used (which will be *null*\nif the credit note has lines from multiple subscriptions).\n",
         "properties": {
+          "brand_id": {
+            "type": "string",
+            "deprecated": false,
+            "description": "The unique ID of the [brand](/docs/api/brands) this credit note belongs to. This is always the same as the brand of the invoice referenced by `reference_invoice_id`. It cannot be set independently.\n",
+            "maxLength": 50,
+            "example": null
+          },
           "id": {
             "type": "string",
             "deprecated": false,
@@ -160024,13 +160031,6 @@
             "type": "string",
             "deprecated": false,
             "description": "The ID of the business entity created for the site. For Product Catalog 1.0, all the site data is tied to this business entity.  \n**Note**\n\n[Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.\n",
-            "maxLength": 50,
-            "example": null
-          },
-          "brand_id": {
-            "type": "string",
-            "deprecated": false,
-            "description": "The unique ID of the [brand](/docs/api/brands) this credit note belongs to. This is always the same as the brand of the invoice referenced by `reference_invoice_id`. It cannot be set independently.\n",
             "maxLength": 50,
             "example": null
           },
@@ -163285,6 +163285,13 @@
         "additionalProperties": true,
         "description": "Represents a customer, which can be an individual or organization that subscribes to your products or services. The customer resource associates with [subscriptions](/docs/api/v2/pcv-1/subscriptions/subscription-object), [card information](/docs/api/v2/pcv-1/cards/card-object), and billing addresses. The customer details include their ID, name, contact information, and any custom attributes you'd like to associate with them.  \n**Breaking Change**:\n\n* [**Sites**](https://www.chargebee.com/docs/1.0/sites-intro.html)\\*\\* created before March 1, 2014\\*\\*: [updating the card](/docs/api/v2/pcv-1/cards/update-card-for-a-customer) deletes the customer's `billing_address` and `vat_number` and replaces them with values from the request.\n* **Sites created on or after March 1, 2014** : updating the card doesn't change the `billing_address` and `vat_number`.\n",
         "properties": {
+          "brand_id": {
+            "type": "string",
+            "deprecated": false,
+            "description": "The unique ID of the [brand](/docs/api/brands) this customer belongs to. The brand is assigned when the customer is created. When none is specified, the customer is linked to the default brand defined for the site.\n",
+            "maxLength": 50,
+            "example": null
+          },
           "id": {
             "type": "string",
             "deprecated": false,
@@ -163757,13 +163764,6 @@
             "default": "iso6523-actorid-upis",
             "deprecated": false,
             "description": "The standard used for specifying the `entity_identifier_scheme`.\nCurrently only `iso6523-actorid-upis`\nis supported and is used by default when not provided.  \n**Tip:**\n\nIf there are additional entity identifiers for the customer not associated with the `vat_number`, they can be provided as the `entity_identifiers[]` array.\n",
-            "maxLength": 50,
-            "example": null
-          },
-          "brand_id": {
-            "type": "string",
-            "deprecated": false,
-            "description": "The unique ID of the [brand](/docs/api/brands) this customer belongs to. The brand is assigned when the customer is created. When none is specified, the customer is linked to the default brand defined for the site.\n",
             "maxLength": 50,
             "example": null
           },
@@ -173672,6 +173672,13 @@
         "type": "object",
         "description": "Hosted pages are the easiest and most secure way to integrate chargebee with your website. By using hosted pages, you can avoid the sensitive card information passing through your server and be compliant with most of the PCI DSS requirements.\n\nWhen you request for a hosted page, a **secure** and **unique URL** will be returned which you could either embed or redirect depending upon the embed parameter value that you had passed.\n\nSpecifying **\"embed\"** parameter as **true** allows you to embed the \"hosted page\" in an iframe in your own website. This helps you provide the best experience to your user as they do not have to leave your website to provide card information. There are a few limitations:\n\n* Your site URL must be embedded with HTTPS.\n* Set the appropriate height and width for the iframe to avoid scrolling.\n\nTo use the hosted pages, you must configure **Redirect URL** in the Chargebee web interface under **Hosted Pages Settings** \\> **Configuration**. The configured redirect URL will be called with the following parameters after user had submitted the page.\n\n* **id** - unique identifier of the hosted page resource\n* **state** - succeeded, failed or cancelled\n\nAfter the **Redirect URL** is called by Chargebee with the above parameters, the details of the hosted page can be fetched using [Retrieve a hosted page](/docs/api/v2/pcv-1/hosted_pages/retrieve-a-hosted-page) API. The **content** attribute will have the details about the customer, subscription, card and invoice based on the type of the hosted page.\n\n[Checkout New Subscription](/docs/api/v2/pcv-1/hosted_pages/checkout-new-subscription):\n\n* [Customer](/docs/api/customers/customer-object) - The details about the new customer created.\n* [Subscription](/docs/api/subscriptions/subscription-object) - The details about the new subscription created.\n* [Card](/docs/api/cards/card-object) - The details about the card provided while subscribing.\n* [Invoice](/docs/api/invoices/invoice-object) - The details about the invoice, if one is generated.\n\n[Checkout Existing Subscription](/docs/api/v2/pcv-1/hosted_pages/checkout-existing-subscription):\n\n* [Customer](/docs/api/customers/customer-object) - The updated details of the customer.\n* [Subscription](/docs/api/subscriptions/subscription-object) - The updated details of the subscription.\n* [Card](/docs/api/cards/card-object) - The details about the card provided while subscribing.\n* [Invoice](/docs/api/invoices/invoice-object) - The details about the invoice, if one is generated.\n\n[Manage Payment Sources](/docs/api/v2/pcv-1/hosted_pages/manage-payment-sources):\n\n* [Customer](/docs/api/customers/customer-object) - The details about the customer for whom the card was updated.\n* [Card](/docs/api/cards/card-object) - The details about the updated card. It will be present only if the type of payment method is card.\n\nWhen an embedded hosted page is cancelled by your end user, the **content** attribute will have the unmodified details of customer, subscription and card resources.\n",
         "properties": {
+          "brand_id": {
+            "type": "string",
+            "deprecated": false,
+            "description": "The unique ID of the [brand](/docs/api/brands) this hosted page belongs to. Unless a brand was specified in the request, this is the brand of the customer or subscription the hosted page was created for.\n",
+            "maxLength": 50,
+            "example": null
+          },
           "id": {
             "type": "string",
             "deprecated": false,
@@ -173791,13 +173798,6 @@
             "description": "The ID of the business entity created for the site. For Product Catalog 1.0, all the site data is tied to this business entity.  \n**Note**\n\n[Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.\n",
             "maxLength": 50,
             "example": null
-          },
-          "brand_id": {
-            "type": "string",
-            "deprecated": false,
-            "description": "The unique ID of the [brand](/docs/api/brands) this hosted page belongs to. Unless a brand was specified in the request, this is the brand of the customer or subscription the hosted page was created for.\n",
-            "maxLength": 50,
-            "example": null
           }
         },
         "required": [
@@ -173875,6 +173875,13 @@
         "additionalProperties": true,
         "description": "Invoices are statements containing charges, adjustments and any discounts for a subscription specific to a term. For every subscription a draft invoice (upcoming invoice) is used to track all the charges, credits and adjustments for the current term.\n\nGenerally, an invoice is closed at start of the next term. However, cancellation and other such operations on subscription may trigger premature closing. While closing the invoice, in addition to recurring charges, credits and coupons are applied to calculate the final amount that is due.\n\nWhen invoice is closed, an attempt to charge the credit card is made. If the payment succeeds, it is marked as **paid** . If the payment fails, the invoice is marked as **payment_due** and retry settings are taken into account. If no retry attempts are configured, the invoice is marked as **not_paid** . If the amount due is zero or negative, the invoice is immediately marked as **paid** and the balance if any is carried forward to the next term of the invoice.  \n**Note:**\nIf *consolidated invoicing*\nis enabled, the attribute *invoice.subscription_id*\nshould **not**\nbe used (as it will not be present if the invoice has lines from multiple subscriptions). Instead to know the related subscriptions, their [line_items](/docs/api/invoices/invoice-object#line_items)\n*subscription_id*\nattribute should be referred.\n",
         "properties": {
+          "brand_id": {
+            "type": "string",
+            "deprecated": false,
+            "description": "The unique ID of the [brand](/docs/api/brands) this invoice belongs to. Depending on whether the invoice was created directly for a customer or for a subscription, this is the brand of the customer or the subscription respectively. It is always inherited and cannot be set on the invoice itself.\n",
+            "maxLength": 50,
+            "example": null
+          },
           "id": {
             "type": "string",
             "deprecated": false,
@@ -174265,13 +174272,6 @@
             "type": "string",
             "deprecated": false,
             "description": "The ID of the business entity created for the site. For Product Catalog 1.0, all the site data is tied to this business entity.  \n**Note**\n\n[Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.\n",
-            "maxLength": 50,
-            "example": null
-          },
-          "brand_id": {
-            "type": "string",
-            "deprecated": false,
-            "description": "The unique ID of the [brand](/docs/api/brands) this invoice belongs to. Depending on whether the invoice was created directly for a customer or for a subscription, this is the brand of the customer or the subscription respectively. It is always inherited and cannot be set on the invoice itself.\n",
             "maxLength": 50,
             "example": null
           },
@@ -179857,6 +179857,13 @@
         "type": "object",
         "description": "A `payment_intent` is created to help you navigate the 3DS flow of collecting payment from your customer. It is necessary only for implementing 3DS flow using Chargebee.js.\n\n#### Auto-expiry\n\nAll `payment_intent`s with `status` as `inited`, `in_progress` or `authorized` become `expired` after an **hour** automatically.\n",
         "properties": {
+          "brand_id": {
+            "type": "string",
+            "deprecated": false,
+            "description": "The unique ID of the [brand](/docs/api/brands) this payment intent belongs to. Unless a brand was specified in the request, this is the brand of the customer the payment intent was created for.\n",
+            "maxLength": 50,
+            "example": null
+          },
           "id": {
             "type": "string",
             "deprecated": false,
@@ -180053,13 +180060,6 @@
             "type": "string",
             "deprecated": false,
             "description": "The ID of the business entity created for the site. For Product Catalog 1.0, all the site data is tied to this business entity.  \n**Note**\n\n[Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.\n",
-            "maxLength": 50,
-            "example": null
-          },
-          "brand_id": {
-            "type": "string",
-            "deprecated": false,
-            "description": "The unique ID of the [brand](/docs/api/brands) this payment intent belongs to. Unless a brand was specified in the request, this is the brand of the customer the payment intent was created for.\n",
             "maxLength": 50,
             "example": null
           },
@@ -184876,7 +184876,10 @@
           "update_subscriptions",
           "backdating_subscriptions_and_invoices",
           "subscription_reactivation",
-          "trial_end_actions"
+          "trial_end_actions",
+          "price_override",
+          "advanced_invoices",
+          "auto_adjust_low_amount_due_invoices"
         ],
         "example": null
       },
@@ -189878,6 +189881,13 @@
         "additionalProperties": true,
         "description": "Subscription represents the recurring items a customer has subscribed to. The recurring items can be - plan, addons. It may also contain the discount items like coupons.\n\nSubscriptions are invoiced at the start of every term based on the recurring items and charged immediately against the customer's credit card if 'auto_collection' is turned 'on', otherwise the resulting invoice will be created as 'Payment Due'.  \n**Note:**\nThe maximum number of subscriptions for any given [customer](/docs/api/customers)\n([active](/docs/api/subscriptions/subscription-object#status)\nor not) is 900.  \nTax provider fields  \n**Avalara** : Merchants using **Avalara Sales Tax** can optionally associate each item price with a locationCode (from their Avalara company locations), so tax can be resolved correctly at the line item level.  \n\n|                                    Field ID                                    |                             Field Value                              |                                      APIs                                      |\n|--------------------------------------------------------------------------------|----------------------------------------------------------------------|--------------------------------------------------------------------------------|\n| `locationCode`                                                                 | Merchant to configure it on Avalara Platform under company locations | APIs having [Item Prices](/docs/api/item_prices/item-price-object) attributes. |\n| APIs having [Item Prices](/docs/api/item_prices/item-price-object) attributes. |\n| APIs having [Item Prices](/docs/api/item_prices/item-price-object) attributes. |\n| APIs having [Item Prices](/docs/api/item_prices/item-price-object) attributes. |\n\n**Anrok**: Canadian customers can have multiple tax registration numbers. We currently support only sharing one tax registration number with Anrok. So we added a new field which can have comma separated multiple tax reg numbers for Anrok. Values configured in the field is passed as it is to Anrok for accurate tax calculation  \n\n|                                                               Field ID                                                                |                          Field Value                          |                                                                 APIs                                                                  |\n|---------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|\n| `additionalTaxRegistrationNumber`                                                                                                     | Canadian tax registration numbers in comma separated fashion. | APIs involving customer attributes. Also includes APIs where we are creating new customers. Eg: estimate, subscription, hosted pages. |\n| APIs involving customer attributes. Also includes APIs where we are creating new customers. Eg: estimate, subscription, hosted pages. |\n| APIs involving customer attributes. Also includes APIs where we are creating new customers. Eg: estimate, subscription, hosted pages. |\n| APIs involving customer attributes. Also includes APIs where we are creating new customers. Eg: estimate, subscription, hosted pages. |\n\n**Vertex**: Chargebee shares field IDs and corresponding values with merchants, who then configure them on the Vertex Platform for seamless integration  \n**Note:**\nField Id like `customerCode`\n, `customerClass`\n, and`taxExempted`\nbelong to the customer object.\n\nField Id like `productCode`\n, `productClass`\n, `productTaxCode`\n, and `productClass`\nbelong to the product object.  \n\n|    Field ID     |                 Field Value                 |                                                                                                                                                                              APIs                                                                                                                                                                              |\n|-----------------|---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| `productCode`   | Merchant to configure it on Vertex Platform | APIs having [Plan](/docs/api/v2/pcv-1/plans/plan-object)(PC1), [Addons](/docs/api/v2/pcv-1/addons/addon-object)(PC1) and [Item Prices](/docs/api/item_prices/item-price-object)(PC2) attributes.                                                                                                                                                               |\n| `productClass`  | Merchant to configure it on Vertex Platform | APIs having [Plan](/docs/api/v2/pcv-1/plans/plan-object)(PC1), [Addons](/docs/api/v2/pcv-1/addons/addon-object)(PC1) and [Item Prices](/docs/api/item_prices/item-price-object)(PC2) attributes.                                                                                                                                                               |\n| `customerCode`  | Merchant to configure it on Vertex Platform | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n| `customerClass` | Merchant to configure it on Vertex Platform | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n\n**Taxamo:** Chargebee shares field IDs and corresponding values with merchants, who then configure them on the Taxamo Platform for seamless integration  \n\n|     Field Id     |                 Field Value                 |                                                                                                                                                                              APIs                                                                                                                                                                              |\n|------------------|---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| `productTaxCode` | Merchant to configure it on Taxamo Platform | APIs having [Plan](/docs/api/v2/pcv-1/plans/plan-object)(PC1), [Addons](/docs/api/v2/pcv-1/addons/addon-object)(PC1) and Item Prices (PC2) attributes.                                                                                                                                                                                                         |\n| `productClass`   | Merchant to configure it on Taxamo Platform | APIs having [Plan](/docs/api/v2/pcv-1/plans/plan-object)(PC1), [Addons](/docs/api/v2/pcv-1/addons/addon-object)(PC1) and Item Prices (PC2) attributes.                                                                                                                                                                                                         |\n| `taxExempted`    | Merchant to configure it on Taxamo Platform | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n\n**cbtaxes**: With CBTaxes, you can activate India IGST for customers located in Special Economic Zones (SEZ), implement zero-rated tax for SEZ customers, enable India IGST for customers outside of India, and set up zero-rated tax for customers outside of India.  \n\n|   Field ID    |       Field Value       |                                                                                                                                                                              APIs                                                                                                                                                                              |\n|---------------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| `indiaSez`    | `SEZ_IGST_TAX`          | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n| `indiaSez`    | `SEZ_ZERO_RATED_TAX`    | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n| `indiaExport` | `EXPORT_IGST_TAX`       | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n| `indiaExport` | `EXPORT_ZERO_RATED_TAX` | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n\n**All**: For tax inclusive tax calculation, For tax exclusive tax calculation. This is currently used for price type overriding at customer level  \n\n|  Field ID   |   Field Value   |                                                                                                                                                                              APIs                                                                                                                                                                              |\n|-------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| `priceType` | `TAX_INCLUSIVE` | APIs involving [customer](/docs/api/customers/customer-object) attributes. Also includes APIs where we are creating new customers. For example: [estimate](/docs/api/estimates/estimate-for-creating-a-customer-and-subscription), [subscription](/docs/api/subscriptions), [hosted pages](/docs/api/hosted_pages/checkout-charge-items-and-one-time-charges). |\n|             | `TAX_EXCLUSIVE` |                                                                                                                                                                                                                                                                                                                                                                |\n|             | `SITE_DEFAULT`  | Removes price type override, and allows site level configuration to be used for tax calculation.                                                                                                                                                                                                                                                               |\n\n**Note:**\nMake sure you choose the correct **Field ID**\nand **Available APIs**\ncombination from the table above.\nAll Product Catalog APIs include [Plans](/docs/api/v2/pcv-1/plans)\n, [Addons](/docs/api/v2/pcv-1/addons)\n, [Coupons](/docs/api/v2/pcv-1/coupons)\n, [Coupon Sets](/docs/api/v2/pcv-1/coupon_sets)\n, [Coupon Codes](/docs/api/v2/pcv-1/coupon_codes)\n.\n",
         "properties": {
+          "brand_id": {
+            "type": "string",
+            "deprecated": false,
+            "description": "The unique ID of the [brand](/docs/api/brands) this subscription belongs to. This is the brand of the customer the subscription was created for, unless a different brand was specified in the create request.\n",
+            "maxLength": 50,
+            "example": null
+          },
           "id": {
             "type": "string",
             "deprecated": false,
@@ -190386,13 +190396,6 @@
             "default": false,
             "deprecated": false,
             "description": "Specifies whether a cancelled subscription is decommissioned or not\n",
-            "example": null
-          },
-          "brand_id": {
-            "type": "string",
-            "deprecated": false,
-            "description": "The unique ID of the [brand](/docs/api/brands) this subscription belongs to. This is the brand of the customer the subscription was created for, unless a different brand was specified in the create request.\n",
-            "maxLength": 50,
             "example": null
           },
           "addons": {

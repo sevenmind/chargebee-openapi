@@ -5,7 +5,7 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-04.a89538051d8d
+  version: 2026-12-07.8712d7723686
   x-cb-product-catalog-version: 1
   x-cb-api-version: 2
 servers:
@@ -38472,6 +38472,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38479,10 +38483,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38508,6 +38508,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38515,10 +38519,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38544,6 +38544,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38551,10 +38555,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38580,6 +38580,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38587,10 +38591,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38616,6 +38616,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38623,10 +38627,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38652,6 +38652,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38659,10 +38663,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38688,6 +38688,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38695,10 +38699,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38724,6 +38724,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38731,10 +38735,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38760,6 +38760,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38767,10 +38771,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38796,6 +38796,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38803,10 +38807,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38832,6 +38832,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38839,10 +38843,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38868,6 +38868,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38875,10 +38879,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38904,6 +38904,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38911,10 +38915,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38940,6 +38940,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38947,10 +38951,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38976,6 +38976,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -38983,10 +38987,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39475,6 +39475,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39482,10 +39486,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39511,6 +39511,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39518,10 +39522,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39547,6 +39547,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39554,10 +39558,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39583,6 +39583,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39590,10 +39594,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39619,6 +39619,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39626,10 +39630,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39655,6 +39655,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39662,10 +39666,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39691,6 +39691,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39698,10 +39702,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39727,6 +39727,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39734,10 +39738,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39763,6 +39763,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39770,10 +39774,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39799,6 +39799,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39806,10 +39810,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39835,6 +39835,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39842,10 +39846,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39871,6 +39871,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39878,10 +39882,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39907,6 +39907,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_not:
                 type: string
                 minLength: 1
@@ -39914,10 +39918,6 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -51666,13 +51666,13 @@ paths:
             deprecated: false
             example: old_inv_001
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: payment_reference_number
           in: query
@@ -51695,13 +51695,13 @@ paths:
                   To retrieve the PRN, the API requires either the invoice ID or the payment reference number to be provided by the user. If both values are missing, an error will be returned by the API.
                 example: "001234"
                 properties:
-                  in:
-                    type: string
-                    pattern: ^\[(.*)(,.*)*\]$
-                    example: null
                   is:
                     type: string
                     minLength: 1
+                    example: null
+                  in:
+                    type: string
+                    pattern: ^\[(.*)(,.*)*\]$
                     example: null
             example: null
       responses:
@@ -98426,13 +98426,13 @@ paths:
             deprecated: false
             example: day-pass-USD
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
       responses:
         "200":
@@ -117509,13 +117509,13 @@ paths:
                     List of itemPrice ids for which these coupons are applicable.
                   example: day-pass-USD
                   properties:
-                    in:
-                      type: string
-                      pattern: ^\[(.*)(,.*)*\]$
-                      example: null
                     is:
                       type: string
                       minLength: 1
+                      example: null
+                    in:
+                      type: string
+                      pattern: ^\[(.*)(,.*)*\]$
                       example: null
                 coupon:
                   type: object
@@ -132742,13 +132742,13 @@ paths:
             deprecated: false
             example: HmaT0avT2mtbTL3mR
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: reference_id
           in: query
@@ -132770,13 +132770,13 @@ paths:
             deprecated: false
             example: einvoice_ref_123
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: updated_at
           in: query
@@ -142830,6 +142830,13 @@ components:
         be used (which will be *null*
         if the credit note has lines from multiple subscriptions).
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this credit note belongs to. This is always the same as the brand of the invoice referenced by `reference_invoice_id`. It cannot be set independently.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -143198,13 +143205,6 @@ components:
             **Note**
 
             [Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this credit note belongs to. This is always the same as the brand of the invoice referenced by `reference_invoice_id`. It cannot be set independently.
           maxLength: 50
           example: null
         line_items:
@@ -146463,6 +146463,13 @@ components:
         * [**Sites**](https://www.chargebee.com/docs/1.0/sites-intro.html)\*\* created before March 1, 2014\*\*: [updating the card](/docs/api/v2/pcv-1/cards/update-card-for-a-customer) deletes the customer's `billing_address` and `vat_number` and replaces them with values from the request.
         * **Sites created on or after March 1, 2014** : updating the card doesn't change the `billing_address` and `vat_number`.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this customer belongs to. The brand is assigned when the customer is created. When none is specified, the customer is linked to the default brand defined for the site.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -147103,13 +147110,6 @@ components:
             **Tip:**
 
             If there are additional entity identifiers for the customer not associated with the `vat_number`, they can be provided as the `entity_identifiers[]` array.
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this customer belongs to. The brand is assigned when the customer is created. When none is specified, the customer is linked to the default brand defined for the site.
           maxLength: 50
           example: null
         billing_address:
@@ -157657,6 +157657,13 @@ components:
 
         When an embedded hosted page is cancelled by your end user, the **content** attribute will have the unmodified details of customer, subscription and card resources.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this hosted page belongs to. Unless a brand was specified in the request, this is the brand of the customer or subscription the hosted page was created for.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -157812,13 +157819,6 @@ components:
             [Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.
           maxLength: 50
           example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this hosted page belongs to. Unless a brand was specified in the request, this is the brand of the customer or subscription the hosted page was created for.
-          maxLength: 50
-          example: null
       required:
         - embed
       example: null
@@ -157919,6 +157919,13 @@ components:
         *subscription_id*
         attribute should be referred.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this invoice belongs to. Depending on whether the invoice was created directly for a customer or for a subscription, this is the brand of the customer or the subscription respectively. It is always inherited and cannot be set on the invoice itself.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -158396,13 +158403,6 @@ components:
             **Note**
 
             [Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this invoice belongs to. Depending on whether the invoice was created directly for a customer or for a subscription, this is the brand of the customer or the subscription respectively. It is always inherited and cannot be set on the invoice itself.
           maxLength: 50
           example: null
         exchange_rates:
@@ -164020,6 +164020,13 @@ components:
 
         All `payment_intent`s with `status` as `inited`, `in_progress` or `authorized` become `expired` after an **hour** automatically.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this payment intent belongs to. Unless a brand was specified in the request, this is the brand of the customer the payment intent was created for.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -164307,13 +164314,6 @@ components:
             **Note**
 
             [Multiple Business Entities](/docs/api/getting-started) is a feature available only on Product Catalog 2.0.
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this payment intent belongs to. Unless a brand was specified in the request, this is the brand of the customer the payment intent was created for.
           maxLength: 50
           example: null
         active_payment_attempt:
@@ -169413,6 +169413,9 @@ components:
         - backdating_subscriptions_and_invoices
         - subscription_reactivation
         - trial_end_actions
+        - price_override
+        - advanced_invoices
+        - auto_adjust_low_amount_due_invoices
       example: null
     PreferenceVariant:
       type: object
@@ -174557,6 +174560,13 @@ components:
         , [Coupon Codes](/docs/api/v2/pcv-1/coupon_codes)
         .
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this subscription belongs to. This is the brand of the customer the subscription was created for, unless a different brand was specified in the create request.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -175196,13 +175206,6 @@ components:
           deprecated: false
           description: |
             Specifies whether a cancelled subscription is decommissioned or not
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this subscription belongs to. This is the brand of the customer the subscription was created for, unless a different brand was specified in the create request.
-          maxLength: 50
           example: null
         addons:
           type: array
