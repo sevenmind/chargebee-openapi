@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-04.a89538051d8d
-  x-cb-product-catalog-version: 2
+  version: 2026-12-07.8712d7723686
   x-cb-api-version: 2
+  x-cb-product-catalog-version: 2
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -37572,6 +37572,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37579,10 +37583,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway
@@ -37608,6 +37608,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37615,10 +37619,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: status_code
@@ -37644,6 +37644,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37651,10 +37655,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: method
@@ -37680,6 +37680,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37687,10 +37691,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: url
@@ -37716,6 +37716,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37723,10 +37727,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: customer_handle
@@ -37752,6 +37752,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37759,10 +37763,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: invoice_handle
@@ -37788,6 +37788,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37795,10 +37799,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: transaction_handle
@@ -37824,6 +37824,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37831,10 +37835,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_method_handle
@@ -37860,6 +37860,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37867,10 +37871,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway_credential_handle
@@ -37896,6 +37896,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37903,10 +37907,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_attempt_handle
@@ -37932,6 +37932,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37939,10 +37943,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_intent_handle
@@ -37968,6 +37968,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -37975,10 +37979,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: operation_name
@@ -38004,6 +38004,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38011,10 +38015,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: operation_type
@@ -38040,6 +38040,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38047,10 +38051,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: source
@@ -38076,6 +38076,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38083,10 +38087,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: invocation_time
@@ -38601,6 +38601,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38608,10 +38612,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway
@@ -38637,6 +38637,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38644,10 +38648,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: status_code
@@ -38673,6 +38673,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38680,10 +38684,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: method
@@ -38709,6 +38709,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38716,10 +38720,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: url
@@ -38745,6 +38745,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38752,10 +38756,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: id_at_gateway
@@ -38781,6 +38781,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38788,10 +38792,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: customer_handle
@@ -38817,6 +38817,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38824,10 +38828,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: invoice_handle
@@ -38853,6 +38853,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38860,10 +38864,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: transaction_handle
@@ -38889,6 +38889,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38896,10 +38900,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_method_handle
@@ -38925,6 +38925,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38932,10 +38936,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: gateway_credential_handle
@@ -38961,6 +38961,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38968,10 +38972,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_attempt_handle
@@ -38997,6 +38997,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39004,10 +39008,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: payment_intent_handle
@@ -39033,6 +39033,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39040,10 +39044,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: received_at
@@ -162662,13 +162662,19 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `price_override` - Price Override
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
                   - unbilled_charges
                   - update_subscriptions
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
-                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions))*\]$
+                  - price_override
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
+                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
                 example: null
               is:
                 type: string
@@ -162678,12 +162684,18 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `price_override` - Price Override
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
                   - unbilled_charges
                   - update_subscriptions
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
+                  - price_override
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
                 example: null
       responses:
         "200":
@@ -163189,13 +163201,19 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `price_override` - Price Override
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
                   - unbilled_charges
                   - update_subscriptions
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
-                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions))*\]$
+                  - price_override
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
+                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
                 example: null
               is:
                 type: string
@@ -163205,12 +163223,18 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `price_override` - Price Override
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
                   - unbilled_charges
                   - update_subscriptions
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
+                  - price_override
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
                 example: null
       responses:
         "200":
@@ -175069,9 +175093,10 @@ paths:
             deprecated: false
             example: "1777556762"
             properties:
-              between:
+              after:
                 type: string
-                pattern: ^\[\d{10},\d{10}\]$
+                format: unix-time
+                pattern: ^\d{10}$
                 example: null
               before:
                 type: string
@@ -175083,10 +175108,9 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              after:
+              between:
                 type: string
-                format: unix-time
-                pattern: ^\d{10}$
+                pattern: ^\[\d{10},\d{10}\]$
                 example: null
         - name: purchased_at
           in: query
@@ -175109,9 +175133,10 @@ paths:
             deprecated: false
             example: "1777556271"
             properties:
-              between:
+              after:
                 type: string
-                pattern: ^\[\d{10},\d{10}\]$
+                format: unix-time
+                pattern: ^\d{10}$
                 example: null
               before:
                 type: string
@@ -175123,10 +175148,9 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              after:
+              between:
                 type: string
-                format: unix-time
-                pattern: ^\d{10}$
+                pattern: ^\[\d{10},\d{10}\]$
                 example: null
         - name: sort_by
           in: query
@@ -188597,6 +188621,10 @@ paths:
                 type: string
                 minLength: 1
                 example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -188604,10 +188632,6 @@ paths:
               is:
                 type: string
                 minLength: 1
-                example: null
-              not_in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
                 example: null
       responses:
         "200":
@@ -206950,6 +206974,13 @@ components:
           * The store credit note details are added to the `issued_credit_notes[]` attribute of the invoice.
           * The invoice `status` does not change.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this credit note belongs to. This is always the same as the brand of the invoice referenced by `reference_invoice_id`. It cannot be set independently.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -207318,13 +207349,6 @@ components:
           description: |
             The unique ID of the [business entity](/docs/api/advanced-features)
             of this credit_note. This is always the same as the business entity of the invoice referred to by [reference_invoice_id](/docs/api/credit_notes/credit_note-object#reference_invoice_id).
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this credit note belongs to. This is always the same as the brand of the invoice referenced by `reference_invoice_id`. It cannot be set independently.
           maxLength: 50
           example: null
         line_items:
@@ -211227,6 +211251,13 @@ components:
         * [**Sites**](https://www.chargebee.com/docs/2.0/sites-intro.html) **created before March 1, 2014** : [updating the card](/docs/api/cards/update-card-for-a-customer) deletes the customer's `billing_address` and `vat_number` and replaces them with values from the request.
         * **Sites created on or after March 1, 2014** : updating the card doesn't change the `billing_address` and `vat_number`.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this customer belongs to. The brand is assigned when the customer is created. When none is specified, the customer is linked to the default brand defined for the site.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -211938,13 +211969,6 @@ components:
             **Tip:**
 
             If there are additional entity identifiers for the customer not associated with the `vat_number`, they can be provided as the `entity_identifiers[]` array.
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this customer belongs to. The brand is assigned when the customer is created. When none is specified, the customer is linked to the default brand defined for the site.
           maxLength: 50
           example: null
         billing_address:
@@ -225807,6 +225831,13 @@ components:
 
         Only the [Checkout](/docs/api/hosted_pages/hosted-page-object#type) hosted page with the full-page [layout](/docs/api/hosted_pages/create-checkout-for-a-new-subscription#layout) supports embedding. To embed checkout in your website or application, use [embedded checkout](https://www.chargebee.com/docs/billing/2.0/hosted-capabilities/embedded-checkout.html) with Chargebee.js to mount checkout in a container on your page. Do not place hosted page URLs in your own [iframe](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe) elements---Chargebee.js creates and manages the iframe for you.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this hosted page belongs to. Unless a brand was specified in the request, this is the brand of the customer or subscription the hosted page was created for.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -225944,13 +225975,6 @@ components:
           description: |
             The unique ID of the [business entity](/docs/api/advanced-features)
             of this `hosted_page`.
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this hosted page belongs to. Unless a brand was specified in the request, this is the brand of the customer or subscription the hosted page was created for.
           maxLength: 50
           example: null
       example: null
@@ -226273,6 +226297,13 @@ components:
         * Taxes withheld on the invoice: Sum of [`linked_taxes_withheld[].amount`](/docs/api/invoices/invoice-object#invoice_linked_taxes_withheld)
         * Amount issued as refundable credit notes from the invoice: Sum of [`issued_credit_notes[i].cn_total`](/docs/api/invoices/invoice-object#invoice_issued_credit_notes) where `issued_credit_notes[i].cn_status` is `refunded` or `refund_due`.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this invoice belongs to. Depending on whether the invoice was created directly for a customer or for a subscription, this is the brand of the customer or the subscription respectively. It is always inherited and cannot be set on the invoice itself.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -226748,13 +226779,6 @@ components:
             of this invoice. Depending on whether the invoice was created directly for a customer or for a subscription, this is the business entity of the [customer](/docs/api/invoices/invoice-object#customer_id)
             or the [subscription](/docs/api/invoices/invoice-object#subscription_id)
             respectively.
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this invoice belongs to. Depending on whether the invoice was created directly for a customer or for a subscription, this is the brand of the customer or the subscription respectively. It is always inherited and cannot be set on the invoice itself.
           maxLength: 50
           example: null
         exchange_rates:
@@ -240097,6 +240121,13 @@ components:
 
         All `payment_intent`s with `status` as `inited`, `in_progress` or `authorized` become `expired` after an **hour** automatically.
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this payment intent belongs to. Unless a brand was specified in the request, this is the brand of the customer the payment intent was created for.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -240382,13 +240413,6 @@ components:
           description: |
             The unique ID of the [business entity](/docs/api/advanced-features)
             of this `payment_intent`
-          maxLength: 50
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this payment intent belongs to. Unless a brand was specified in the request, this is the brand of the customer the payment intent was created for.
           maxLength: 50
           example: null
         active_payment_attempt:
@@ -245170,6 +245194,9 @@ components:
             - backdating_subscriptions_and_invoices
             - subscription_reactivation
             - trial_end_actions
+            - price_override
+            - advanced_invoices
+            - auto_adjust_low_amount_due_invoices
           example: null
         value:
           type: string
@@ -245380,6 +245407,9 @@ components:
             - backdating_subscriptions_and_invoices
             - subscription_reactivation
             - trial_end_actions
+            - price_override
+            - advanced_invoices
+            - auto_adjust_low_amount_due_invoices
           example: null
         main_group:
           type: string
@@ -245857,6 +245887,9 @@ components:
         - backdating_subscriptions_and_invoices
         - subscription_reactivation
         - trial_end_actions
+        - price_override
+        - advanced_invoices
+        - auto_adjust_low_amount_due_invoices
       example: null
     PreferenceVariant:
       type: object
@@ -256122,6 +256155,13 @@ components:
         * [Edit a quote for updating a subscription](/docs/api/quotes/edit-update-subscription-quote-for-items)
         * [Portal sessions](/docs/api/portal_sessions#scheduled-subscription-changes)
       properties:
+        brand_id:
+          type: string
+          deprecated: false
+          description: |
+            The unique ID of the [brand](/docs/api/brands) this subscription belongs to. This is the brand of the customer the subscription was created for, unless a different brand was specified in the create request.
+          maxLength: 50
+          example: null
         id:
           type: string
           deprecated: false
@@ -256711,13 +256751,6 @@ components:
           description: |
             Indicates whether the subscription has been [decommissioned](/docs/api/subscriptions/cancel-subscription-for-items#decommissioned). If set to `true` all subscription operations are disabled except deletion.  
             **Note** : Decommission operation is irreversible. Once set to `true` it cannot be updated to `false` and thus subscription will remain decommissioned permanently.
-          example: null
-        brand_id:
-          type: string
-          deprecated: false
-          description: |
-            The unique ID of the [brand](/docs/api/brands) this subscription belongs to. This is the brand of the customer the subscription was created for, unless a different brand was specified in the create request.
-          maxLength: 50
           example: null
         subscription_items:
           type: array
