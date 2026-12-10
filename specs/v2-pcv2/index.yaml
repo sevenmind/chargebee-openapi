@@ -5,7 +5,7 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-08.964e35bf8a87
+  version: 2026-12-09.a05fb8bdc566
   x-cb-product-catalog-version: 2
   x-cb-api-version: 2
 servers:
@@ -17327,7 +17327,7 @@ paths:
           description: |
             optional, string filter
 
-            First name of the customer.
+            First name of the customer or their primary point of contact.
             **Supported operators :**
             is, is_not, starts_with, is_present
 
@@ -17366,7 +17366,7 @@ paths:
           description: |
             optional, string filter
 
-            Last name of the customer.
+            Last name of the customer or their primary point of contact.
             **Supported operators :**
             is, is_not, starts_with, is_present
 
@@ -18397,14 +18397,14 @@ paths:
                   type: string
                   deprecated: false
                   description: |
-                    First name of the customer.
+                    First name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 last_name:
                   type: string
                   deprecated: false
                   description: |
-                    Last name of the customer.
+                    Last name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 email:
@@ -22769,14 +22769,14 @@ paths:
                   type: string
                   deprecated: false
                   description: |
-                    First name of the customer.
+                    First name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 last_name:
                   type: string
                   deprecated: false
                   description: |
-                    Last name of the customer.
+                    Last name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 email:
@@ -72889,14 +72889,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     company:
@@ -76770,14 +76770,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     company:
@@ -113674,7 +113674,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       example: John
                       properties:
                         is:
@@ -113700,7 +113700,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       example: Clint
                       properties:
                         is:
@@ -121567,7 +121567,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       example: John
                       properties:
                         is:
@@ -121593,7 +121593,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       example: Clint
                       properties:
                         is:
@@ -124170,7 +124170,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       example: John
                       properties:
                         is:
@@ -124196,7 +124196,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       example: Clint
                       properties:
                         is:
@@ -156571,7 +156571,6 @@ paths:
     get:
       tags:
         - business_entities
-      summary: Retrieve a business entity
       description: |
         Retrieves the `business_entity` resource identified by the specified unique identifier.
       operationId: retrieve_a_business_entity
@@ -156732,7 +156731,6 @@ paths:
     post:
       tags:
         - business_entities
-      summary: Update business entity
       description: |
         Updates the `business_entity` resource identified by the specified unique identifier. You can change the `name` and the `status` of the business entity.
       operationId: update_business_entity
@@ -156963,7 +156961,6 @@ paths:
     get:
       tags:
         - business_entities
-      summary: List business entities
       description: |
         Returns a list of `business_entity` resources configured for the site, meeting all the conditions specified in the filter parameters below. By default, this list is sorted by `id` in ascending order.
       operationId: list_business_entities
@@ -157206,7 +157203,6 @@ paths:
     post:
       tags:
         - business_entities
-      summary: Create a business entity
       description: |
         Creates a `business_entity` resource for the site. Use this endpoint to set up an additional business unit or brand under your organization, each with its own configuration and data.  
         **Note**
@@ -173404,14 +173400,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     company:
@@ -175998,14 +175994,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer. Used only when the customer is being created.
+                        First name of the customer or their primary point of contact. Used only when the customer is being created.
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer. Used only when the customer is being created.
+                        Last name of the customer or their primary point of contact. Used only when the customer is being created.
                       maxLength: 150
                       example: null
                   required:
@@ -211358,14 +211354,14 @@ components:
           type: string
           deprecated: false
           description: |
-            First name of the customer
+            First name of the customer or their primary point of contact.
           maxLength: 150
           example: null
         last_name:
           type: string
           deprecated: false
           description: |
-            Last name of the customer
+            Last name of the customer or their primary point of contact.
           maxLength: 150
           example: null
         email:
@@ -245652,6 +245648,8 @@ components:
               type: integer
               format: int32
               deprecated: false
+              description: |
+                The minimum number of characters accepted. Present only for string preferences with a minimum length.
               example: null
             max_chars:
               type: integer
@@ -245664,11 +245662,15 @@ components:
               type: integer
               format: int32
               deprecated: false
+              description: |
+                The minimum number of elements accepted. Present only for list preferences with a lower bound on the number of elements.
               example: null
             max_size:
               type: integer
               format: int32
               deprecated: false
+              description: |
+                The maximum number of elements accepted. Present only for list preferences with an upper bound on the number of elements.
               example: null
             allowed_values:
               type: array
@@ -245723,21 +245725,29 @@ components:
                   type: integer
                   format: int64
                   deprecated: false
+                  description: |
+                    The smallest value accepted for each element. Present only for numeric elements with a lower bound.
                   example: null
                 max_value:
                   type: integer
                   format: int64
                   deprecated: false
+                  description: |
+                    The largest value accepted for each element. Present only for numeric elements with an upper bound.
                   example: null
                 min_chars:
                   type: integer
                   format: int32
                   deprecated: false
+                  description: |
+                    The minimum number of characters accepted for each element. Present only for string elements with a minimum length.
                   example: null
                 max_chars:
                   type: integer
                   format: int32
                   deprecated: false
+                  description: |
+                    The maximum number of characters accepted for each element. Present only for string elements with a length limit.
                   example: null
                 allowed_values:
                   type: array
@@ -245849,6 +245859,8 @@ components:
                     type: integer
                     format: int32
                     deprecated: false
+                    description: |
+                      The minimum number of characters accepted. Present only for string operands with a minimum length.
                     example: null
                   max_chars:
                     type: integer
@@ -245861,11 +245873,15 @@ components:
                     type: integer
                     format: int32
                     deprecated: false
+                    description: |
+                      The minimum number of elements accepted. Present only for list operands with a lower bound on the number of elements.
                     example: null
                   max_size:
                     type: integer
                     format: int32
                     deprecated: false
+                    description: |
+                      The maximum number of elements accepted. Present only for list operands with an upper bound on the number of elements.
                     example: null
                   allowed_values:
                     type: array
@@ -245920,21 +245936,29 @@ components:
                         type: integer
                         format: int64
                         deprecated: false
+                        description: |
+                          The smallest value accepted for each element. Present only for numeric elements with a lower bound.
                         example: null
                       max_value:
                         type: integer
                         format: int64
                         deprecated: false
+                        description: |
+                          The largest value accepted for each element. Present only for numeric elements with an upper bound.
                         example: null
                       min_chars:
                         type: integer
                         format: int32
                         deprecated: false
+                        description: |
+                          The minimum number of characters accepted for each element. Present only for string elements with a minimum length.
                         example: null
                       max_chars:
                         type: integer
                         format: int32
                         deprecated: false
+                        description: |
+                          The maximum number of characters accepted for each element. Present only for string elements with a length limit.
                         example: null
                       allowed_values:
                         type: array

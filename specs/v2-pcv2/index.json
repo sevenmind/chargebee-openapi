@@ -7,7 +7,7 @@
       "url": "https://www.chargebee.com",
       "email": "support@chargebee.com"
     },
-    "version": "2026-12-08.964e35bf8a87",
+    "version": "2026-12-09.a05fb8bdc566",
     "x-cb-product-catalog-version": 2,
     "x-cb-api-version": 2
   },
@@ -17963,7 +17963,7 @@
           {
             "name": "first_name",
             "in": "query",
-            "description": "optional, string filter\n\nFirst name of the customer.\n**Supported operators :**\nis, is_not, starts_with, is_present\n\n**Example →**\n*first_name\\[is\\] = \"John\"*\n",
+            "description": "optional, string filter\n\nFirst name of the customer or their primary point of contact.\n**Supported operators :**\nis, is_not, starts_with, is_present\n\n**Example →**\n*first_name\\[is\\] = \"John\"*\n",
             "required": false,
             "deprecated": false,
             "style": "deepObject",
@@ -18003,7 +18003,7 @@
           {
             "name": "last_name",
             "in": "query",
-            "description": "optional, string filter\n\nLast name of the customer.\n**Supported operators :**\nis, is_not, starts_with, is_present\n\n**Example →**\n*last_name\\[is\\] = \"Clint\"*\n",
+            "description": "optional, string filter\n\nLast name of the customer or their primary point of contact.\n**Supported operators :**\nis, is_not, starts_with, is_present\n\n**Example →**\n*last_name\\[is\\] = \"Clint\"*\n",
             "required": false,
             "deprecated": false,
             "style": "deepObject",
@@ -18980,14 +18980,14 @@
                   "first_name": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "First name of the customer.\n",
+                    "description": "First name of the customer or their primary point of contact.\n",
                     "maxLength": 150,
                     "example": null
                   },
                   "last_name": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "Last name of the customer.\n",
+                    "description": "Last name of the customer or their primary point of contact.\n",
                     "maxLength": 150,
                     "example": null
                   },
@@ -23409,14 +23409,14 @@
                   "first_name": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "First name of the customer.\n",
+                    "description": "First name of the customer or their primary point of contact.\n",
                     "maxLength": 150,
                     "example": null
                   },
                   "last_name": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "Last name of the customer.\n",
+                    "description": "Last name of the customer or their primary point of contact.\n",
                     "maxLength": 150,
                     "example": null
                   },
@@ -79848,14 +79848,14 @@
                       "first_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "First name of the customer. If not provided it will be got from contact information entered in the hosted page\n",
+                        "description": "First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page\n",
                         "maxLength": 150,
                         "example": null
                       },
                       "last_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "Last name of the customer. If not provided it will be got from contact information entered in the hosted page\n",
+                        "description": "Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page\n",
                         "maxLength": 150,
                         "example": null
                       },
@@ -83981,14 +83981,14 @@
                       "first_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "First name of the customer. If not provided it will be got from contact information entered in the hosted page\n",
+                        "description": "First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page\n",
                         "maxLength": 150,
                         "example": null
                       },
                       "last_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "Last name of the customer. If not provided it will be got from contact information entered in the hosted page\n",
+                        "description": "Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page\n",
                         "maxLength": 150,
                         "example": null
                       },
@@ -122527,7 +122527,7 @@
                       "first_name": {
                         "type": "object",
                         "deprecated": false,
-                        "description": "First name of the customer\n",
+                        "description": "First name of the customer or their primary point of contact.\n",
                         "example": "John",
                         "properties": {
                           "is": {
@@ -122559,7 +122559,7 @@
                       "last_name": {
                         "type": "object",
                         "deprecated": false,
-                        "description": "Last name of the customer\n",
+                        "description": "Last name of the customer or their primary point of contact.\n",
                         "example": "Clint",
                         "properties": {
                           "is": {
@@ -130702,7 +130702,7 @@
                       "first_name": {
                         "type": "object",
                         "deprecated": false,
-                        "description": "First name of the customer\n",
+                        "description": "First name of the customer or their primary point of contact.\n",
                         "example": "John",
                         "properties": {
                           "is": {
@@ -130734,7 +130734,7 @@
                       "last_name": {
                         "type": "object",
                         "deprecated": false,
-                        "description": "Last name of the customer\n",
+                        "description": "Last name of the customer or their primary point of contact.\n",
                         "example": "Clint",
                         "properties": {
                           "is": {
@@ -133410,7 +133410,7 @@
                       "first_name": {
                         "type": "object",
                         "deprecated": false,
-                        "description": "First name of the customer\n",
+                        "description": "First name of the customer or their primary point of contact.\n",
                         "example": "John",
                         "properties": {
                           "is": {
@@ -133442,7 +133442,7 @@
                       "last_name": {
                         "type": "object",
                         "deprecated": false,
-                        "description": "Last name of the customer\n",
+                        "description": "Last name of the customer or their primary point of contact.\n",
                         "example": "Clint",
                         "properties": {
                           "is": {
@@ -170820,7 +170820,6 @@
         "tags": [
           "business_entities"
         ],
-        "summary": "Retrieve a business entity",
         "description": "Retrieves the `business_entity` resource identified by the specified unique identifier.\n",
         "operationId": "retrieve_a_business_entity",
         "parameters": [
@@ -171050,7 +171049,6 @@
         "tags": [
           "business_entities"
         ],
-        "summary": "Update business entity",
         "description": "Updates the `business_entity` resource identified by the specified unique identifier. You can change the `name` and the `status` of the business entity.\n",
         "operationId": "update_business_entity",
         "parameters": [
@@ -171366,7 +171364,6 @@
         "tags": [
           "business_entities"
         ],
-        "summary": "List business entities",
         "description": "Returns a list of `business_entity` resources configured for the site, meeting all the conditions specified in the filter parameters below. By default, this list is sorted by `id` in ascending order.\n",
         "operationId": "list_business_entities",
         "parameters": [
@@ -171686,7 +171683,6 @@
         "tags": [
           "business_entities"
         ],
-        "summary": "Create a business entity",
         "description": "Creates a `business_entity` resource for the site. Use this endpoint to set up an additional business unit or brand under your organization, each with its own configuration and data.  \n**Note**\nThis endpoint is available only when [multiple business entities](https://www.chargebee.com/docs/2.0/mbe.html) are enabled for your site.\n",
         "operationId": "create_a_business_entity",
         "parameters": [
@@ -191190,14 +191186,14 @@
                       "first_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "First name of the customer. If not provided it will be got from contact information entered in the hosted page\n",
+                        "description": "First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page\n",
                         "maxLength": 150,
                         "example": null
                       },
                       "last_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "Last name of the customer. If not provided it will be got from contact information entered in the hosted page\n",
+                        "description": "Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page\n",
                         "maxLength": 150,
                         "example": null
                       },
@@ -194234,14 +194230,14 @@
                       "first_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "First name of the customer. Used only when the customer is being created.\n",
+                        "description": "First name of the customer or their primary point of contact. Used only when the customer is being created.\n",
                         "maxLength": 150,
                         "example": null
                       },
                       "last_name": {
                         "type": "string",
                         "deprecated": false,
-                        "description": "Last name of the customer. Used only when the customer is being created.\n",
+                        "description": "Last name of the customer or their primary point of contact. Used only when the customer is being created.\n",
                         "maxLength": 150,
                         "example": null
                       }
@@ -234856,14 +234852,14 @@
           "first_name": {
             "type": "string",
             "deprecated": false,
-            "description": "First name of the customer\n",
+            "description": "First name of the customer or their primary point of contact.\n",
             "maxLength": 150,
             "example": null
           },
           "last_name": {
             "type": "string",
             "deprecated": false,
-            "description": "Last name of the customer\n",
+            "description": "Last name of the customer or their primary point of contact.\n",
             "maxLength": 150,
             "example": null
           },
@@ -266727,6 +266723,7 @@
                 "type": "integer",
                 "format": "int32",
                 "deprecated": false,
+                "description": "The minimum number of characters accepted. Present only for string preferences with a minimum length.\n",
                 "example": null
               },
               "max_chars": {
@@ -266740,12 +266737,14 @@
                 "type": "integer",
                 "format": "int32",
                 "deprecated": false,
+                "description": "The minimum number of elements accepted. Present only for list preferences with a lower bound on the number of elements.\n",
                 "example": null
               },
               "max_size": {
                 "type": "integer",
                 "format": "int32",
                 "deprecated": false,
+                "description": "The maximum number of elements accepted. Present only for list preferences with an upper bound on the number of elements.\n",
                 "example": null
               },
               "allowed_values": {
@@ -266797,24 +266796,28 @@
                     "type": "integer",
                     "format": "int64",
                     "deprecated": false,
+                    "description": "The smallest value accepted for each element. Present only for numeric elements with a lower bound.\n",
                     "example": null
                   },
                   "max_value": {
                     "type": "integer",
                     "format": "int64",
                     "deprecated": false,
+                    "description": "The largest value accepted for each element. Present only for numeric elements with an upper bound.\n",
                     "example": null
                   },
                   "min_chars": {
                     "type": "integer",
                     "format": "int32",
                     "deprecated": false,
+                    "description": "The minimum number of characters accepted for each element. Present only for string elements with a minimum length.\n",
                     "example": null
                   },
                   "max_chars": {
                     "type": "integer",
                     "format": "int32",
                     "deprecated": false,
+                    "description": "The maximum number of characters accepted for each element. Present only for string elements with a length limit.\n",
                     "example": null
                   },
                   "allowed_values": {
@@ -266923,6 +266926,7 @@
                       "type": "integer",
                       "format": "int32",
                       "deprecated": false,
+                      "description": "The minimum number of characters accepted. Present only for string operands with a minimum length.\n",
                       "example": null
                     },
                     "max_chars": {
@@ -266936,12 +266940,14 @@
                       "type": "integer",
                       "format": "int32",
                       "deprecated": false,
+                      "description": "The minimum number of elements accepted. Present only for list operands with a lower bound on the number of elements.\n",
                       "example": null
                     },
                     "max_size": {
                       "type": "integer",
                       "format": "int32",
                       "deprecated": false,
+                      "description": "The maximum number of elements accepted. Present only for list operands with an upper bound on the number of elements.\n",
                       "example": null
                     },
                     "allowed_values": {
@@ -266993,24 +266999,28 @@
                           "type": "integer",
                           "format": "int64",
                           "deprecated": false,
+                          "description": "The smallest value accepted for each element. Present only for numeric elements with a lower bound.\n",
                           "example": null
                         },
                         "max_value": {
                           "type": "integer",
                           "format": "int64",
                           "deprecated": false,
+                          "description": "The largest value accepted for each element. Present only for numeric elements with an upper bound.\n",
                           "example": null
                         },
                         "min_chars": {
                           "type": "integer",
                           "format": "int32",
                           "deprecated": false,
+                          "description": "The minimum number of characters accepted for each element. Present only for string elements with a minimum length.\n",
                           "example": null
                         },
                         "max_chars": {
                           "type": "integer",
                           "format": "int32",
                           "deprecated": false,
+                          "description": "The maximum number of characters accepted for each element. Present only for string elements with a length limit.\n",
                           "example": null
                         },
                         "allowed_values": {
