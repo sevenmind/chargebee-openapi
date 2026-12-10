@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-08.964e35bf8a87
-  x-cb-api-version: 2
+  version: 2026-12-09.a05fb8bdc566
   x-cb-product-catalog-version: 1
+  x-cb-api-version: 2
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -3118,14 +3118,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       maxLength: 150
                       example: null
                     company:
@@ -10369,14 +10369,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       maxLength: 150
                       example: null
                     company:
@@ -19363,7 +19363,7 @@ paths:
           description: |
             optional, string filter
 
-            First name of the customer.
+            First name of the customer or their primary point of contact.
             **Supported operators :**
             is, is_not, starts_with, is_present
 
@@ -19402,7 +19402,7 @@ paths:
           description: |
             optional, string filter
 
-            Last name of the customer.
+            Last name of the customer or their primary point of contact.
             **Supported operators :**
             is, is_not, starts_with, is_present
 
@@ -20386,14 +20386,14 @@ paths:
                   type: string
                   deprecated: false
                   description: |
-                    First name of the customer.
+                    First name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 last_name:
                   type: string
                   deprecated: false
                   description: |
-                    Last name of the customer.
+                    Last name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 email:
@@ -24413,14 +24413,14 @@ paths:
                   type: string
                   deprecated: false
                   description: |
-                    First name of the customer.
+                    First name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 last_name:
                   type: string
                   deprecated: false
                   description: |
-                    Last name of the customer.
+                    Last name of the customer or their primary point of contact.
                   maxLength: 150
                   example: null
                 email:
@@ -71825,14 +71825,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     company:
@@ -73227,14 +73227,14 @@ paths:
                       type: string
                       deprecated: false
                       description: |
-                        First name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        First name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     last_name:
                       type: string
                       deprecated: false
                       description: |
-                        Last name of the customer. If not provided it will be got from contact information entered in the hosted page
+                        Last name of the customer or their primary point of contact. If not provided it will be got from contact information entered in the hosted page
                       maxLength: 150
                       example: null
                     company:
@@ -108372,7 +108372,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       example: John
                       properties:
                         is:
@@ -108398,7 +108398,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       example: Clint
                       properties:
                         is:
@@ -113537,7 +113537,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       example: John
                       properties:
                         is:
@@ -113563,7 +113563,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       example: Clint
                       properties:
                         is:
@@ -115799,7 +115799,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        First name of the customer
+                        First name of the customer or their primary point of contact.
                       example: John
                       properties:
                         is:
@@ -115825,7 +115825,7 @@ paths:
                       type: object
                       deprecated: false
                       description: |
-                        Last name of the customer
+                        Last name of the customer or their primary point of contact.
                       example: Clint
                       properties:
                         is:
@@ -146568,14 +146568,14 @@ components:
           type: string
           deprecated: false
           description: |
-            First name of the customer
+            First name of the customer or their primary point of contact.
           maxLength: 150
           example: null
         last_name:
           type: string
           deprecated: false
           description: |
-            Last name of the customer
+            Last name of the customer or their primary point of contact.
           maxLength: 150
           example: null
         email:
