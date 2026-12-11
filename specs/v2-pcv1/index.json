@@ -7,9 +7,9 @@
       "url": "https://www.chargebee.com",
       "email": "support@chargebee.com"
     },
-    "version": "2026-12-09.a05fb8bdc566",
-    "x-cb-product-catalog-version": 1,
-    "x-cb-api-version": 2
+    "version": "2026-12-10.ec830f7950a3",
+    "x-cb-api-version": 2,
+    "x-cb-product-catalog-version": 1
   },
   "servers": [
     {
@@ -15633,7 +15633,7 @@
                   "contract_term_cancel_option": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "Required when the subscription has a contract term. Determines when to cancel the subscription along with the contract term.\n\n* terminate_immediately -\n  Cancels the subscription and contract term immediately. Sets the contract term's `status` to `terminated` and collects any termination fee, if applicable.\n\n  To specify the termination fee, include a single object in the `subscription_items` array. If not specified, the [default termination fee](/docs/api/contract_terms) is applied (if configured).\n* end_of_contract_term - Prevents the contract term from renewing and schedules the subscription for cancellation at the end of the contract term.\n* specific_date -\n  Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.\n\n  **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/1.0/sites-intro.html).\n* end_of_subscription_billing_term -\n  Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.\n\n  **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/1.0/sites-intro.html).\n",
+                    "description": "Required when the subscription has a contract term. Determines when to cancel the subscription along with the contract term.\n\n* terminate_immediately -\n  Cancels the subscription and contract term immediately. Sets the contract term's `status` to `terminated` and collects any termination fee, if applicable.\n\n  To specify the termination fee, include a single object in the `subscription_items` array. If not specified, the [default termination fee](/docs/api/contract_terms) is applied (if configured).\n* end_of_contract_term - Prevents the contract term from renewing and schedules the subscription for cancellation at the end of the contract term.\n* specific_date - Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.\n* end_of_subscription_billing_term - Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.\n",
                     "enum": [
                       "terminate_immediately",
                       "end_of_contract_term",
@@ -41426,9 +41426,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41436,14 +41436,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41462,9 +41462,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41472,14 +41472,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41498,9 +41498,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41508,14 +41508,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41534,9 +41534,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41544,14 +41544,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41570,9 +41570,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41580,14 +41580,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41606,9 +41606,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41616,14 +41616,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41642,9 +41642,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41652,14 +41652,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41678,9 +41678,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41688,14 +41688,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41714,9 +41714,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41724,14 +41724,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41750,9 +41750,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41760,14 +41760,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41786,9 +41786,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41796,14 +41796,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41822,9 +41822,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41832,14 +41832,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41858,9 +41858,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41868,14 +41868,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41894,9 +41894,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41904,14 +41904,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -41930,9 +41930,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -41940,14 +41940,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42542,9 +42542,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42552,14 +42552,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42578,9 +42578,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42588,14 +42588,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42614,9 +42614,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42624,14 +42624,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42650,9 +42650,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42660,14 +42660,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42686,9 +42686,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42696,14 +42696,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42722,9 +42722,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42732,14 +42732,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42758,9 +42758,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42768,14 +42768,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42794,9 +42794,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42804,14 +42804,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42830,9 +42830,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42840,14 +42840,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42866,9 +42866,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42876,14 +42876,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42902,9 +42902,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42912,14 +42912,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42938,9 +42938,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42948,14 +42948,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -42974,9 +42974,9 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "in": {
+                "is_not": {
                   "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
+                  "minLength": 1,
                   "example": null
                 },
                 "is": {
@@ -42984,14 +42984,14 @@
                   "minLength": 1,
                   "example": null
                 },
-                "not_in": {
+                "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "not_in": {
                   "type": "string",
-                  "minLength": 1,
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               },
@@ -56299,14 +56299,14 @@
               "deprecated": false,
               "example": "old_inv_001",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
@@ -56330,14 +56330,14 @@
                   "description": "This parameter is used to identify the PRN in the system and retrieve its corresponding payment information.\n**Note**:\nTo retrieve the PRN, the API requires either the invoice ID or the payment reference number to be provided by the user. If both values are missing, an error will be returned by the API.\n",
                   "example": "001234",
                   "properties": {
-                    "in": {
-                      "type": "string",
-                      "pattern": "^\\[(.*)(,.*)*\\]$",
-                      "example": null
-                    },
                     "is": {
                       "type": "string",
                       "minLength": 1,
+                      "example": null
+                    },
+                    "in": {
+                      "type": "string",
+                      "pattern": "^\\[(.*)(,.*)*\\]$",
                       "example": null
                     }
                   }
@@ -92157,7 +92157,7 @@
                   "contract_term_cancel_option": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "Required when the subscription has a contract term. Determines when to cancel the subscription along with the contract term.\n\n* terminate_immediately -\n  Cancels the subscription and contract term immediately. Sets the contract term's `status` to `terminated` and collects any termination fee, if applicable.\n\n  To specify the termination fee, include a single object in the `subscription_items` array. If not specified, the [default termination fee](/docs/api/contract_terms) is applied (if configured).\n* end_of_contract_term - Prevents the contract term from renewing and schedules the subscription for cancellation at the end of the contract term.\n* specific_date -\n  Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.\n\n  **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/1.0/sites-intro.html).\n* end_of_subscription_billing_term -\n  Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.\n\n  **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/1.0/sites-intro.html).\n",
+                    "description": "Required when the subscription has a contract term. Determines when to cancel the subscription along with the contract term.\n\n* terminate_immediately -\n  Cancels the subscription and contract term immediately. Sets the contract term's `status` to `terminated` and collects any termination fee, if applicable.\n\n  To specify the termination fee, include a single object in the `subscription_items` array. If not specified, the [default termination fee](/docs/api/contract_terms) is applied (if configured).\n* end_of_contract_term - Prevents the contract term from renewing and schedules the subscription for cancellation at the end of the contract term.\n* specific_date - Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.\n* end_of_subscription_billing_term - Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.\n",
                     "enum": [
                       "terminate_immediately",
                       "end_of_contract_term",
@@ -108259,14 +108259,14 @@
               "deprecated": false,
               "example": "day-pass-USD",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
@@ -128818,14 +128818,14 @@
                     "description": "List of itemPrice ids for which these coupons are applicable.\n",
                     "example": "day-pass-USD",
                     "properties": {
-                      "in": {
-                        "type": "string",
-                        "pattern": "^\\[(.*)(,.*)*\\]$",
-                        "example": null
-                      },
                       "is": {
                         "type": "string",
                         "minLength": 1,
+                        "example": null
+                      },
+                      "in": {
+                        "type": "string",
+                        "pattern": "^\\[(.*)(,.*)*\\]$",
                         "example": null
                       }
                     }
@@ -147896,14 +147896,14 @@
               "deprecated": false,
               "example": "HmaT0avT2mtbTL3mR",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
@@ -147922,14 +147922,14 @@
               "deprecated": false,
               "example": "einvoice_ref_123",
               "properties": {
-                "in": {
-                  "type": "string",
-                  "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
                 "is": {
                   "type": "string",
                   "minLength": 1,
+                  "example": null
+                },
+                "in": {
+                  "type": "string",
+                  "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 }
               }
