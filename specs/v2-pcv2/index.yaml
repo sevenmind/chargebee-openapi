@@ -5,7 +5,7 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-09.a05fb8bdc566
+  version: 2026-12-10.ec830f7950a3
   x-cb-product-catalog-version: 2
   x-cb-api-version: 2
 servers:
@@ -124,6 +124,8 @@ tags:
     description: When offering subscriptions of products or services, each entity that is made available for sale is represented by an "item" object.
   - name: ledger_account_balances
     description: Credit Grants ------------- A credit grant is a quantified allocation of credits given to a subscription through a configured [item price](/docs/api/item_prices) or via the [allocate](/docs/api/ledger_operations/allocate) operation, consumed over time through ledger operations.
+  - name: ledger_entries
+    description: A ledger entry is the lowest-level, immutable record of a single movement of credit grants against one [grant block](/docs/api/grant_blocks).
   - name: ledger_operations
     description: A ledger operation represents a single action recorded in the ledger that results in a state change.
   - name: metered_features
@@ -4124,14 +4126,8 @@ paths:
 
                       To specify the termination fee, include a single object in the `subscription_items` array. If not specified, the [default termination fee](/docs/api/contract_terms) is applied (if configured).
                     * end_of_contract_term - Prevents the contract term from renewing and schedules the subscription for cancellation at the end of the contract term.
-                    * specific_date -
-                      Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.
-
-                      **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/2.0/sites-intro.html).
-                    * end_of_subscription_billing_term -
-                      Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.
-
-                      **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/2.0/sites-intro.html).
+                    * specific_date - Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.
+                    * end_of_subscription_billing_term - Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.
                   enum:
                     - terminate_immediately
                     - end_of_contract_term
@@ -37572,13 +37568,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37608,13 +37604,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37644,13 +37640,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37680,13 +37676,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37716,13 +37712,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37752,13 +37748,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37788,13 +37784,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37824,13 +37820,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37860,13 +37856,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37896,13 +37892,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37932,13 +37928,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -37968,13 +37964,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38004,13 +38000,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38040,13 +38036,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38076,13 +38072,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38601,13 +38597,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38637,13 +38633,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38673,13 +38669,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38709,13 +38705,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38745,13 +38741,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38781,13 +38777,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38817,13 +38813,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38853,13 +38849,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38889,13 +38885,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38925,13 +38921,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38961,13 +38957,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -38997,13 +38993,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -39033,13 +39029,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -51598,13 +51594,13 @@ paths:
             deprecated: false
             example: old_inv_001
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: payment_reference_number
           in: query
@@ -51627,13 +51623,13 @@ paths:
                   To retrieve the PRN, the API requires either the invoice ID or the payment reference number to be provided by the user. If both values are missing, an error will be returned by the API.
                 example: "001234"
                 properties:
-                  in:
-                    type: string
-                    pattern: ^\[(.*)(,.*)*\]$
-                    example: null
                   is:
                     type: string
                     minLength: 1
+                    example: null
+                  in:
+                    type: string
+                    pattern: ^\[(.*)(,.*)*\]$
                     example: null
             example: null
       responses:
@@ -82873,14 +82869,8 @@ paths:
 
                       To specify the termination fee, include a single object in the `subscription_items` array. If not specified, the [default termination fee](/docs/api/contract_terms) is applied (if configured).
                     * end_of_contract_term - Prevents the contract term from renewing and schedules the subscription for cancellation at the end of the contract term.
-                    * specific_date -
-                      Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.
-
-                      **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/2.0/sites-intro.html).
-                    * end_of_subscription_billing_term -
-                      Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.
-
-                      **Note** : Contact [Chargebee Support](https://www.chargebee.com/docs/billing/2.0/kb/getting-started/how-to-contact-chargebees-support-team?utm_source=docs_api&utm_medium=content&utm_campaign=support) to enable this option for your [Chargebee site](https://www.chargebee.com/docs/2.0/sites-intro.html).
+                    * specific_date - Cancels the subscription and contract term on the date specified by `cancel_at`. Sets `action_at_term_end` to `cancel`.
+                    * end_of_subscription_billing_term - Cancels the subscription and contract term at the end of the current billing cycle. Sets `action_at_term_end` to `cancel`.
                   enum:
                     - terminate_immediately
                     - end_of_contract_term
@@ -100591,13 +100581,13 @@ paths:
             deprecated: false
             example: day-pass-USD
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
       responses:
         "200":
@@ -116859,6 +116849,19 @@ paths:
                         , or `draft`.
                       example: SCHEDULED
                       properties:
+                        is:
+                          type: string
+                          description: |-
+                            * `scheduled` - Status of the subscription schedule on creation. 
+                            * `succeeded` - The execution status of the schedule if success. 
+                            * `failed` - The execution status of the schedule if failed. 
+                            * `draft` - Status of the subscription schedule considering as draft
+                          enum:
+                            - scheduled
+                            - succeeded
+                            - failed
+                            - draft
+                          example: null
                         in:
                           type: string
                           description: |-
@@ -116873,19 +116876,6 @@ paths:
                             - draft
                           pattern: ^\[(scheduled|succeeded|failed|draft)(,(scheduled|succeeded|failed|draft))*\]$
                           example: null
-                        is:
-                          type: string
-                          description: |-
-                            * `scheduled` - Status of the subscription schedule on creation. 
-                            * `succeeded` - The execution status of the schedule if success. 
-                            * `failed` - The execution status of the schedule if failed. 
-                            * `draft` - Status of the subscription schedule considering as draft
-                          enum:
-                            - scheduled
-                            - succeeded
-                            - failed
-                            - draft
-                          example: null
                     subscription_id:
                       type: object
                       deprecated: false
@@ -116893,13 +116883,13 @@ paths:
                         The ID of the subscription for which the ramp was created. Use this filter to export ramps that belong to specific subscriptions.
                       example: 8gsnbYfsMLds
                       properties:
-                        in:
-                          type: string
-                          pattern: ^\[(.*)(,.*)*\]$
-                          example: null
                         is:
                           type: string
                           minLength: 1
+                          example: null
+                        in:
+                          type: string
+                          pattern: ^\[(.*)(,.*)*\]$
                           example: null
                     effective_from:
                       type: object
@@ -117512,16 +117502,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
+                    is:
+                      type: string
+                      minLength: 1
+                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
-                      example: null
-                    is:
-                      type: string
-                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -118936,16 +118926,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
+                    is:
+                      type: string
+                      minLength: 1
+                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
-                      example: null
-                    is:
-                      type: string
-                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -119356,16 +119346,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
+                    is:
+                      type: string
+                      minLength: 1
+                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
-                      example: null
-                    is:
-                      type: string
-                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -122366,13 +122356,13 @@ paths:
                         **Supported operators:** is, in
                       example: user-licenses
                       properties:
-                        in:
-                          type: string
-                          pattern: ^\[(.*)(,.*)*\]$
-                          example: null
                         is:
                           type: string
                           minLength: 1
+                          example: null
+                        in:
+                          type: string
+                          pattern: ^\[(.*)(,.*)*\]$
                           example: null
                     entity_type:
                       type: object
@@ -122382,6 +122372,21 @@ paths:
                         **Supported operators:** is, in
                       example: plan_price
                       properties:
+                        is:
+                          type: string
+                          description: |-
+                            * `plan` - Plan
+                            * `addon` - Addon
+                            * `charge` - Charge
+                            * `plan_price` - Plan Price
+                            * `addon_price` - Addon Price
+                          enum:
+                            - plan
+                            - addon
+                            - charge
+                            - plan_price
+                            - addon_price
+                          example: null
                         in:
                           type: string
                           description: |-
@@ -122398,21 +122403,6 @@ paths:
                             - addon_price
                           pattern: ^\[(plan|addon|charge|plan_price|addon_price)(,(plan|addon|charge|plan_price|addon_price))*\]$
                           example: null
-                        is:
-                          type: string
-                          description: |-
-                            * `plan` - Plan
-                            * `addon` - Addon
-                            * `charge` - Charge
-                            * `plan_price` - Plan Price
-                            * `addon_price` - Addon Price
-                          enum:
-                            - plan
-                            - addon
-                            - charge
-                            - plan_price
-                            - addon_price
-                          example: null
                     entity_id:
                       type: object
                       deprecated: false
@@ -122421,13 +122411,13 @@ paths:
                         **Supported operators:** is, in
                       example: usd-professional-monthly
                       properties:
-                        in:
-                          type: string
-                          pattern: ^\[(.*)(,.*)*\]$
-                          example: null
                         is:
                           type: string
                           minLength: 1
+                          example: null
+                        in:
+                          type: string
+                          pattern: ^\[(.*)(,.*)*\]$
                           example: null
                   example: null
               example: null
@@ -126356,13 +126346,13 @@ paths:
                     *applicable_item_price_ids\[in\] = "day-pass-USD"*
                   example: day-pass-USD
                   properties:
-                    in:
-                      type: string
-                      pattern: ^\[(.*)(,.*)*\]$
-                      example: null
                     is:
                       type: string
                       minLength: 1
+                      example: null
+                    in:
+                      type: string
+                      pattern: ^\[(.*)(,.*)*\]$
                       example: null
                 coupon:
                   type: object
@@ -127948,16 +127938,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
+                    is:
+                      type: string
+                      minLength: 1
+                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
-                      example: null
-                    is:
-                      type: string
-                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -131685,16 +131675,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -136396,16 +136386,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -138631,16 +138621,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -142069,16 +142059,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -146800,16 +146790,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
-                example: null
-              is:
-                type: string
-                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -150515,6 +150505,15 @@ paths:
             deprecated: false
             example: active
             properties:
+              is:
+                type: string
+                description: |-
+                  * `active` - The credit unit is active.
+                  * `archived` - The credit unit is archived; it can be reactivated.
+                enum:
+                  - active
+                  - archived
+                example: null
               in:
                 type: string
                 description: |-
@@ -150524,15 +150523,6 @@ paths:
                   - active
                   - archived
                 pattern: ^\[(active|archived)(,(active|archived))*\]$
-                example: null
-              is:
-                type: string
-                description: |-
-                  * `active` - The credit unit is active.
-                  * `archived` - The credit unit is archived; it can be reactivated.
-                enum:
-                  - active
-                  - archived
                 example: null
         - name: id
           in: query
@@ -150554,13 +150544,13 @@ paths:
             deprecated: false
             example: ai-tokens
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
       responses:
         "200":
@@ -153620,13 +153610,13 @@ paths:
             deprecated: false
             example: user-licenses
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: entity_type
           in: query
@@ -153651,6 +153641,21 @@ paths:
             deprecated: false
             example: plan_price
             properties:
+              is:
+                type: string
+                description: |-
+                  * `plan` - Plan
+                  * `addon` - Addon
+                  * `charge` - Charge
+                  * `plan_price` - Plan Price
+                  * `addon_price` - Addon Price
+                enum:
+                  - plan
+                  - addon
+                  - charge
+                  - plan_price
+                  - addon_price
+                example: null
               in:
                 type: string
                 description: |-
@@ -153666,21 +153671,6 @@ paths:
                   - plan_price
                   - addon_price
                 pattern: ^\[(plan|addon|charge|plan_price|addon_price)(,(plan|addon|charge|plan_price|addon_price))*\]$
-                example: null
-              is:
-                type: string
-                description: |-
-                  * `plan` - Plan
-                  * `addon` - Addon
-                  * `charge` - Charge
-                  * `plan_price` - Plan Price
-                  * `addon_price` - Addon Price
-                enum:
-                  - plan
-                  - addon
-                  - charge
-                  - plan_price
-                  - addon_price
                 example: null
         - name: entity_id
           in: query
@@ -153704,13 +153694,13 @@ paths:
             deprecated: false
             example: usd-professional-monthly
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
       responses:
         "200":
@@ -162690,6 +162680,27 @@ paths:
             deprecated: false
             example: subscription_reactivation
             properties:
+              is:
+                type: string
+                description: |-
+                  * `unbilled_charges` - Unbilled Charges
+                  * `update_subscriptions` - Update Subscriptions
+                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
+                  * `subscription_reactivation` - Subscription Reactivation
+                  * `trial_end_actions` - Trial End Actions
+                  * `price_override` - Price Override
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                enum:
+                  - unbilled_charges
+                  - update_subscriptions
+                  - backdating_subscriptions_and_invoices
+                  - subscription_reactivation
+                  - trial_end_actions
+                  - price_override
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
+                example: null
               in:
                 type: string
                 description: |-
@@ -162711,27 +162722,6 @@ paths:
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
                 pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
-                example: null
-              is:
-                type: string
-                description: |-
-                  * `unbilled_charges` - Unbilled Charges
-                  * `update_subscriptions` - Update Subscriptions
-                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
-                  * `subscription_reactivation` - Subscription Reactivation
-                  * `trial_end_actions` - Trial End Actions
-                  * `price_override` - Price Override
-                  * `advanced_invoices` - Advance Invoices
-                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
-                enum:
-                  - unbilled_charges
-                  - update_subscriptions
-                  - backdating_subscriptions_and_invoices
-                  - subscription_reactivation
-                  - trial_end_actions
-                  - price_override
-                  - advanced_invoices
-                  - auto_adjust_low_amount_due_invoices
                 example: null
       responses:
         "200":
@@ -163229,6 +163219,27 @@ paths:
             deprecated: false
             example: subscription_reactivation
             properties:
+              is:
+                type: string
+                description: |-
+                  * `unbilled_charges` - Unbilled Charges
+                  * `update_subscriptions` - Update Subscriptions
+                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
+                  * `subscription_reactivation` - Subscription Reactivation
+                  * `trial_end_actions` - Trial End Actions
+                  * `price_override` - Price Override
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                enum:
+                  - unbilled_charges
+                  - update_subscriptions
+                  - backdating_subscriptions_and_invoices
+                  - subscription_reactivation
+                  - trial_end_actions
+                  - price_override
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
+                example: null
               in:
                 type: string
                 description: |-
@@ -163250,27 +163261,6 @@ paths:
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
                 pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
-                example: null
-              is:
-                type: string
-                description: |-
-                  * `unbilled_charges` - Unbilled Charges
-                  * `update_subscriptions` - Update Subscriptions
-                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
-                  * `subscription_reactivation` - Subscription Reactivation
-                  * `trial_end_actions` - Trial End Actions
-                  * `price_override` - Price Override
-                  * `advanced_invoices` - Advance Invoices
-                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
-                enum:
-                  - unbilled_charges
-                  - update_subscriptions
-                  - backdating_subscriptions_and_invoices
-                  - subscription_reactivation
-                  - trial_end_actions
-                  - price_override
-                  - advanced_invoices
-                  - auto_adjust_low_amount_due_invoices
                 example: null
       responses:
         "200":
@@ -166048,6 +166038,19 @@ paths:
             deprecated: false
             example: SCHEDULED
             properties:
+              is:
+                type: string
+                description: |-
+                  * `scheduled` - Status of the subscription schedule on creation. 
+                  * `succeeded` - The execution status of the schedule if success. 
+                  * `failed` - The execution status of the schedule if failed. 
+                  * `draft` - Status of the subscription schedule considering as draft
+                enum:
+                  - scheduled
+                  - succeeded
+                  - failed
+                  - draft
+                example: null
               in:
                 type: string
                 description: |-
@@ -166061,19 +166064,6 @@ paths:
                   - failed
                   - draft
                 pattern: ^\[(scheduled|succeeded|failed|draft)(,(scheduled|succeeded|failed|draft))*\]$
-                example: null
-              is:
-                type: string
-                description: |-
-                  * `scheduled` - Status of the subscription schedule on creation. 
-                  * `succeeded` - The execution status of the schedule if success. 
-                  * `failed` - The execution status of the schedule if failed. 
-                  * `draft` - Status of the subscription schedule considering as draft
-                enum:
-                  - scheduled
-                  - succeeded
-                  - failed
-                  - draft
                 example: null
         - name: subscription_id
           in: query
@@ -166099,13 +166089,13 @@ paths:
             deprecated: false
             example: 8gsnbYfsMLds
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: effective_from
           in: query
@@ -175129,7 +175119,11 @@ paths:
             deprecated: false
             example: "1777556762"
             properties:
-              after:
+              between:
+                type: string
+                pattern: ^\[\d{10},\d{10}\]$
+                example: null
+              "on":
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -175139,14 +175133,10 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              "on":
+              after:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
-                example: null
-              between:
-                type: string
-                pattern: ^\[\d{10},\d{10}\]$
                 example: null
         - name: purchased_at
           in: query
@@ -175169,7 +175159,11 @@ paths:
             deprecated: false
             example: "1777556271"
             properties:
-              after:
+              between:
+                type: string
+                pattern: ^\[\d{10},\d{10}\]$
+                example: null
+              "on":
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -175179,14 +175173,10 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              "on":
+              after:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
-                example: null
-              between:
-                type: string
-                pattern: ^\[\d{10},\d{10}\]$
                 example: null
         - name: sort_by
           in: query
@@ -179425,6 +179415,667 @@ paths:
       deprecated: false
       security:
         - BasicAuth: []
+  /metered_features/{metered-feature-id}/meter_configurations/remove:
+    post:
+      tags:
+        - metered_features
+      summary: Remove configuration of a metered feature
+      operationId: remove_configuration_of_a_metered_feature
+      parameters:
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-event-actions
+          in: header
+          description: skip all actions to be done on the events
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-actions'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip all actions to be done on the events
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-email
+          in: header
+          description: skip only emails
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-email'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip only emails
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-webhook
+          in: header
+          description: ' skip only webhooks'
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-webhook'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: ' skip only webhooks'
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: metered-feature-id
+          in: path
+          required: true
+          deprecated: false
+          $ref: '#/components/parameters/metered-feature-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            example: null
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                meter_configurations:
+                  type: object
+                  deprecated: false
+                  properties:
+                    name:
+                      type: array
+                      items:
+                        type: string
+                        deprecated: false
+                        enum:
+                          - usage_pdf_breakdown
+                        example: null
+                      example: null
+                  required:
+                    - name
+                  example: null
+              example: null
+            encoding:
+              meter_configurations:
+                style: deepObject
+                explode: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  meter_configuration:
+                    $ref: '#/components/schemas/MeterConfiguration'
+                    description: Resource object representing meter_configuration
+                required:
+                  - meter_configuration
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
+  /metered_features/{metered-feature-id}/meter_configurations:
+    get:
+      tags:
+        - metered_features
+      summary: List configurations of a metered feature
+      operationId: list_configurations_of_a_metered_feature
+      parameters:
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: metered-feature-id
+          in: path
+          required: true
+          deprecated: false
+          $ref: '#/components/parameters/metered-feature-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            example: null
+        - name: limit
+          in: query
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/limit'
+          style: form
+          explode: true
+          schema:
+            type: integer
+            format: int32
+            default: 10
+            description: The number of resources to be returned.
+            maximum: 100
+            minimum: 1
+            example: null
+        - name: offset
+          in: query
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/offset'
+          style: form
+          explode: true
+          schema:
+            type: string
+            description: Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set 'offset' to the value of 'next_offset' obtained in the previous iteration of the API call.
+            maxLength: 1000
+            example: null
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  list:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        meter_configuration:
+                          $ref: '#/components/schemas/MeterConfiguration'
+                          description: Resource object representing meter_configuration
+                      required:
+                        - meter_configuration
+                      example: null
+                    example: null
+                  next_offset:
+                    type: string
+                    description: This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
+                    maxLength: 1000
+                    example: null
+                required:
+                  - list
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
+    post:
+      tags:
+        - metered_features
+      summary: Upsert configurations of a metered feature
+      operationId: upsert_configurations_of_a_metered_feature
+      parameters:
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-event-actions
+          in: header
+          description: skip all actions to be done on the events
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-actions'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip all actions to be done on the events
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-email
+          in: header
+          description: skip only emails
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-email'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip only emails
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-webhook
+          in: header
+          description: ' skip only webhooks'
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-webhook'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: ' skip only webhooks'
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: metered-feature-id
+          in: path
+          required: true
+          deprecated: false
+          $ref: '#/components/parameters/metered-feature-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            example: null
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                meter_configurations:
+                  type: object
+                  deprecated: false
+                  properties:
+                    name:
+                      type: array
+                      items:
+                        type: string
+                        deprecated: false
+                        enum:
+                          - usage_pdf_breakdown
+                        example: null
+                      example: null
+                    value:
+                      type: array
+                      items:
+                        type: object
+                        additionalProperties: true
+                        deprecated: false
+                        example: null
+                      example: null
+                  required:
+                    - name
+                    - value
+                  example: null
+              example: null
+            encoding:
+              meter_configurations:
+                style: deepObject
+                explode: true
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  meter_configuration:
+                    $ref: '#/components/schemas/MeterConfiguration'
+                    description: Resource object representing meter_configuration
+                required:
+                  - meter_configuration
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
   /usage_files/{usage-file-id}/processing_status:
     get:
       tags:
@@ -180021,13 +180672,13 @@ paths:
             deprecated: false
             example: HmaT0avT2mtbTL3mR
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: reference_id
           in: query
@@ -180049,13 +180700,13 @@ paths:
             deprecated: false
             example: einvoice_ref_123
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: updated_at
           in: query
@@ -188667,13 +189318,13 @@ paths:
                 type: string
                 minLength: 1
                 example: null
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               not_in:
                 type: string
@@ -192728,18 +193379,12 @@ paths:
       deprecated: false
       security:
         - BasicAuth: []
-  /metered_features/{metered-feature-id}/remove_credit_rate_override:
+  /metered_features/{metered-feature-id}/cancel_scheduled_credit_rate_change:
     post:
       tags:
         - metered_features
-      summary: Remove a credit rate override
-      description: |
-        Removes a subscription's credit rate override. The subscription goes back to the feature-level credit rate that applies to it. To use the removed override's pricing again, set a new override with those values.  
-
-        ### Prerequisites \& Constraints
-
-        * The subscription must have an override for the metered feature.
-      operationId: remove_a_credit_rate_override
+      summary: Cancel a scheduled credit rate change
+      operationId: cancel_a_scheduled_credit_rate_change
       parameters:
         - name: chargebee-request-origin-device
           in: header
@@ -192863,22 +193508,13 @@ paths:
             schema:
               type: object
               properties:
-                subscription_id:
-                  type: string
+                version:
+                  type: integer
+                  format: int64
                   deprecated: false
-                  description: |
-                    The identifier of the [subscription](/docs/api/subscriptions) whose override is removed.
-                  maxLength: 50
-                  example: null
-                note:
-                  type: string
-                  deprecated: false
-                  description: |
-                    The reason for removing the override, shown in the version history.
-                  maxLength: 500
                   example: null
               required:
-                - subscription_id
+                - version
               example: null
             encoding: {}
       responses:
@@ -192889,295 +193525,12 @@ paths:
               schema:
                 type: object
                 properties:
-                  credit_rate_override:
-                    $ref: '#/components/schemas/CreditRateOverride'
+                  credit_rate:
+                    $ref: '#/components/schemas/CreditRate'
                     description: |
-                      The latest version of the override.
+                      The credit rate that was created, as version `0`.
                 required:
-                  - credit_rate_override
-                example: null
-        "400":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/400'
-        "401":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/401'
-        "403":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/403'
-        "404":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/404'
-        "405":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/405'
-        "409":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/409'
-        "422":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/422'
-        "429":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/429'
-        "500":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/500'
-        "503":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/503'
-      deprecated: false
-      security:
-        - BasicAuth: []
-  /metered_features/{metered-feature-id}/set_credit_rate_override:
-    post:
-      tags:
-        - metered_features
-      summary: Set a credit rate override
-      description: |
-        Sets the credit rate override for a subscription. If the subscription has no override for the metered feature, this creates one as version `0`. If it already has one, this replaces it with a new version. Either way the override applies as soon as it is set, in place of the feature-level credit rate, and usage that was already converted into credits is not re-priced.
-
-        The request describes the whole override: nothing is carried over from the previous version, so pass every field you want the override to have. The credit unit is taken from the feature-level credit rate and cannot be changed.
-
-        The new override version stores this value in `credit_rate_version`: the version of the feature-level credit rate the subscription would use without an override.  
-
-        ### Prerequisites \& Constraints
-
-        * The metered feature must already have a feature-level credit rate.  
-
-        ### Implementation Notes
-
-        * To return the subscription to the feature-level credit rate, use [Remove a credit rate override](/docs/api/credit_rates/remove-a-credit-rate-override).
-      operationId: set_a_credit_rate_override
-      parameters:
-        - name: chargebee-request-origin-device
-          in: header
-          description: The device from which the customer has made the request
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-device'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: The device from which the customer has made the request
-            example: Android
-        - name: chargebee-request-origin-user
-          in: header
-          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-user'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            format: email
-            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
-            example: user@example.com
-        - name: chargebee-request-origin-user-encoded
-          in: header
-          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            format: email
-            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
-            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
-        - name: chargebee-request-origin-ip
-          in: header
-          description: The IP address of the customer where the request originated
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-ip'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: The IP address of the customer where the request originated
-            example: 192.168.1.2
-            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
-        - name: chargebee-event-actions
-          in: header
-          description: skip all actions to be done on the events
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-event-actions'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: skip all actions to be done on the events
-            enum:
-              - all-disabled
-            example: null
-        - name: chargebee-event-email
-          in: header
-          description: skip only emails
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-event-email'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: skip only emails
-            enum:
-              - all-disabled
-            example: null
-        - name: chargebee-event-webhook
-          in: header
-          description: ' skip only webhooks'
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-event-webhook'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: ' skip only webhooks'
-            enum:
-              - all-disabled
-            example: null
-        - name: chargebee-business-entity-id
-          in: header
-          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-business-entity-id'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
-            maxLength: 50
-            example: null
-        - name: metered-feature-id
-          in: path
-          required: true
-          deprecated: false
-          $ref: '#/components/parameters/metered-feature-id'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            example: null
-      requestBody:
-        content:
-          application/x-www-form-urlencoded:
-            schema:
-              type: object
-              properties:
-                subscription_id:
-                  type: string
-                  deprecated: false
-                  description: |
-                    The identifier of the [subscription](/docs/api/subscriptions) the override applies to.
-                  maxLength: 50
-                  example: null
-                conversion_model:
-                  type: string
-                  deprecated: false
-                  description: |
-                    Determines how usage is converted into credits for this subscription. See [Conversion models](/docs/api/credit_rates#conversion-models).
-
-                    * package - Usage is charged in packages of `package_size` units, and each package costs `credit_cost` credits. Packages are counted on the total usage in the billing term, and a partly used package is charged as a full package.
-                    * unit - Every unit of usage costs `credit_cost` credits. Do not pass `package_size`.
-                  enum:
-                    - unit
-                    - package
-                  example: null
-                package_size:
-                  type: number
-                  format: decimal
-                  deprecated: false
-                  description: |
-                    The number of usage units in one package.  
-                    **Required if**
-
-                    * `conversion_model` is `package`.  
-                    **Constraints**
-
-                    * Must be greater than `0`.
-                    * Supports up to 9 decimal places.
-                    * Not accepted when `conversion_model` is `unit`.
-                  maximum: 1000000000
-                  minimum: 0.0000000010
-                  example: null
-                credit_cost:
-                  type: number
-                  format: decimal
-                  deprecated: false
-                  description: |
-                    The credits charged for each unit of usage when `conversion_model` is `unit`, or for each package of `package_size` units when `conversion_model` is `package`.  
-                    **Constraints**
-
-                    * Must be greater than or equal to `0`.
-                    * Supports up to 9 decimal places.
-                  maximum: 1000000000
-                  minimum: 0
-                  example: null
-                note:
-                  type: string
-                  deprecated: false
-                  description: |
-                    The reason for this change, shown in the version history.
-                  maxLength: 500
-                  example: null
-              required:
-                - conversion_model
-                - credit_cost
-                - subscription_id
-              example: null
-            encoding: {}
-      responses:
-        "200":
-          description: OK
-          content:
-            application/json:
-              schema:
-                type: object
-                properties:
-                  credit_rate_override:
-                    $ref: '#/components/schemas/CreditRateOverride'
-                    description: |
-                      The latest version of the override.
-                required:
-                  - credit_rate_override
+                  - credit_rate
                 example: null
         "400":
           description: on error
@@ -193400,6 +193753,11 @@ paths:
                     - end_of_term
                     - immediately
                   example: null
+                effective_from:
+                  type: integer
+                  format: int64
+                  deprecated: false
+                  example: null
                 conversion_model:
                   type: string
                   deprecated: false
@@ -193467,188 +193825,6 @@ paths:
                       The credit rate that was created, as version `0`.
                 required:
                   - credit_rate
-                example: null
-        "400":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/400'
-        "401":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/401'
-        "403":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/403'
-        "404":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/404'
-        "405":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/405'
-        "409":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/409'
-        "422":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/422'
-        "429":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/429'
-        "500":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/500'
-        "503":
-          description: on error
-          content:
-            application/json:
-              schema:
-                $ref: '#/components/schemas/503'
-      deprecated: false
-      security:
-        - BasicAuth: []
-  /metered_features/{metered-feature-id}/credit_rate_override:
-    get:
-      tags:
-        - metered_features
-      summary: Retrieve a credit rate override
-      description: |
-        Retrieves the latest version of a subscription's credit rate override for a metered feature.  
-
-        ### Prerequisites \& Constraints
-
-        * The subscription must have an override for the metered feature.  
-
-        ### Implementation Notes
-
-        * This operation returns only overrides. It fails when the subscription has no override and uses the feature-level credit rate. To see the rate that applies to a subscription either way, use [List credit rates for a subscription](/docs/api/subscription_credit_rates/list-credit-rates-for-a-subscription) with `metered_feature_id[is]`.
-      operationId: retrieve_a_credit_rate_override
-      parameters:
-        - name: subscription_id
-          in: query
-          description: |
-            The identifier of the [subscription](/docs/api/subscriptions) whose override is retrieved.
-          required: true
-          deprecated: false
-          style: form
-          explode: true
-          schema:
-            type: string
-            deprecated: false
-            maxLength: 50
-            example: null
-        - name: chargebee-request-origin-device
-          in: header
-          description: The device from which the customer has made the request
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-device'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: The device from which the customer has made the request
-            example: Android
-        - name: chargebee-request-origin-user
-          in: header
-          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-user'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            format: email
-            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
-            example: user@example.com
-        - name: chargebee-request-origin-user-encoded
-          in: header
-          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            format: email
-            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
-            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
-        - name: chargebee-request-origin-ip
-          in: header
-          description: The IP address of the customer where the request originated
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-request-origin-ip'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: The IP address of the customer where the request originated
-            example: 192.168.1.2
-            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
-        - name: chargebee-business-entity-id
-          in: header
-          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
-          required: false
-          deprecated: false
-          $ref: '#/components/parameters/chargebee-business-entity-id'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
-            maxLength: 50
-            example: null
-        - name: metered-feature-id
-          in: path
-          required: true
-          deprecated: false
-          $ref: '#/components/parameters/metered-feature-id'
-          style: simple
-          explode: false
-          schema:
-            type: string
-            example: null
-      responses:
-        "200":
-          description: OK
-          content:
-            application/json:
-              schema:
-                type: object
-                properties:
-                  credit_rate_override:
-                    $ref: '#/components/schemas/CreditRateOverride'
-                    description: |
-                      The latest version of the override.
-                required:
-                  - credit_rate_override
                 example: null
         "400":
           description: on error
@@ -193994,6 +194170,864 @@ paths:
       deprecated: false
       security:
         - BasicAuth: []
+  /metered_features/{metered-feature-id}/remove_credit_rate_override:
+    post:
+      tags:
+        - metered_features
+      summary: Remove a credit rate override
+      operationId: remove_a_credit_rate_override
+      parameters:
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-event-actions
+          in: header
+          description: skip all actions to be done on the events
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-actions'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip all actions to be done on the events
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-email
+          in: header
+          description: skip only emails
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-email'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip only emails
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-webhook
+          in: header
+          description: ' skip only webhooks'
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-webhook'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: ' skip only webhooks'
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: metered-feature-id
+          in: path
+          required: true
+          deprecated: false
+          $ref: '#/components/parameters/metered-feature-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            example: null
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                subscription_id:
+                  type: string
+                  deprecated: false
+                  maxLength: 50
+                  example: null
+                note:
+                  type: string
+                  deprecated: false
+                  maxLength: 500
+                  example: null
+              required:
+                - subscription_id
+              example: null
+            encoding: {}
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  credit_rate_override:
+                    $ref: '#/components/schemas/CreditRateOverride'
+                    description: Resource object representing credit_rate_override
+                required:
+                  - credit_rate_override
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
+  /metered_features/{metered-feature-id}/set_credit_rate_override:
+    post:
+      tags:
+        - metered_features
+      summary: Set a credit rate override
+      operationId: set_a_credit_rate_override
+      parameters:
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-event-actions
+          in: header
+          description: skip all actions to be done on the events
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-actions'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip all actions to be done on the events
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-email
+          in: header
+          description: skip only emails
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-email'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip only emails
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-webhook
+          in: header
+          description: ' skip only webhooks'
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-webhook'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: ' skip only webhooks'
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: metered-feature-id
+          in: path
+          required: true
+          deprecated: false
+          $ref: '#/components/parameters/metered-feature-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            example: null
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                subscription_id:
+                  type: string
+                  deprecated: false
+                  maxLength: 50
+                  example: null
+                conversion_model:
+                  type: string
+                  deprecated: false
+                  enum:
+                    - unit
+                    - package
+                  example: null
+                package_size:
+                  type: number
+                  format: decimal
+                  deprecated: false
+                  maximum: 1000000000
+                  minimum: 0.0000000010
+                  example: null
+                credit_cost:
+                  type: number
+                  format: decimal
+                  deprecated: false
+                  maximum: 1000000000
+                  minimum: 0
+                  example: null
+                effective_from:
+                  type: integer
+                  format: int64
+                  deprecated: false
+                  example: null
+                note:
+                  type: string
+                  deprecated: false
+                  maxLength: 500
+                  example: null
+              required:
+                - conversion_model
+                - credit_cost
+                - subscription_id
+              example: null
+            encoding: {}
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  credit_rate_override:
+                    $ref: '#/components/schemas/CreditRateOverride'
+                    description: Resource object representing credit_rate_override
+                required:
+                  - credit_rate_override
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
+  /metered_features/{metered-feature-id}/credit_rate_override:
+    get:
+      tags:
+        - metered_features
+      summary: Retrieve a credit rate override
+      operationId: retrieve_a_credit_rate_override
+      parameters:
+        - name: subscription_id
+          in: query
+          required: true
+          deprecated: false
+          style: form
+          explode: true
+          schema:
+            type: string
+            deprecated: false
+            maxLength: 50
+            example: null
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: metered-feature-id
+          in: path
+          required: true
+          deprecated: false
+          $ref: '#/components/parameters/metered-feature-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            example: null
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  credit_rate_override:
+                    $ref: '#/components/schemas/CreditRateOverride'
+                    description: Resource object representing credit_rate_override
+                required:
+                  - credit_rate_override
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
+  /metered_features/{metered-feature-id}/cancel_scheduled_credit_rate_override_change:
+    post:
+      tags:
+        - metered_features
+      summary: Cancel a scheduled credit rate override change
+      operationId: cancel_a_scheduled_credit_rate_override_change
+      parameters:
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-event-actions
+          in: header
+          description: skip all actions to be done on the events
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-actions'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip all actions to be done on the events
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-email
+          in: header
+          description: skip only emails
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-email'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: skip only emails
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-event-webhook
+          in: header
+          description: ' skip only webhooks'
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-event-webhook'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: ' skip only webhooks'
+            enum:
+              - all-disabled
+            example: null
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: metered-feature-id
+          in: path
+          required: true
+          deprecated: false
+          $ref: '#/components/parameters/metered-feature-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            example: null
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              properties:
+                subscription_id:
+                  type: string
+                  deprecated: false
+                  maxLength: 50
+                  example: null
+                version:
+                  type: integer
+                  format: int64
+                  deprecated: false
+                  example: null
+              required:
+                - subscription_id
+                - version
+              example: null
+            encoding: {}
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  credit_rate_override:
+                    $ref: '#/components/schemas/CreditRateOverride'
+                    description: Resource object representing credit_rate_override
+                required:
+                  - credit_rate_override
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
   /subscriptions/{subscription-id}/credit_rates:
     get:
       tags:
@@ -194131,13 +195165,13 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
             example: null
         - name: credit_unit_id
@@ -196441,6 +197475,31 @@ paths:
             type: object
             deprecated: false
             properties:
+              is:
+                type: string
+                description: |-
+                  * `allocation` - Allocation Operation
+                  * `capture` - Capture Operation
+                  * `authorize` - Authorization Operation
+                  * `release_authorization` - Release Authorization Operation
+                  * `capture_authorization` - Capture Authorization Operation
+                  * `expiry` - Expiry Operation
+                  * `void` - Void Operation
+                  * `rollover` - Rollover Operation
+                  * `adjustment` - Overdraft Adjustment Operation
+                  * `overdraft_settlement` - Settle Overdraft Amount Operation
+                enum:
+                  - allocation
+                  - capture
+                  - authorize
+                  - release_authorization
+                  - capture_authorization
+                  - expiry
+                  - void
+                  - rollover
+                  - adjustment
+                  - overdraft_settlement
+                example: null
               in:
                 type: string
                 description: |-
@@ -196466,31 +197525,6 @@ paths:
                   - adjustment
                   - overdraft_settlement
                 pattern: ^\[(allocation|capture|authorize|release_authorization|capture_authorization|expiry|void|rollover|adjustment|overdraft_settlement)(,(allocation|capture|authorize|release_authorization|capture_authorization|expiry|void|rollover|adjustment|overdraft_settlement))*\]$
-                example: null
-              is:
-                type: string
-                description: |-
-                  * `allocation` - Allocation Operation
-                  * `capture` - Capture Operation
-                  * `authorize` - Authorization Operation
-                  * `release_authorization` - Release Authorization Operation
-                  * `capture_authorization` - Capture Authorization Operation
-                  * `expiry` - Expiry Operation
-                  * `void` - Void Operation
-                  * `rollover` - Rollover Operation
-                  * `adjustment` - Overdraft Adjustment Operation
-                  * `overdraft_settlement` - Settle Overdraft Amount Operation
-                enum:
-                  - allocation
-                  - capture
-                  - authorize
-                  - release_authorization
-                  - capture_authorization
-                  - expiry
-                  - void
-                  - rollover
-                  - adjustment
-                  - overdraft_settlement
                 example: null
             example: null
         - name: sort_by
@@ -196522,11 +197556,13 @@ paths:
                 type: string
                 enum:
                   - created_at
+                  - sequence_number
                 example: null
               desc:
                 type: string
                 enum:
                   - created_at
+                  - sequence_number
                 example: null
             example: null
       responses:
@@ -197487,6 +198523,318 @@ paths:
                     type: string
                     description: |
                       This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
+                    maxLength: 1000
+                    example: null
+                required:
+                  - list
+                example: null
+        "400":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/400'
+        "401":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/401'
+        "403":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/403'
+        "404":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/404'
+        "405":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/405'
+        "409":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/409'
+        "422":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/422'
+        "429":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/429'
+        "500":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/500'
+        "503":
+          description: on error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/503'
+      deprecated: false
+      security:
+        - BasicAuth: []
+  /ledger_entries:
+    get:
+      tags:
+        - ledger_entries
+      summary: List Ledger Entries
+      operationId: list_ledger_entries
+      parameters:
+        - name: chargebee-request-origin-device
+          in: header
+          description: The device from which the customer has made the request
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-device'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The device from which the customer has made the request
+            example: Android
+        - name: chargebee-request-origin-user
+          in: header
+          description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The email address of your customer/user. Use this when the email address has only ASCII characters.
+            example: user@example.com
+        - name: chargebee-request-origin-user-encoded
+          in: header
+          description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-user-encoded'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            format: email
+            description: The Base64-encoded email address of your customer/user. Use this if the email address has UTF-8 characters. When this header is provided, the header chargebee-request-origin-user is ignored.
+            example: dXNlci7QutCy0ZbRgtC+0YfQutCwQGV4YW1wbGUuY29t
+        - name: chargebee-request-origin-ip
+          in: header
+          description: The IP address of the customer where the request originated
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-request-origin-ip'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: The IP address of the customer where the request originated
+            example: 192.168.1.2
+            pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
+        - name: chargebee-business-entity-id
+          in: header
+          description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/chargebee-business-entity-id'
+          style: simple
+          explode: false
+          schema:
+            type: string
+            description: If the site has multiple business entities, you can use this custom HTTP header to specify the business entity for which Chargebee should perform the operation.
+            maxLength: 50
+            example: null
+        - name: limit
+          in: query
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/limit'
+          style: form
+          explode: true
+          schema:
+            type: integer
+            format: int32
+            default: 10
+            description: The number of resources to be returned.
+            maximum: 100
+            minimum: 1
+            example: null
+        - name: offset
+          in: query
+          required: false
+          deprecated: false
+          $ref: '#/components/parameters/offset'
+          style: form
+          explode: true
+          schema:
+            type: string
+            description: Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set 'offset' to the value of 'next_offset' obtained in the previous iteration of the API call.
+            maxLength: 1000
+            example: null
+        - name: subscription_id
+          in: query
+          required: true
+          deprecated: false
+          style: deepObject
+          explode: true
+          schema:
+            type: object
+            deprecated: false
+            description: Subscription id.
+            properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
+            example: null
+        - name: unit_id
+          in: query
+          required: true
+          deprecated: false
+          style: deepObject
+          explode: true
+          schema:
+            type: object
+            deprecated: false
+            description: Unit id.
+            properties:
+              is:
+                type: string
+                minLength: 1
+                example: null
+            example: null
+        - name: created_at
+          in: query
+          required: false
+          deprecated: false
+          style: deepObject
+          explode: true
+          schema:
+            type: object
+            deprecated: false
+            properties:
+              after:
+                type: string
+                format: unix-time
+                pattern: ^\d{10}$
+                example: null
+              before:
+                type: string
+                format: unix-time
+                pattern: ^\d{10}$
+                example: null
+              "on":
+                type: string
+                format: unix-time
+                pattern: ^\d{10}$
+                example: null
+              between:
+                type: string
+                pattern: ^\[\d{10},\d{10}\]$
+                example: null
+            example: null
+        - name: type
+          in: query
+          required: false
+          deprecated: false
+          style: deepObject
+          explode: true
+          schema:
+            type: object
+            deprecated: false
+            description: Ledger Entry Type
+            properties:
+              is:
+                type: string
+                description: |-
+                  * `credit` - Credit Ledger Entry
+                  * `debit` - Debit Ledger Entry
+                  * `hold` - Hold Ledger Entry
+                  * `unhold` - Unhold Ledger Entry
+                enum:
+                  - credit
+                  - debit
+                  - hold
+                  - unhold
+                example: null
+              in:
+                type: string
+                description: |-
+                  * `credit` - Credit Ledger Entry
+                  * `debit` - Debit Ledger Entry
+                  * `hold` - Hold Ledger Entry
+                  * `unhold` - Unhold Ledger Entry
+                enum:
+                  - credit
+                  - debit
+                  - hold
+                  - unhold
+                pattern: ^\[(credit|debit|hold|unhold)(,(credit|debit|hold|unhold))*\]$
+                example: null
+            example: null
+        - name: sort_by
+          in: query
+          required: false
+          style: deepObject
+          explode: true
+          schema:
+            type: object
+            additionalProperties: true
+            properties:
+              asc:
+                type: string
+                enum:
+                  - created_at
+                  - sequence_number
+                example: null
+              desc:
+                type: string
+                enum:
+                  - created_at
+                  - sequence_number
+                example: null
+            example: null
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  list:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        ledger_entry:
+                          $ref: '#/components/schemas/LedgerEntry'
+                          description: Resource object representing ledger_entry
+                      required:
+                        - ledger_entry
+                      example: null
+                    example: null
+                  next_offset:
+                    type: string
+                    description: This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
                     maxLength: 1000
                     example: null
                 required:
@@ -210008,6 +211356,119 @@ components:
             The email of the user who last modified the credit rate.
           maxLength: 100
           example: null
+        version_status:
+          type: string
+          deprecated: false
+          enum:
+            - scheduled
+            - current
+            - superseded
+          example: null
+        scheduled_credit_rate:
+          type: object
+          deprecated: false
+          properties:
+            id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            metered_feature_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            credit_unit_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            unit:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            status:
+              type: string
+              deprecated: false
+              enum:
+                - active
+                - archived
+              example: null
+            conversion_model:
+              type: string
+              deprecated: false
+              enum:
+                - unit
+                - package
+              example: null
+            package_size:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0.0000000010
+              example: null
+            credit_cost:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0
+              example: null
+            change_option:
+              type: string
+              deprecated: false
+              enum:
+                - grandfathered
+                - end_of_term
+                - immediately
+              example: null
+            effective_from:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            effective_to:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            version:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_at:
+              type: integer
+              format: unix-time
+              deprecated: false
+              example: null
+            note:
+              type: string
+              deprecated: false
+              maxLength: 500
+              example: null
+            created_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+            created_at:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+          required:
+            - credit_unit_id
+            - id
+            - metered_feature_id
+          example: null
       required:
         - credit_unit_id
         - id
@@ -210167,6 +211628,114 @@ components:
           deprecated: false
           description: |
             The version of the feature-level credit rate the subscription would use without an override. Together with `version`, this identifies a specific override version---for example, override version `1` for credit rate version `0`.
+          example: null
+        version_status:
+          type: string
+          deprecated: false
+          enum:
+            - scheduled
+            - current
+            - superseded
+          example: null
+        scheduled_override:
+          type: object
+          deprecated: false
+          properties:
+            id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            metered_feature_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            credit_unit_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            unit:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            conversion_model:
+              type: string
+              deprecated: false
+              enum:
+                - unit
+                - package
+              example: null
+            package_size:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0.0000000010
+              example: null
+            credit_cost:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0
+              example: null
+            effective_from:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            version:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_at:
+              type: integer
+              format: unix-time
+              deprecated: false
+              example: null
+            note:
+              type: string
+              deprecated: false
+              maxLength: 500
+              example: null
+            created_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+            created_at:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+            deleted:
+              type: boolean
+              deprecated: false
+              example: null
+            subscription_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            credit_rate_version:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+          required:
+            - credit_unit_id
+            - id
+            - metered_feature_id
+            - subscription_id
           example: null
       required:
         - credit_unit_id
@@ -222565,6 +224134,7 @@ components:
       enum:
         - none
         - interval
+        - term_end
       example: null
     Export:
       type: object
@@ -225429,6 +226999,7 @@ components:
                 enum:
                   - none
                   - interval
+                  - term_end
                 example: null
               expiration_value:
                 type: string
@@ -225612,6 +227183,7 @@ components:
                 enum:
                   - none
                   - interval
+                  - term_end
                 example: null
               expiration_value:
                 type: string
@@ -232774,6 +234346,11 @@ components:
           description: |
             Unix timestamp (in seconds) indicating when this ledger entry record was last updated in the ledger.
           example: null
+        sequence_number:
+          type: integer
+          format: int64
+          deprecated: false
+          example: null
       required:
         - account_end_balance
         - account_start_balance
@@ -232786,6 +234363,7 @@ components:
         - id
         - ledger_operation_id
         - modified_at
+        - sequence_number
         - subscription_id
         - type
         - unit_id
@@ -233048,6 +234626,11 @@ components:
             * Stored as-is and returned verbatim by the system.
             * Not interpreted, validated, or indexed by the system.
           example: null
+        sequence_number:
+          type: integer
+          format: int64
+          deprecated: false
+          example: null
       required:
         - amount
         - created_at
@@ -233058,6 +234641,7 @@ components:
         - overdraft_start_balance
         - provisioned_end_balance
         - provisioned_start_balance
+        - sequence_number
         - subscription_id
         - type
         - unit_id
@@ -233577,6 +235161,31 @@ components:
         - name
         - query
         - type
+      example: null
+    MeterConfiguration:
+      type: object
+      properties:
+        name:
+          type: string
+          deprecated: false
+          enum:
+            - usage_pdf_breakdown
+          example: null
+        created_at:
+          type: integer
+          format: unix-time
+          deprecated: false
+          example: null
+        updated_at:
+          type: integer
+          format: unix-time
+          deprecated: false
+          example: null
+        value:
+          type: object
+          additionalProperties: true
+          deprecated: false
+          example: null
       example: null
     MeterType:
       type: string
@@ -259374,12 +260983,25 @@ components:
           maximum: 1000000000
           minimum: 0
           example: null
+        change_option:
+          type: string
+          deprecated: false
+          enum:
+            - grandfathered
+            - end_of_term
+            - immediately
+          example: null
         effective_from:
           type: integer
           format: int64
           deprecated: false
           description: |
             The time the version in this entry took effect, in UTC seconds.
+          example: null
+        effective_to:
+          type: integer
+          format: int64
+          deprecated: false
           example: null
         version:
           type: integer
@@ -259449,6 +261071,219 @@ components:
           deprecated: false
           description: |
             The version of the feature-level credit rate the subscription would use without an override. Returned only when `is_overridden` is `true`.
+          example: null
+        version_status:
+          type: string
+          deprecated: false
+          enum:
+            - scheduled
+            - current
+            - superseded
+          example: null
+        scheduled_credit_rate:
+          type: object
+          deprecated: false
+          properties:
+            id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            metered_feature_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            credit_unit_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            unit:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            status:
+              type: string
+              deprecated: false
+              enum:
+                - active
+                - archived
+              example: null
+            conversion_model:
+              type: string
+              deprecated: false
+              enum:
+                - unit
+                - package
+              example: null
+            package_size:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0.0000000010
+              example: null
+            credit_cost:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0
+              example: null
+            change_option:
+              type: string
+              deprecated: false
+              enum:
+                - grandfathered
+                - end_of_term
+                - immediately
+              example: null
+            effective_from:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            effective_to:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            version:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_at:
+              type: integer
+              format: unix-time
+              deprecated: false
+              example: null
+            note:
+              type: string
+              deprecated: false
+              maxLength: 500
+              example: null
+            created_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+            created_at:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+          required:
+            - credit_unit_id
+            - id
+            - metered_feature_id
+          example: null
+        scheduled_override:
+          type: object
+          deprecated: false
+          properties:
+            id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            metered_feature_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            credit_unit_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            unit:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            conversion_model:
+              type: string
+              deprecated: false
+              enum:
+                - unit
+                - package
+              example: null
+            package_size:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0.0000000010
+              example: null
+            credit_cost:
+              type: number
+              format: decimal
+              deprecated: false
+              maximum: 1000000000
+              minimum: 0
+              example: null
+            effective_from:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            version:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_at:
+              type: integer
+              format: unix-time
+              deprecated: false
+              example: null
+            note:
+              type: string
+              deprecated: false
+              maxLength: 500
+              example: null
+            created_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+            created_at:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+            updated_by:
+              type: string
+              deprecated: false
+              maxLength: 100
+              example: null
+            deleted:
+              type: boolean
+              deprecated: false
+              example: null
+            subscription_id:
+              type: string
+              deprecated: false
+              maxLength: 50
+              example: null
+            credit_rate_version:
+              type: integer
+              format: int64
+              deprecated: false
+              example: null
+          required:
+            - credit_unit_id
+            - id
+            - metered_feature_id
+            - subscription_id
           example: null
       required:
         - credit_unit_id
@@ -260756,6 +262591,7 @@ components:
                 enum:
                   - none
                   - interval
+                  - term_end
                 example: null
               expiration_value:
                 type: string
