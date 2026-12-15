@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-10.ec830f7950a3
-  x-cb-product-catalog-version: 2
+  version: 2026-12-14.e3e8f8e162a6
   x-cb-api-version: 2
+  x-cb-product-catalog-version: 2
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -37564,19 +37564,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37600,19 +37600,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37636,19 +37636,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37672,19 +37672,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37708,19 +37708,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37744,19 +37744,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37780,19 +37780,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37816,19 +37816,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37852,19 +37852,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37888,19 +37888,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37924,19 +37924,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37960,19 +37960,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37996,19 +37996,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38032,19 +38032,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38068,19 +38068,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38593,19 +38593,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38629,19 +38629,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38665,19 +38665,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38701,19 +38701,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38737,19 +38737,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38773,19 +38773,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38809,19 +38809,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38845,19 +38845,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38881,19 +38881,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38917,19 +38917,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38953,19 +38953,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38989,19 +38989,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39025,19 +39025,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -162688,7 +162688,15 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
+                  * `pause_subscription` - Pause Subscription
+                  * `sub_cancelation` - Subscription Cancellation
+                  * `gift_subscription` - Gift Subscription
+                  * `account_hierarchy` - Account Hierarchy
+                  * `billing_coupon_preferences` - Billing Coupon Preferences
                   * `price_override` - Price Override
+                  * `contract_terms` - Contract Terms
+                  * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
@@ -162697,7 +162705,15 @@ paths:
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
+                  - flexible_monthly_recurring_revenue
+                  - pause_subscription
+                  - sub_cancelation
+                  - gift_subscription
+                  - account_hierarchy
+                  - billing_coupon_preferences
                   - price_override
+                  - contract_terms
+                  - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
                 example: null
@@ -162709,7 +162725,15 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
+                  * `pause_subscription` - Pause Subscription
+                  * `sub_cancelation` - Subscription Cancellation
+                  * `gift_subscription` - Gift Subscription
+                  * `account_hierarchy` - Account Hierarchy
+                  * `billing_coupon_preferences` - Billing Coupon Preferences
                   * `price_override` - Price Override
+                  * `contract_terms` - Contract Terms
+                  * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
@@ -162718,10 +162742,18 @@ paths:
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
+                  - flexible_monthly_recurring_revenue
+                  - pause_subscription
+                  - sub_cancelation
+                  - gift_subscription
+                  - account_hierarchy
+                  - billing_coupon_preferences
                   - price_override
+                  - contract_terms
+                  - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
-                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
+                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
                 example: null
       responses:
         "200":
@@ -163227,7 +163259,15 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
+                  * `pause_subscription` - Pause Subscription
+                  * `sub_cancelation` - Subscription Cancellation
+                  * `gift_subscription` - Gift Subscription
+                  * `account_hierarchy` - Account Hierarchy
+                  * `billing_coupon_preferences` - Billing Coupon Preferences
                   * `price_override` - Price Override
+                  * `contract_terms` - Contract Terms
+                  * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
@@ -163236,7 +163276,15 @@ paths:
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
+                  - flexible_monthly_recurring_revenue
+                  - pause_subscription
+                  - sub_cancelation
+                  - gift_subscription
+                  - account_hierarchy
+                  - billing_coupon_preferences
                   - price_override
+                  - contract_terms
+                  - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
                 example: null
@@ -163248,7 +163296,15 @@ paths:
                   * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
                   * `subscription_reactivation` - Subscription Reactivation
                   * `trial_end_actions` - Trial End Actions
+                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
+                  * `pause_subscription` - Pause Subscription
+                  * `sub_cancelation` - Subscription Cancellation
+                  * `gift_subscription` - Gift Subscription
+                  * `account_hierarchy` - Account Hierarchy
+                  * `billing_coupon_preferences` - Billing Coupon Preferences
                   * `price_override` - Price Override
+                  * `contract_terms` - Contract Terms
+                  * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
                 enum:
@@ -163257,10 +163313,18 @@ paths:
                   - backdating_subscriptions_and_invoices
                   - subscription_reactivation
                   - trial_end_actions
+                  - flexible_monthly_recurring_revenue
+                  - pause_subscription
+                  - sub_cancelation
+                  - gift_subscription
+                  - account_hierarchy
+                  - billing_coupon_preferences
                   - price_override
+                  - contract_terms
+                  - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
-                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|price_override|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
+                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
                 example: null
       responses:
         "200":
@@ -175123,17 +175187,17 @@ paths:
                 type: string
                 pattern: ^\[\d{10},\d{10}\]$
                 example: null
+              after:
+                type: string
+                format: unix-time
+                pattern: ^\d{10}$
+                example: null
               "on":
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
               before:
-                type: string
-                format: unix-time
-                pattern: ^\d{10}$
-                example: null
-              after:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -175163,17 +175227,17 @@ paths:
                 type: string
                 pattern: ^\[\d{10},\d{10}\]$
                 example: null
+              after:
+                type: string
+                format: unix-time
+                pattern: ^\d{10}$
+                example: null
               "on":
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
               before:
-                type: string
-                format: unix-time
-                pattern: ^\d{10}$
-                example: null
-              after:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
@@ -177657,11 +177721,11 @@ paths:
             type: object
             deprecated: false
             properties:
-              starts_with:
+              is:
                 type: string
                 minLength: 1
                 example: null
-              is:
+              starts_with:
                 type: string
                 minLength: 1
                 example: null
@@ -189314,19 +189378,19 @@ paths:
             deprecated: false
             example: us-east
             properties:
-              is_not:
+              not_in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -193384,6 +193448,17 @@ paths:
       tags:
         - metered_features
       summary: Cancel a scheduled credit rate change
+      description: |
+        Cancels the metered feature's scheduled credit rate change, identified by its version, until 5 minutes before it starts. The credit rate in effect stays in effect.  
+
+        ### Prerequisites \& Constraints
+
+        * The metered feature must have a credit rate change scheduled with [Update a credit rate](/docs/api/credit_rates/update-a-credit-rate) and a future `effective_from`.  
+
+        ### Implementation Notes
+
+        * Only the scheduled version can be cancelled. Passing the version in effect, or a version that was already cancelled, returns an error.
+        * A cancelled version keeps its number, so version numbers can skip.
       operationId: cancel_a_scheduled_credit_rate_change
       parameters:
         - name: chargebee-request-origin-device
@@ -193512,6 +193587,8 @@ paths:
                   type: integer
                   format: int64
                   deprecated: false
+                  description: |
+                    The `version` of the scheduled change to cancel, as returned in `scheduled_credit_rate.version` when you [retrieve the credit rate](/docs/api/credit_rates/retrieve-a-credit-rate).
                   example: null
               required:
                 - version
@@ -193603,7 +193680,7 @@ paths:
       description: |
         Changes the credit rate for a metered feature by creating a new version. Earlier versions are kept, and usage that was already converted into credits is not re-priced.
 
-        Fields you don't pass keep their values from the current version. `credit_unit_id` cannot be changed. [**change_option**](#change_option) decides which subscriptions get the new version and when. See [How the applicable credit rate is determined](/docs/api/credit_rates#how-the-applicable-credit-rate-is-determined).  
+        Fields you don't pass keep their values from the current version, with two exceptions: `package_size` becomes `1` when `conversion_model` changes to `unit`, and `credit_cost` must be passed when `conversion_model` changes from `unit` to `package`. `credit_unit_id` cannot be changed. [**change_option**](#change_option) decides which subscriptions get the new version and when. See [How the applicable credit rate is determined](/docs/api/credit_rates#how-the-applicable-credit-rate-is-determined).  
 
         ### Prerequisites \& Constraints
 
@@ -193611,7 +193688,7 @@ paths:
 
         ### Implementation Notes
 
-        * To change the rate for one subscription right away, don't update the credit rate. Use [Set a credit rate override](/docs/api/credit_rates/set-a-credit-rate-override) instead; an override applies to its subscription as soon as it is created.
+        * To change the rate for one subscription right away, don't update the credit rate. Use [Set a credit rate override](/docs/api/credit_rate_overrides/set-a-credit-rate-override) instead; an override applies to its subscription as soon as it is created.
         * The response contains the new version. To see the rate that applies to a particular subscription, use [List credit rates for a subscription](/docs/api/subscription_credit_rates/list-credit-rates-for-a-subscription).
       operationId: update_a_credit_rate
       parameters:
@@ -193741,13 +193818,11 @@ paths:
                   type: string
                   deprecated: false
                   description: |
-                    Determines which subscriptions get the new version and when. Pass `end_of_term` or `grandfathered`.
+                    Determines which subscriptions get the new version and when. To change the rate for one subscription only, use [Set a credit rate override](/docs/api/credit_rate_overrides/set-a-credit-rate-override).
 
-                    **immediately**
-                    Not accepted. To change the rate for one subscription right away, use [Set a credit rate override](/docs/api/credit_rates/set-a-credit-rate-override).
-
-                    * end_of_term - Subscriptions created after the update get the new version right away. Existing subscriptions get it when their term renews or resets.
-                    * grandfathered - Only subscriptions created after the update get the new version. Existing subscriptions stay on the version they already use.
+                    * end_of_term - Subscriptions created from the time of the update get the new version right away. Existing subscriptions get it when their term next renews or resets. `effective_from` can't be set with this option.
+                    * grandfathered - Only subscriptions created from the time of the update get the new version. Existing subscriptions stay on the version they already use. `effective_from` can't be set with this option.
+                    * immediately - Every subscription without an override, including existing subscriptions, gets the new version at `effective_from`, or right away when `effective_from` is omitted.
                   enum:
                     - grandfathered
                     - end_of_term
@@ -193757,6 +193832,8 @@ paths:
                   type: integer
                   format: int64
                   deprecated: false
+                  description: |
+                    When the new version takes effect, as a UTC timestamp in seconds. Omit it to apply the change now. A future time, at least 5 minutes and at most 12 months ahead, schedules the change instead: only one change can be scheduled at a time, and it can be cancelled with [Cancel a scheduled credit rate change](/docs/api/credit_rates/cancel-a-scheduled-credit-rate-change) until 5 minutes before it takes effect. It can be set only when `change_option` is `immediately`. With `end_of_term` or `grandfathered`, omit it: the change starts at the time of the update.
                   example: null
                 conversion_model:
                   type: string
@@ -193775,15 +193852,12 @@ paths:
                   format: decimal
                   deprecated: false
                   description: |
-                    The number of usage units in one package. If not passed, the current value is kept.  
-                    **Required if**
-
-                    * `conversion_model` is `package`.  
+                    The number of usage units in one package. If not passed, the package size of the current version is kept, and it becomes `1` when `conversion_model` changes to `unit`. A `unit` credit rate has a package size of `1`, so pass `package_size` when changing `conversion_model` from `unit` to `package`.  
                     **Constraints**
 
                     * Must be greater than `0`.
-                    * Supports up to 9 decimal places.
-                    * Not accepted when `conversion_model` is `unit`.
+                    * Must be a whole number.
+                    * Not accepted when the new version's `conversion_model` is `unit`.
                   maximum: 1000000000
                   minimum: 0.0000000010
                   example: null
@@ -193792,7 +193866,10 @@ paths:
                   format: decimal
                   deprecated: false
                   description: |
-                    The credits charged for each unit of usage when `conversion_model` is `unit`, or for each package of `package_size` units when `conversion_model` is `package`. If not passed, the current value is kept.  
+                    The credits charged for each unit of usage when `conversion_model` is `unit`, or for each package of `package_size` units when `conversion_model` is `package`. If not passed, the current value is kept, except when `conversion_model` changes from `unit` to `package`.  
+                    **Required if**
+
+                    * `conversion_model` changes from `unit` to `package`.  
                     **Constraints**
 
                     * Must be greater than or equal to `0`.
@@ -193905,7 +193982,7 @@ paths:
         ### Implementation Notes
 
         * To change the credit rate later, use [Update a credit rate](/docs/api/credit_rates/update-a-credit-rate). Each update creates a new version.
-        * To set a different rate for one subscription, use [Set a credit rate override](/docs/api/credit_rates/set-a-credit-rate-override).
+        * To set a different rate for one subscription, use [Set a credit rate override](/docs/api/credit_rate_overrides/set-a-credit-rate-override).
       operationId: create_a_credit_rate
       parameters:
         - name: chargebee-request-origin-device
@@ -194061,7 +194138,7 @@ paths:
                     **Constraints**
 
                     * Must be greater than `0`.
-                    * Supports up to 9 decimal places.
+                    * Must be a whole number.
                     * Not accepted when `conversion_model` is `unit`.
                   maximum: 1000000000
                   minimum: 0.0000000010
@@ -194175,6 +194252,12 @@ paths:
       tags:
         - metered_features
       summary: Remove a credit rate override
+      description: |
+        Removes a subscription's credit rate override. The subscription goes back to the feature-level credit rate that applies to it. To use the removed override's pricing again, set a new override with those values.  
+
+        ### Prerequisites \& Constraints
+
+        * The subscription must have an override for the metered feature.
       operationId: remove_a_credit_rate_override
       parameters:
         - name: chargebee-request-origin-device
@@ -194302,11 +194385,15 @@ paths:
                 subscription_id:
                   type: string
                   deprecated: false
+                  description: |
+                    The identifier of the [subscription](/docs/api/subscriptions) whose override is removed.
                   maxLength: 50
                   example: null
                 note:
                   type: string
                   deprecated: false
+                  description: |
+                    The reason for removing the override, shown in the version history.
                   maxLength: 500
                   example: null
               required:
@@ -194323,7 +194410,8 @@ paths:
                 properties:
                   credit_rate_override:
                     $ref: '#/components/schemas/CreditRateOverride'
-                    description: Resource object representing credit_rate_override
+                    description: |
+                      The override version that stays in effect, without the cancelled change. When the cancelled change was the subscription's first override, no override stays in effect: the cancelled version is returned with `deleted` set to `true`, and the subscription stays on the feature-level credit rate.
                 required:
                   - credit_rate_override
                 example: null
@@ -194395,6 +194483,20 @@ paths:
       tags:
         - metered_features
       summary: Set a credit rate override
+      description: |
+        Sets the credit rate override for a subscription. If the subscription has no override for the metered feature, this creates one as version `0`. If it already has one, this replaces it with a new version. Without `effective_from`, the override applies right away, in place of the feature-level credit rate. A future `effective_from` schedules it instead: only one change can be scheduled at a time, and it can be cancelled with [Cancel a scheduled credit rate override change](/docs/api/credit_rate_overrides/cancel-a-scheduled-credit-rate-override-change) until 5 minutes before it takes effect. A past `effective_from` backdates the override, only where backdating is enabled for the site, and not to before the rate it replaces started applying to the subscription. Usage that was already converted into credits is not re-priced; a backdated override applies to usage converted from then on, including usage that is dated earlier.
+
+        The request describes the whole override: nothing is carried over from the previous version, so pass every field you want the override to have. The credit unit is taken from the feature-level credit rate and cannot be changed.
+
+        The new override version records the latest version of the feature-level credit rate at that time in `credit_rate_version`.  
+
+        ### Prerequisites \& Constraints
+
+        * The metered feature must already have a feature-level credit rate.  
+
+        ### Implementation Notes
+
+        * To return the subscription to the feature-level credit rate, use [Remove a credit rate override](/docs/api/credit_rate_overrides/remove-a-credit-rate-override).
       operationId: set_a_credit_rate_override
       parameters:
         - name: chargebee-request-origin-device
@@ -194522,11 +194624,18 @@ paths:
                 subscription_id:
                   type: string
                   deprecated: false
+                  description: |
+                    The identifier of the [subscription](/docs/api/subscriptions) the override applies to.
                   maxLength: 50
                   example: null
                 conversion_model:
                   type: string
                   deprecated: false
+                  description: |
+                    Determines how usage is converted into credits for this subscription. See [Conversion models](/docs/api/credit_rates#conversion-models).
+
+                    * package - Usage is charged in packages of `package_size` units, and each package costs `credit_cost` credits. Packages are counted on the total usage in the billing term, and a partly used package is charged as a full package.
+                    * unit - Every unit of usage costs `credit_cost` credits. Do not pass `package_size`.
                   enum:
                     - unit
                     - package
@@ -194535,6 +194644,16 @@ paths:
                   type: number
                   format: decimal
                   deprecated: false
+                  description: |
+                    The number of usage units in one package.  
+                    **Required if**
+
+                    * `conversion_model` is `package`.  
+                    **Constraints**
+
+                    * Must be greater than `0`.
+                    * Must be a whole number.
+                    * Not accepted when `conversion_model` is `unit`.
                   maximum: 1000000000
                   minimum: 0.0000000010
                   example: null
@@ -194542,6 +194661,12 @@ paths:
                   type: number
                   format: decimal
                   deprecated: false
+                  description: |
+                    The credits charged for each unit of usage when `conversion_model` is `unit`, or for each package of `package_size` units when `conversion_model` is `package`.  
+                    **Constraints**
+
+                    * Must be greater than or equal to `0`.
+                    * Supports up to 9 decimal places.
                   maximum: 1000000000
                   minimum: 0
                   example: null
@@ -194549,10 +194674,14 @@ paths:
                   type: integer
                   format: int64
                   deprecated: false
+                  description: |
+                    When the new version takes effect, as a UTC timestamp in seconds. Omit it to apply the change now. A future time, at least 5 minutes and at most 12 months ahead, schedules the change instead: only one change can be scheduled at a time, and it can be cancelled with [Cancel a scheduled credit rate override change](/docs/api/credit_rate_overrides/cancel-a-scheduled-credit-rate-override-change) until 5 minutes before it takes effect. Where backdating is enabled for the site, a past time backdates it. The time must be after the start of the rate being replaced: the current override's `effective_from`, or, when the subscription has no override, the later of the feature-level credit rate's `effective_from` and the time any earlier override was removed.
                   example: null
                 note:
                   type: string
                   deprecated: false
+                  description: |
+                    The reason for this change, shown in the version history.
                   maxLength: 500
                   example: null
               required:
@@ -194571,7 +194700,8 @@ paths:
                 properties:
                   credit_rate_override:
                     $ref: '#/components/schemas/CreditRateOverride'
-                    description: Resource object representing credit_rate_override
+                    description: |
+                      The override version that stays in effect, without the cancelled change. When the cancelled change was the subscription's first override, no override stays in effect: the cancelled version is returned with `deleted` set to `true`, and the subscription stays on the feature-level credit rate.
                 required:
                   - credit_rate_override
                 example: null
@@ -194643,10 +194773,22 @@ paths:
       tags:
         - metered_features
       summary: Retrieve a credit rate override
+      description: |
+        Retrieves the latest version of a subscription's credit rate override for a metered feature.  
+
+        ### Prerequisites \& Constraints
+
+        * The subscription must have an override for the metered feature.  
+
+        ### Implementation Notes
+
+        * This operation returns only overrides. It fails when the subscription has no override and uses the feature-level credit rate. To see the rate that applies to a subscription either way, use [List credit rates for a subscription](/docs/api/subscription_credit_rates/list-credit-rates-for-a-subscription) with `metered_feature_id[is]`.
       operationId: retrieve_a_credit_rate_override
       parameters:
         - name: subscription_id
           in: query
+          description: |
+            The identifier of the [subscription](/docs/api/subscriptions) whose override is retrieved.
           required: true
           deprecated: false
           style: form
@@ -194740,7 +194882,8 @@ paths:
                 properties:
                   credit_rate_override:
                     $ref: '#/components/schemas/CreditRateOverride'
-                    description: Resource object representing credit_rate_override
+                    description: |
+                      The override version that stays in effect, without the cancelled change. When the cancelled change was the subscription's first override, no override stays in effect: the cancelled version is returned with `deleted` set to `true`, and the subscription stays on the feature-level credit rate.
                 required:
                   - credit_rate_override
                 example: null
@@ -194812,6 +194955,17 @@ paths:
       tags:
         - metered_features
       summary: Cancel a scheduled credit rate override change
+      description: |
+        Cancels a subscription's scheduled override change, identified by its version, until 5 minutes before it starts. The override in effect stays in effect; cancelling a subscription's first override leaves it on the globally scoped credit rate.  
+
+        ### Prerequisites \& Constraints
+
+        * The subscription must have an override change scheduled with [Set a credit rate override](/docs/api/credit_rate_overrides/set-a-credit-rate-override) and a future `effective_from`.  
+
+        ### Implementation Notes
+
+        * Only the scheduled version can be cancelled. Passing the version in effect, or a version that was already cancelled, returns an error.
+        * A cancelled version keeps its number, so version numbers can skip.
       operationId: cancel_a_scheduled_credit_rate_override_change
       parameters:
         - name: chargebee-request-origin-device
@@ -194939,12 +195093,16 @@ paths:
                 subscription_id:
                   type: string
                   deprecated: false
+                  description: |
+                    The identifier of the [subscription](/docs/api/subscriptions) whose scheduled override change is cancelled.
                   maxLength: 50
                   example: null
                 version:
                   type: integer
                   format: int64
                   deprecated: false
+                  description: |
+                    The `version` of the scheduled override change to cancel, as returned in `scheduled_override.version` when you [retrieve the credit rate override](/docs/api/credit_rate_overrides/retrieve-a-credit-rate-override). When the scheduled change is the subscription's first override, retrieve returns that override itself with `version_status` set to `scheduled`; pass its `version`.
                   example: null
               required:
                 - subscription_id
@@ -194961,7 +195119,8 @@ paths:
                 properties:
                   credit_rate_override:
                     $ref: '#/components/schemas/CreditRateOverride'
-                    description: Resource object representing credit_rate_override
+                    description: |
+                      The override version that stays in effect, without the cancelled change. When the cancelled change was the subscription's first override, no override stays in effect: the cancelled version is returned with `deleted` set to `true`, and the subscription stays on the feature-level credit rate.
                 required:
                   - credit_rate_override
                 example: null
@@ -197331,10 +197490,10 @@ paths:
           in: query
           description: |
             Specifies the maximum number of resources to return per page.  
-            **Default and Hard Cap**
+            **Default and Maximum**
 
             * Optional parameter; if omitted, a server-defined default is applied.
-            * Values exceeding the server's maximum limit are capped (clamped) to the allowed maximum.
+            * Must be between 1 and 100. Values outside this range return a `400` error (`param_wrong_value`).
 
             **Example →**
             *limit = "50"*
@@ -197535,7 +197694,8 @@ paths:
             Specifies the field used to sort the result set.  
             **Supported attributes**
 
-            * `created_at`  
+            * `created_at`
+            * `sequence_number`  
             **Sort Order**
 
             * `asc` (ascending order)
@@ -198224,10 +198384,10 @@ paths:
           in: query
           description: |
             Specifies the maximum number of resources to return per page.  
-            **Default and Hard Cap**
+            **Default and Maximum**
 
             * Optional parameter; if omitted, a server-defined default is applied.
-            * Values exceeding the server's maximum limit are capped (clamped) to the allowed maximum.
+            * Must be between 1 and 100. Values outside this range return a `400` error (`param_wrong_value`).
 
             **Example →**
             *limit = "50"*
@@ -198595,7 +198755,14 @@ paths:
     get:
       tags:
         - ledger_entries
-      summary: List Ledger Entries
+      summary: List ledger entries
+      description: |
+        Returns the ledger entries recorded for one credit unit of a subscription that match all the specified filter parameters. Each entry is a single credit, debit, hold, or unhold of credit grants on one [grant block](/docs/api/grant_blocks), with the grant block and account balances before and after it.
+
+        Use this operation to audit how a subscription's credit grants were allocated, consumed, held, and released, grant block by grant block. To see the business action that produced a set of entries, look up their `ledger_operation_id` with the [List ledger operations API](/docs/api/ledger_operations/list-ledger-operations).  
+        **Note**
+
+        To view ledger entries in the order they were recorded, sort them by `created_at` or `sequence_number` with `sort_by`.
       operationId: list_ledger_entries
       parameters:
         - name: chargebee-request-origin-device
@@ -198664,33 +198831,56 @@ paths:
             example: null
         - name: limit
           in: query
+          description: |
+            Specifies the maximum number of resources to return per page.  
+            **Default and Maximum**
+
+            * Optional parameter; if omitted, a server-defined default is applied.
+            * Must be between 1 and 100. Values outside this range return a `400` error (`param_wrong_value`).
+
+            **Example →**
+            *limit = "50"*
           required: false
           deprecated: false
-          $ref: '#/components/parameters/limit'
           style: form
           explode: true
           schema:
             type: integer
             format: int32
             default: 10
-            description: The number of resources to be returned.
             maximum: 100
             minimum: 1
             example: null
         - name: offset
           in: query
+          description: |
+            Opaque cursor indicating the current position in the result set for pagination.  
+            **Behavior**
+
+            * To fetch the next page, pass the next_offset value returned in the previous response.
+            * The value is opaque and must not be parsed, modified, or constructed manually.
+
+            **Example →**
+            *offset = "\["1771176208000","96000000006"\]"*
           required: false
           deprecated: false
-          $ref: '#/components/parameters/offset'
           style: form
           explode: true
           schema:
             type: string
-            description: Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set 'offset' to the value of 'next_offset' obtained in the previous iteration of the API call.
             maxLength: 1000
             example: null
         - name: subscription_id
           in: query
+          description: |
+            required, string filter
+
+            Filters results by subscription identifier. This is the subscription whose ledger entries you are listing.
+
+            **Supported operators :** is
+
+            **Example →**
+            *subscription_id\[is\] = "1mGETgZVF2umUZq"*
           required: true
           deprecated: false
           style: deepObject
@@ -198698,7 +198888,6 @@ paths:
           schema:
             type: object
             deprecated: false
-            description: Subscription id.
             properties:
               is:
                 type: string
@@ -198707,6 +198896,15 @@ paths:
             example: null
         - name: unit_id
           in: query
+          description: |
+            required, string filter
+
+            Filters results by credit unit identifier. For example, a credit unit id such as `ai_credits`. Ledger entries are listed for one credit unit of the subscription at a time.
+
+            **Supported operators :** is
+
+            **Example →**
+            *unit_id\[is\] = "ai_credits"*
           required: true
           deprecated: false
           style: deepObject
@@ -198714,7 +198912,6 @@ paths:
           schema:
             type: object
             deprecated: false
-            description: Unit id.
             properties:
               is:
                 type: string
@@ -198723,6 +198920,16 @@ paths:
             example: null
         - name: created_at
           in: query
+          description: |
+            optional, timestamp(UTC) in seconds filter
+
+            Filter by when the ledger entry was recorded (`created_at`).
+
+            **Supported operators :** after, before, on, between (per
+            [List operations](/docs/api/list-ops)).
+
+            **Example →**
+            *created_at\[between\] = "\[1771175750, 1771175800\]"*
           required: false
           deprecated: false
           style: deepObject
@@ -198753,6 +198960,15 @@ paths:
             example: null
         - name: type
           in: query
+          description: |
+            optional, enum filter
+
+            Filters results by the direction of the movement recorded by the entry: **credit** , **debit** , **hold** , or **unhold**.
+
+            **Supported operators :** is, in
+
+            **Example →**
+            *type\[is\] = "debit"*
           required: false
           deprecated: false
           style: deepObject
@@ -198760,7 +198976,6 @@ paths:
           schema:
             type: object
             deprecated: false
-            description: Ledger Entry Type
             properties:
               is:
                 type: string
@@ -198792,6 +199007,26 @@ paths:
             example: null
         - name: sort_by
           in: query
+          description: |
+            optional, string filter
+
+            Specifies the field used to sort the result set.  
+            **Supported attributes**
+
+            * `created_at`
+            * `sequence_number`  
+            **Sort Order**
+
+            * `asc` (ascending order)
+            * `desc` (descending order)  
+            **Default behavior**
+
+            * When omitted, ledger entries are sorted by `created_at` in descending order (latest first).
+
+            **Example →**
+            *sort_by\[asc\] = "created_at"*
+
+            This sorts ledger entries by `created_at` in ascending order (oldest first).
           required: false
           style: deepObject
           explode: true
@@ -198834,7 +199069,8 @@ paths:
                     example: null
                   next_offset:
                     type: string
-                    description: This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
+                    description: |
+                      This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
                     maxLength: 1000
                     example: null
                 required:
@@ -211176,7 +211412,8 @@ components:
         **How credit rates are versioned**
 
         * Credit rates are immutable. [Update a credit rate](/docs/api/credit_rates/update-a-credit-rate) creates a new version instead of changing the current one, and never re-prices usage that was already converted.
-        * The [**change_option**](#change_option) of a new version determines which subscriptions move to it and when. Two values are supported: `end_of_term` and `grandfathered`.
+        * The [**change_option**](#change_option) of a new version determines which subscriptions move to it and when. Three values are supported: `immediately`, `end_of_term` and `grandfathered`.
+        * A new version with a future `effective_from` is scheduled: it applies from that time. Only an `immediately` change can be scheduled; `effective_from` can't be set with `end_of_term` or `grandfathered`. A scheduled change can be cancelled with [Cancel a scheduled credit rate change](/docs/api/credit_rates/cancel-a-scheduled-credit-rate-change) until 5 minutes before it takes effect. Only one change can be scheduled at a time.
         * A version in the history returned by [List credit rate versions](/docs/api/credit_rates/list-credit-rate-versions) is not necessarily the version applied to a given subscription. That depends on the subscription and on each version's `change_option`.
 
         A `credit_cost` of `0` records usage without consuming credits. See [Credit rates and overrides](https://www.chargebee.com/docs/billing/2.0/usage-based-billing/credit-rates-and-overrides).
@@ -211186,7 +211423,7 @@ components:
 
         ### With a subscription-level override
 
-        When the subscription has a [credit rate override](/docs/api/credit_rate_overrides) for the metered feature, the override applies instead of the feature-level credit rate. The latest version of the override applies from the moment it is created or updated.
+        When the subscription has a [credit rate override](/docs/api/credit_rate_overrides) for the metered feature, the override applies instead of the feature-level credit rate. The latest version of the override applies from the moment it is created or updated, or from its `effective_from` when the change is scheduled.
 
         When the override is removed, the subscription goes back to the feature-level credit rate that applies to it.  
 
@@ -211194,6 +211431,7 @@ components:
 
         The first version of a credit rate, created by [Create a credit rate](/docs/api/credit_rates/create-a-credit-rate), applies to all subscriptions. When you update the credit rate, its `change_option` decides which subscriptions get the new version:
 
+        * `immediately`: Every subscription without an override gets the new version right away, including existing subscriptions.
         * `grandfathered`: Only subscriptions created after the change get the new version. Existing subscriptions stay on the version they already use.
         * `end_of_term`: Subscriptions created after the change get the new version right away. Existing subscriptions get it when their term renews or resets.
 
@@ -211263,7 +211501,7 @@ components:
             **Constraints**
 
             * Must be greater than `0`.
-            * Supports up to 9 decimal places.
+            * Must be a whole number.
           maximum: 1000000000
           minimum: 0.0000000010
           example: null
@@ -211283,11 +211521,11 @@ components:
           type: string
           deprecated: false
           description: |
-            Determines which subscriptions get this version and when. Updates accept `end_of_term` or `grandfathered`. See [How the applicable credit rate is determined](#how-the-applicable-credit-rate-is-determined).
+            Determines which subscriptions get this version and when. See [How the applicable credit rate is determined](#how-the-applicable-credit-rate-is-determined).
 
-            * grandfathered - Only subscriptions created after this version get it. Existing subscriptions stay on the version they already use.
-            * end_of_term - Subscriptions created after this version get it right away. Existing subscriptions get it when their term renews or resets.
-            * immediately - Set automatically on the first version of a credit rate. Not accepted by [Update a credit rate](/docs/api/credit_rates/update-a-credit-rate).
+            * grandfathered - Only subscriptions created on or after this version's `effective_from` get it. Existing subscriptions stay on the version they already use.
+            * end_of_term - Subscriptions created on or after this version's `effective_from` get it right away. Existing subscriptions get it when their term next renews or resets on or after that time.
+            * immediately - Every subscription without an override, including existing subscriptions, gets this version from its `effective_from`. Also set automatically on the first version of a credit rate.
           enum:
             - grandfathered
             - end_of_term
@@ -211298,7 +211536,7 @@ components:
           format: int64
           deprecated: false
           description: |
-            The time this version takes effect, in UTC seconds. For `end_of_term` and `grandfathered` versions, this is the time of the update; existing subscriptions pick up the version later, or not at all, according to `change_option`.
+            The time this version takes effect, in UTC seconds. This is the time of the update, or the `effective_from` passed when an `immediately` change was scheduled. For `end_of_term` and `grandfathered` versions, existing subscriptions pick up the version later, or not at all, according to `change_option`.
           example: null
         effective_to:
           type: integer
@@ -211359,6 +211597,12 @@ components:
         version_status:
           type: string
           deprecated: false
+          description: |
+            Where this version stands in the credit rate's version history.
+
+            * current - The version is in effect now.
+            * superseded - A later version has replaced this one.
+            * scheduled - The version starts in the future, at its `effective_from`.
           enum:
             - scheduled
             - current
@@ -211367,6 +211611,8 @@ components:
         scheduled_credit_rate:
           type: object
           deprecated: false
+          description: |
+            The credit rate change scheduled to replace this version, with the same attributes as the credit rate. Returned only while a change is scheduled. Cancel it with [Cancel a scheduled credit rate change](/docs/api/credit_rates/cancel-a-scheduled-credit-rate-change) until 5 minutes before it starts.
           properties:
             id:
               type: string
@@ -211428,6 +211674,8 @@ components:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                The `effective_from` of the scheduled version, in UTC seconds. Only an `immediately` change can be scheduled, so every subscription without an override gets the version at this time.
               example: null
             effective_to:
               type: integer
@@ -211438,6 +211686,8 @@ components:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                The version number of the scheduled change. Pass it as `version` to cancel the change.
               example: null
             updated_at:
               type: integer
@@ -211480,13 +211730,11 @@ components:
         A credit rate override sets a different credit rate for one subscription, for example to apply a negotiated rate. It replaces the [feature-level credit rate](/docs/api/credit_rates) for that subscription only. A subscription can have one override per metered feature, and the override uses the credit unit of the feature-level credit rate.  
         **How overrides work**
 
-        * An override applies as soon as it is created or updated. Usage that was already converted into credits is not re-priced.
+        * An override applies as soon as it is created or updated, or from a future `effective_from` when the change is scheduled. A scheduled change can be cancelled until 5 minutes before it takes effect. Usage that was already converted into credits is not re-priced.
         * Each update creates a new version of the override.
         * Removing an override returns the subscription to the feature-level credit rate that applies to it.
 
         See [Credit rates](/docs/api/credit_rates#how-the-applicable-credit-rate-is-determined) for how credit rates are versioned and how the applicable rate is determined.
-
-        Overrides are managed with [Set a credit rate override](/docs/api/credit_rates/set-a-credit-rate-override), [Retrieve a credit rate override](/docs/api/credit_rates/retrieve-a-credit-rate-override), and [Remove a credit rate override](/docs/api/credit_rates/remove-a-credit-rate-override), which are listed under [Credit rates](/docs/api/credit_rates).
       properties:
         id:
           type: string
@@ -211537,7 +211785,7 @@ components:
             **Constraints**
 
             * Must be greater than `0`.
-            * Supports up to 9 decimal places.
+            * Must be a whole number.
           maximum: 1000000000
           minimum: 0.0000000010
           example: null
@@ -211558,7 +211806,7 @@ components:
           format: int64
           deprecated: false
           description: |
-            The time this version took effect, in UTC seconds. This is when the override was created or last updated.
+            The time this version takes effect, in UTC seconds. This is when the override was created or updated, or the `effective_from` passed with it: a future time schedules the version, and a past time backdates it on sites where backdating is enabled.
           example: null
         version:
           type: integer
@@ -211627,11 +211875,17 @@ components:
           format: int64
           deprecated: false
           description: |
-            The version of the feature-level credit rate the subscription would use without an override. Together with `version`, this identifies a specific override version---for example, override version `1` for credit rate version `0`.
+            The version of the feature-level credit rate that was the latest when this override version was set. It does not change when the feature-level credit rate is updated later. Together with `version`, this identifies a specific override version---for example, override version `1` for credit rate version `0`.
           example: null
         version_status:
           type: string
           deprecated: false
+          description: |
+            Where this version stands in the override's version history.
+
+            * current - The version is in effect now.
+            * superseded - A later version has replaced this one.
+            * scheduled - The version starts in the future, at its `effective_from`. A subscription's first override is returned with this status until it starts; it has no `scheduled_override`, and its own `version` is the one to cancel.
           enum:
             - scheduled
             - current
@@ -211640,6 +211894,8 @@ components:
         scheduled_override:
           type: object
           deprecated: false
+          description: |
+            The credit rate override change scheduled to replace this version, with the same attributes as the credit rate override. Returned only while a change is scheduled. Cancel it with [Cancel a scheduled credit rate override change](/docs/api/credit_rate_overrides/cancel-a-scheduled-credit-rate-override-change) until 5 minutes before it starts.
           properties:
             id:
               type: string
@@ -211686,11 +211942,15 @@ components:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                When the scheduled change takes effect, in UTC seconds.
               example: null
             version:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                The version number of the scheduled change. Pass it as `version` to cancel the change.
               example: null
             updated_at:
               type: integer
@@ -234350,6 +234610,12 @@ components:
           type: integer
           format: int64
           deprecated: false
+          description: |
+            A number that orders ledger entries in the sequence they were recorded in the ledger. Use it to order entries that share the same [`created_at`](#created_at). Always returned.  
+            **Behavior**
+
+            * Assigned by the ledger when the entry is recorded, based on the time it was recorded.
+            * Immutable and cannot be modified once written.
           example: null
       required:
         - account_end_balance
@@ -234630,6 +234896,12 @@ components:
           type: integer
           format: int64
           deprecated: false
+          description: |
+            A number that orders ledger operations in the sequence they were recorded in the ledger. Use it to order operations that share the same [`created_at`](#created_at). Always returned.  
+            **Behavior**
+
+            * Assigned by the ledger when the operation is recorded, based on the time it was recorded.
+            * Immutable and cannot be modified once written.
           example: null
       required:
         - amount
@@ -241728,10 +242000,13 @@ components:
               $ref: '#/components/schemas/Subscription'
             card:
               $ref: '#/components/schemas/Card'
+            payment_intent:
+              $ref: '#/components/schemas/PaymentIntent'
           required:
             - card
             - customer
             - invoice
+            - payment_intent
             - subscription
             - transaction
           example: null
@@ -241790,10 +242065,13 @@ components:
               $ref: '#/components/schemas/Subscription'
             card:
               $ref: '#/components/schemas/Card'
+            payment_intent:
+              $ref: '#/components/schemas/PaymentIntent'
           required:
             - card
             - customer
             - invoice
+            - payment_intent
             - subscription
             - transaction
           example: null
@@ -245430,10 +245708,13 @@ components:
               $ref: '#/components/schemas/Subscription'
             card:
               $ref: '#/components/schemas/Card'
+            payment_intent:
+              $ref: '#/components/schemas/PaymentIntent'
           required:
             - card
             - customer
             - invoice
+            - payment_intent
             - subscription
             - transaction
           example: null
@@ -246896,7 +247177,15 @@ components:
             - backdating_subscriptions_and_invoices
             - subscription_reactivation
             - trial_end_actions
+            - flexible_monthly_recurring_revenue
+            - pause_subscription
+            - sub_cancelation
+            - gift_subscription
+            - account_hierarchy
+            - billing_coupon_preferences
             - price_override
+            - contract_terms
+            - consolidated_invoicing
             - advanced_invoices
             - auto_adjust_low_amount_due_invoices
           example: null
@@ -247109,7 +247398,15 @@ components:
             - backdating_subscriptions_and_invoices
             - subscription_reactivation
             - trial_end_actions
+            - flexible_monthly_recurring_revenue
+            - pause_subscription
+            - sub_cancelation
+            - gift_subscription
+            - account_hierarchy
+            - billing_coupon_preferences
             - price_override
+            - contract_terms
+            - consolidated_invoicing
             - advanced_invoices
             - auto_adjust_low_amount_due_invoices
           example: null
@@ -247617,7 +247914,15 @@ components:
         - backdating_subscriptions_and_invoices
         - subscription_reactivation
         - trial_end_actions
+        - flexible_monthly_recurring_revenue
+        - pause_subscription
+        - sub_cancelation
+        - gift_subscription
+        - account_hierarchy
+        - billing_coupon_preferences
         - price_override
+        - contract_terms
+        - consolidated_invoicing
         - advanced_invoices
         - auto_adjust_low_amount_due_invoices
       example: null
@@ -261070,11 +261375,17 @@ components:
           format: int64
           deprecated: false
           description: |
-            The version of the feature-level credit rate the subscription would use without an override. Returned only when `is_overridden` is `true`.
+            The version of the feature-level credit rate that applies to the subscription underneath the override in effect, following that credit rate's `change_option`. It shows which feature-level version the subscription returns to if the override is removed. Returned only when `is_overridden` is `true`.
           example: null
         version_status:
           type: string
           deprecated: false
+          description: |
+            Where the rate in this entry stands in its version history.
+
+            * current - The version is in effect now.
+            * superseded - A later version has replaced this one.
+            * scheduled - The version starts in the future, at its `effective_from`.
           enum:
             - scheduled
             - current
@@ -261083,6 +261394,8 @@ components:
         scheduled_credit_rate:
           type: object
           deprecated: false
+          description: |
+            The feature-level credit rate change scheduled for the metered feature, with the same attributes as the credit rate. Only an `immediately` change can be scheduled, so it applies to this subscription from its `effective_from` unless an override is in effect. Returned only while a change is scheduled. Cancel it with [Cancel a scheduled credit rate change](/docs/api/credit_rates/cancel-a-scheduled-credit-rate-change) until 5 minutes before it starts.
           properties:
             id:
               type: string
@@ -261144,6 +261457,8 @@ components:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                When the scheduled change takes effect, in UTC seconds.
               example: null
             effective_to:
               type: integer
@@ -261154,6 +261469,8 @@ components:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                The version number of the scheduled change. Pass it as `version` to cancel the change.
               example: null
             updated_at:
               type: integer
@@ -261188,6 +261505,8 @@ components:
         scheduled_override:
           type: object
           deprecated: false
+          description: |
+            The credit rate override change scheduled to replace the subscription's override, with the same attributes as the credit rate override. Returned only while a change is scheduled. Cancel it with [Cancel a scheduled credit rate override change](/docs/api/credit_rate_overrides/cancel-a-scheduled-credit-rate-override-change) until 5 minutes before it starts.
           properties:
             id:
               type: string
@@ -261234,11 +261553,15 @@ components:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                When the scheduled change takes effect, in UTC seconds.
               example: null
             version:
               type: integer
               format: int64
               deprecated: false
+              description: |
+                The version number of the scheduled change. Pass it as `version` to cancel the change.
               example: null
             updated_at:
               type: integer
