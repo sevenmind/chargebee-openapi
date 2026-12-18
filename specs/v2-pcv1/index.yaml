@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-16.1f1761b35d10
-  x-cb-product-catalog-version: 1
+  version: 2026-12-17.9ac22499b276
   x-cb-api-version: 2
+  x-cb-product-catalog-version: 1
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -979,7 +979,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -2378,7 +2378,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -2756,7 +2756,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -2990,7 +2990,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the subscription.  
@@ -3093,7 +3093,7 @@ paths:
                   example: null
                 customer:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for customer
@@ -3595,7 +3595,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -3780,7 +3780,7 @@ paths:
                       example: null
                     billing_address:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         The billing address associated with the bank account. The value is a JSON object with the following keys and their values:- `first_name`:(string, max chars=150) The first name of the contact.
@@ -3994,7 +3994,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -4202,7 +4202,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -5393,7 +5393,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -5652,7 +5652,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the subscription.  
@@ -6391,7 +6391,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -6626,7 +6626,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the subscription.  
@@ -7049,7 +7049,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -8511,7 +8511,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -10064,7 +10064,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -10330,7 +10330,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the subscription.  
@@ -10342,7 +10342,7 @@ paths:
                   example: null
                 customer:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for customer
@@ -10809,7 +10809,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -11029,7 +11029,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -12852,7 +12852,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 plan_id:
                   type: string
@@ -13160,7 +13160,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the subscription.  
@@ -13456,7 +13456,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -13687,7 +13687,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -13895,7 +13895,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -16743,7 +16743,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -19085,7 +19085,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -20063,7 +20063,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -20367,7 +20367,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -20692,7 +20692,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the customer.  
@@ -20920,7 +20920,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -21105,7 +21105,7 @@ paths:
                       example: null
                     billing_address:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         The billing address associated with the bank account. The value is a JSON object with the following keys and their values:- `first_name`:(string, max chars=150) The first name of the contact.
@@ -21319,7 +21319,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -21527,7 +21527,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -24401,7 +24401,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 first_name:
                   type: string
@@ -24657,7 +24657,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the customer.  
@@ -26136,7 +26136,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -26318,7 +26318,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -26526,7 +26526,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -27232,7 +27232,7 @@ paths:
                   example: null
                 additional_information:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -27269,7 +27269,7 @@ paths:
                   example: null
                 browser_details:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   example: null
                 token_additional_detail:
@@ -27579,7 +27579,7 @@ paths:
               properties:
                 browser_details:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   example: null
                 card:
@@ -27727,7 +27727,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -28396,7 +28396,7 @@ paths:
                   example: null
                 additional_information:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://docs.checkout.com/payment-methods/cards/dlocal).
@@ -29281,7 +29281,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -30748,7 +30748,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -31361,7 +31361,7 @@ paths:
                       example: null
                     additional_info:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         Applicable only for Braintree gateway. Can be used only for Braintree's [Premium Fraud Management Tools](https://developer.paypal.com/braintree/articles/guides/fraud-tools/premium/overview).
@@ -31373,7 +31373,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -31794,7 +31794,7 @@ paths:
                       example: null
                     billing_address:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         The billing address of the customer. The value is a JSON object with the following keys and their values:- `first_name`:(string, max chars=150) The first name of the contact.
@@ -32193,7 +32193,7 @@ paths:
                   example: null
                 additional_information:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://docs.checkout.com/payment-methods/cards/dlocal).
@@ -32458,7 +32458,7 @@ paths:
               properties:
                 gateway_meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Additional data about this resource can be passed to **Stripe**
@@ -32575,7 +32575,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `ebanx`: While passing raw card details to EBANX, the user's `document` is required for some countries.
@@ -33629,7 +33629,7 @@ paths:
                       example: null
                     billing_address:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         The billing address associated with the bank account. The value is a JSON object with the following keys and their values:- `first_name`:(string, max chars=150) The first name of the contact.
@@ -38466,19 +38466,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38502,19 +38502,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38538,19 +38538,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38574,19 +38574,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38610,19 +38610,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38646,19 +38646,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38682,19 +38682,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38718,19 +38718,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38754,19 +38754,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38790,19 +38790,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38826,19 +38826,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38862,19 +38862,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38898,19 +38898,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38934,19 +38934,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38970,19 +38970,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39089,7 +39089,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -39469,19 +39469,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39505,19 +39505,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39541,19 +39541,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39577,19 +39577,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39613,19 +39613,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39649,19 +39649,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39685,19 +39685,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39721,19 +39721,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39757,19 +39757,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39793,19 +39793,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39829,19 +39829,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39865,19 +39865,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39901,19 +39901,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is_not:
                 type: string
                 minLength: 1
+                example: null
+              not_in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39981,7 +39981,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -44104,7 +44104,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -44922,7 +44922,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -45107,7 +45107,7 @@ paths:
                       example: null
                     billing_address:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         The billing address associated with the bank account. The value is a JSON object with the following keys and their values:- `first_name`:(string, max chars=150) The first name of the contact.
@@ -45321,7 +45321,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -45529,7 +45529,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -46387,7 +46387,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 comment:
                   type: string
@@ -47761,7 +47761,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 vat_number:
                   type: string
@@ -48828,7 +48828,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -51660,13 +51660,13 @@ paths:
             deprecated: false
             example: old_inv_001
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: payment_reference_number
           in: query
@@ -51689,13 +51689,13 @@ paths:
                   To retrieve the PRN, the API requires either the invoice ID or the payment reference number to be provided by the user. If both values are missing, an error will be returned by the API.
                 example: "001234"
                 properties:
-                  in:
-                    type: string
-                    pattern: ^\[(.*)(,.*)*\]$
-                    example: null
                   is:
                     type: string
                     minLength: 1
+                    example: null
+                  in:
+                    type: string
+                    pattern: ^\[(.*)(,.*)*\]$
                     example: null
             example: null
       responses:
@@ -53653,7 +53653,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -56907,7 +56907,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -57344,7 +57344,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 reference_invoice_id:
                   type: string
@@ -57793,7 +57793,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 comment:
                   type: string
@@ -61125,7 +61125,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -65476,7 +65476,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -65647,7 +65647,7 @@ paths:
                   example: null
                 subscription:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for subscription
@@ -68159,7 +68159,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -71013,7 +71013,7 @@ paths:
                   example: null
                 event_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     The meta data description of the event in key-value pair. The value is a JSON object with the following keys and their values.
@@ -71792,7 +71792,7 @@ paths:
                   example: null
                 customer:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for customer
@@ -73033,7 +73033,7 @@ paths:
                   example: null
                 subscription:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for subscription
@@ -73194,7 +73194,7 @@ paths:
                   example: null
                 customer:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for customer
@@ -74378,7 +74378,7 @@ paths:
                   example: null
                 subscription:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for subscription
@@ -76376,7 +76376,7 @@ paths:
                   example: null
                 subscription:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for subscription
@@ -76539,7 +76539,7 @@ paths:
                   example: null
                 customer:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Parameters for customer
@@ -78973,7 +78973,7 @@ paths:
                       example: null
                     additional_information:
                       type: object
-                      additionalProperties: true
+                      additionalProperties: {}
                       deprecated: false
                       description: |
                         * `checkout_com`: While adding a new payment method using [permanent token](/docs/api/payment_sources/create-using-permanent-token) or passing raw card details to Checkout.com, `document` ID and `country_of_residence` are required to support payments through [dLocal](https://www.checkout.com/docs/previous/payments/payment-methods/cards/dlocal).
@@ -90097,7 +90097,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -92869,7 +92869,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -93253,7 +93253,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the plan.  
@@ -93974,7 +93974,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 name:
                   type: string
@@ -94352,7 +94352,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the plan.  
@@ -95455,7 +95455,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 name:
                   type: string
@@ -95655,7 +95655,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the addon.  
@@ -96973,7 +96973,7 @@ paths:
           application/x-www-form-urlencoded:
             schema:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               properties:
                 id:
                   type: string
@@ -97180,7 +97180,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the addon.  
@@ -98346,7 +98346,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -98414,13 +98414,13 @@ paths:
             deprecated: false
             example: day-pass-USD
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
       responses:
         "200":
@@ -98808,7 +98808,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the coupon.  
@@ -100073,7 +100073,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the coupon.  
@@ -100843,7 +100843,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the coupon set.  
@@ -101064,7 +101064,7 @@ paths:
                   example: null
                 meta_data:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     A collection of key-value pairs that provides extra information about the coupon set.  
@@ -105059,7 +105059,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -105854,7 +105854,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -117537,13 +117537,13 @@ paths:
                     List of itemPrice ids for which these coupons are applicable.
                   example: day-pass-USD
                   properties:
-                    in:
-                      type: string
-                      pattern: ^\[(.*)(,.*)*\]$
-                      example: null
                     is:
                       type: string
                       minLength: 1
+                      example: null
+                    in:
+                      type: string
+                      pattern: ^\[(.*)(,.*)*\]$
                       example: null
                 coupon:
                   type: object
@@ -121735,7 +121735,7 @@ paths:
                   example: null
                 payment_method_options:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Payment method-specific options for this PaymentIntent. Only `card` is supported; keys for other payment method types are ignored.
@@ -122152,7 +122152,7 @@ paths:
                   example: null
                 payment_method_options:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     Payment method-specific options for this PaymentIntent. Only `card` is supported; keys for other payment method types are ignored.
@@ -124749,7 +124749,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -125051,7 +125051,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -132770,13 +132770,13 @@ paths:
             deprecated: false
             example: HmaT0avT2mtbTL3mR
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: reference_id
           in: query
@@ -132798,13 +132798,13 @@ paths:
             deprecated: false
             example: einvoice_ref_123
             properties:
-              in:
-                type: string
-                pattern: ^\[(.*)(,.*)*\]$
-                example: null
               is:
                 type: string
                 minLength: 1
+                example: null
+              in:
+                type: string
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
         - name: updated_at
           in: query
@@ -132870,7 +132870,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -133347,7 +133347,7 @@ paths:
                   example: null
                 custom:
                   type: object
-                  additionalProperties: true
+                  additionalProperties: {}
                   deprecated: false
                   description: |
                     JSON object of custom attributes (key-value pairs) used for offer targeting or content. [Configure](https://www.chargebee.com/docs/retention/settings-and-installation/chargebee-retention-field-mappings) custom attributes in the dashboard.
@@ -137173,7 +137173,7 @@ paths:
           explode: true
           schema:
             type: object
-            additionalProperties: true
+            additionalProperties: {}
             properties:
               asc:
                 type: string
@@ -137622,7 +137622,7 @@ components:
       example: null
     Addon:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |
         Addons are additional charges applied to a subscription apart from the base plan charge. The addons can be recurring or non-recurring. A recurring addon included in a subscription is charged as per billing frequency of subscription. A non-recurring addon included in subscription will be charged immediately and only once. And a non-recurring addon is NOT pro-rated based on billing cycle, whereas a recurring addon is automatically pro-rated based on billing cycle.
       properties:
@@ -138020,7 +138020,7 @@ components:
           example: null
         meta_data:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             A collection of key-value pairs that provides extra information about the addon.  
@@ -139086,7 +139086,7 @@ components:
           properties:
             content:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               deprecated: false
               example: null
             content_list:
@@ -139097,7 +139097,7 @@ components:
               example: null
             error:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               deprecated: false
               example: null
           example: null
@@ -139156,12 +139156,12 @@ components:
           example: null
         result:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           example: null
         error_detail:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           example: null
       required:
@@ -139201,7 +139201,7 @@ components:
           example: null
         result:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           example: null
         request:
@@ -139385,7 +139385,7 @@ components:
                 example: null
               result:
                 type: object
-                additionalProperties: true
+                additionalProperties: {}
                 deprecated: false
                 example: null
             required:
@@ -141776,7 +141776,7 @@ components:
       example: null
     Coupon:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |+
         Overview
         --------
@@ -142130,7 +142130,7 @@ components:
           example: null
         meta_data:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             A collection of key-value pairs that provides extra information about the coupon.  
@@ -142525,7 +142525,7 @@ components:
           example: null
         meta_data:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             A collection of key-value pairs that provides extra information about the coupon set.  
@@ -142856,7 +142856,7 @@ components:
       example: null
     CreditNote:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |
         A [Credit Note](https://www.chargebee.com/docs/1.0/credit-notes.html) is a document that specifies the money owed by a business to its customer. The seller usually issues a Credit Note for the same or lower amount than the invoice, and then repays the money to the customer or set it off against other 'due' invoices.
 
@@ -144800,7 +144800,7 @@ components:
               example: null
             organization_address:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               deprecated: false
               description: |
                 It represents the address configured for the site during entity creation.
@@ -146381,6 +146381,9 @@ components:
             - collections_dispute
             - email_message
             - private_note
+            - rate_card
+            - rate_card_version
+            - rate_card_price
           example: null
         api_name:
           type: string
@@ -146530,7 +146533,7 @@ components:
       example: null
     Customer:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |
         Represents a customer, which can be an individual or organization that subscribes to your products or services. The customer resource associates with [subscriptions](/docs/api/v2/pcv-1/subscriptions/subscription-object), [card information](/docs/api/v2/pcv-1/cards/card-object), and billing addresses. The customer details include their ID, name, contact information, and any custom attributes you'd like to associate with them.  
         **Breaking Change**:
@@ -147056,7 +147059,7 @@ components:
           example: null
         meta_data:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             A collection of key-value pairs that provides extra information about the customer.  
@@ -148719,7 +148722,7 @@ components:
               example: null
             payload:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               deprecated: false
               example: null
           required:
@@ -148781,12 +148784,12 @@ components:
                 example: null
               result:
                 type: object
-                additionalProperties: true
+                additionalProperties: {}
                 deprecated: false
                 example: null
               error_detail:
                 type: object
-                additionalProperties: true
+                additionalProperties: {}
                 deprecated: false
                 example: null
             required:
@@ -149880,6 +149883,9 @@ components:
         - alert_status
         - omnichannel_subscription_item_metric
         - price_ramp
+        - rate_card
+        - rate_card_version
+        - rate_card_price
         - charge
       example: null
     Estimate:
@@ -155503,7 +155509,7 @@ components:
           example: null
         content:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             The JSON data associated with this event. Has resources (*subscription*
@@ -155793,12 +155799,12 @@ components:
           example: null
         result:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           example: null
         error_detail:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           example: null
       required:
@@ -155943,7 +155949,7 @@ components:
           example: null
         event_meta:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           example: null
       required:
@@ -157305,7 +157311,7 @@ components:
           example: null
         metadata:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           example: null
         provisioned_block_balance:
@@ -157864,7 +157870,7 @@ components:
           example: null
         content:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             This attribute will be returned only during retrieve hosted page API call and also the retrieved hosted page resource state should be either in "succeeded" or "cancelled" state.
@@ -157888,7 +157894,7 @@ components:
           example: null
         checkout_info:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             Customer Info (email, first name and last name) given in the checkout page used for tracking abandoned carts.
@@ -157989,7 +157995,7 @@ components:
       example: null
     Invoice:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |
         Invoices are statements containing charges, adjustments and any discounts for a subscription specific to a term. For every subscription a draft invoice (upcoming invoice) is used to track all the charges, credits and adjustments for the current term.
 
@@ -160711,7 +160717,7 @@ components:
               example: null
             organization_address:
               type: object
-              additionalProperties: true
+              additionalProperties: {}
               deprecated: false
               description: |
                 It represents the address configured for the site during entity creation.
@@ -161594,7 +161600,7 @@ components:
           example: null
         retry_settings:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             Retry settings locked on the invoice when its dunning started. Same structure as [`retry_segment.retry_settings`](/docs/api/v2/pcv-1/retry_segments#retry_segment_retry_settings). The invoice is retried under these settings even if the segment is edited or deleted later.
@@ -164370,7 +164376,7 @@ components:
           example: null
         payment_method_options:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             Options used to process the payment method. This attribute is omitted when no preference is stored.
@@ -166254,7 +166260,7 @@ components:
           example: null
         vault_token:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             When present, the payment source has been vaulted. Contains `status` (`active` or `inactive`), `created_at`, and `updated_at` as Unix timestamps in seconds.
@@ -168338,7 +168344,7 @@ components:
       example: null
     Plan:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |
         Specifies the price with billing frequency for a subscription. Create separate plans for varied price or billing frequency. For example, if you need to charge $10 per month for a group of customers and $100 per year for another group of customers, then create separate plans for each.
       properties:
@@ -168793,7 +168799,7 @@ components:
           example: null
         meta_data:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             A collection of key-value pairs that provides extra information about the plan.  
@@ -169916,7 +169922,7 @@ components:
       example: null
     Quote:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |
         A quote is an estimate of the invoice with the charges likely to occur when customers buy an item. A quote can be converted to a regular invoice once the customer accepts it.
 
@@ -174124,7 +174130,7 @@ components:
           example: null
         criteria:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             Conditions an invoice must meet for this segment to apply. A group object with:
@@ -174153,7 +174159,7 @@ components:
           example: null
         retry_settings:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             Retry settings of the segment. Only the settings configured on the segment are returned. For the default segment, these are the site's default dunning settings.
@@ -174828,7 +174834,7 @@ components:
       example: null
     Subscription:
       type: object
-      additionalProperties: true
+      additionalProperties: {}
       description: |
         Subscription represents the recurring items a customer has subscribed to. The recurring items can be - plan, addons. It may also contain the discount items like coupons.
 
@@ -175466,7 +175472,7 @@ components:
           example: null
         meta_data:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             A collection of key-value pairs that provides extra information about the subscription.  
@@ -177921,7 +177927,7 @@ components:
           example: null
         subscription:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             JSON object representing subscription
@@ -179815,7 +179821,7 @@ components:
           example: null
         network_transaction_reference:
           type: object
-          additionalProperties: true
+          additionalProperties: {}
           deprecated: false
           description: |
             The network transaction reference that the vault the card was copied from holds for this card. It is returned only when that vault holds one; otherwise it is omitted. Contains `original_network_transaction_id`, the identifier the card scheme issued for this card.
@@ -185094,6 +185100,15 @@ components:
         x-cb-references:
           resource: subscription
           attribute: id
+    rate-card-id:
+      name: rate-card-id
+      in: path
+      required: true
+      style: simple
+      explode: false
+      schema:
+        type: string
+        example: null
     virtual-bank-account-id:
       name: virtual-bank-account-id
       in: path
