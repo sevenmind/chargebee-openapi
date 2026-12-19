@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-17.9ac22499b276
-  x-cb-product-catalog-version: 2
+  version: 2026-12-18.9ac22499b276
   x-cb-api-version: 2
+  x-cb-product-catalog-version: 2
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -72859,6 +72859,45 @@ paths:
                   type: object
                   additionalProperties: {}
                   deprecated: false
+                  description: |
+                    Overrides the site-level Checkout \& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.
+
+                    Example:
+
+                    ```json
+                    {
+                      "payment_methods": {
+                        "payment_method_visibility": { "allowed": ["card"] }
+                      },
+                      "cart_management": { "change_plan_quantity": true }
+                    }
+                    ```
+
+                    **How overrides work**
+
+                    * Every group and field is optional.
+                    * An omitted field, or a field set to `null`, keeps the site-level setting.
+                    * A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.
+                    * `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).
+                    * An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.
+
+                    **Fields**
+
+                    * `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.
+                    * `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.
+                    * `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.
+                    * `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.
+                    * `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.
+                    * `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.
+                    * `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.
+                    * `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.
+
+                    **Payment method values**
+
+                    * `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).
+                    * Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.
+                    * If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.
+                    * An empty `allowed` or `sort_order` array is treated as not set.
                   example: null
                 customer:
                   type: object
@@ -76617,6 +76656,45 @@ paths:
                   type: object
                   additionalProperties: {}
                   deprecated: false
+                  description: |
+                    Overrides the site-level Checkout \& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.
+
+                    Example:
+
+                    ```json
+                    {
+                      "payment_methods": {
+                        "payment_method_visibility": { "allowed": ["card"] }
+                      },
+                      "cart_management": { "change_plan_quantity": true }
+                    }
+                    ```
+
+                    **How overrides work**
+
+                    * Every group and field is optional.
+                    * An omitted field, or a field set to `null`, keeps the site-level setting.
+                    * A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.
+                    * `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).
+                    * An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.
+
+                    **Fields**
+
+                    * `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.
+                    * `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.
+                    * `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.
+                    * `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.
+                    * `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.
+                    * `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.
+                    * `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.
+                    * `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.
+
+                    **Payment method values**
+
+                    * `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).
+                    * Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.
+                    * If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.
+                    * An empty `allowed` or `sort_order` array is treated as not set.
                   example: null
                 allow_offline_payment_methods:
                   type: boolean
@@ -78652,6 +78730,45 @@ paths:
                   type: object
                   additionalProperties: {}
                   deprecated: false
+                  description: |
+                    Overrides the site-level Checkout \& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.
+
+                    Example:
+
+                    ```json
+                    {
+                      "payment_methods": {
+                        "payment_method_visibility": { "allowed": ["card"] }
+                      },
+                      "cart_management": { "change_plan_quantity": true }
+                    }
+                    ```
+
+                    **How overrides work**
+
+                    * Every group and field is optional.
+                    * An omitted field, or a field set to `null`, keeps the site-level setting.
+                    * A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.
+                    * `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).
+                    * An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.
+
+                    **Fields**
+
+                    * `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.
+                    * `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.
+                    * `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.
+                    * `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.
+                    * `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.
+                    * `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.
+                    * `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.
+                    * `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.
+
+                    **Payment method values**
+
+                    * `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).
+                    * Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.
+                    * If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.
+                    * An empty `allowed` or `sort_order` array is treated as not set.
                   example: null
                 allow_offline_payment_methods:
                   type: boolean
