@@ -7,7 +7,7 @@
       "url": "https://www.chargebee.com",
       "email": "support@chargebee.com"
     },
-    "version": "2026-12-18.9ac22499b276",
+    "version": "2026-12-21.7101e1af50c6",
     "x-cb-product-catalog-version": 1,
     "x-cb-api-version": 2
   },
@@ -155438,7 +155438,8 @@
             "enum": [
               "is",
               "in",
-              "contains"
+              "contains",
+              "is_not"
             ],
             "example": null
           },
@@ -160468,6 +160469,12 @@
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
                   "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
+                  "example": null
                 }
               },
               "required": [
@@ -162048,6 +162055,12 @@
                   "format": "int64",
                   "deprecated": false,
                   "minimum": 0,
+                  "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
                   "example": null
                 }
               },
@@ -167655,6 +167668,12 @@
                       "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                       "minimum": 0,
                       "example": null
+                    },
+                    "apply_till": {
+                      "type": "integer",
+                      "format": "unix-time",
+                      "deprecated": false,
+                      "example": null
                     }
                   },
                   "required": [
@@ -168564,6 +168583,12 @@
                         "deprecated": false,
                         "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                         "minimum": 0,
+                        "example": null
+                      },
+                      "apply_till": {
+                        "type": "integer",
+                        "format": "unix-time",
+                        "deprecated": false,
                         "example": null
                       }
                     },
@@ -169600,6 +169625,12 @@
                       "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                       "minimum": 0,
                       "example": null
+                    },
+                    "apply_till": {
+                      "type": "integer",
+                      "format": "unix-time",
+                      "deprecated": false,
+                      "example": null
                     }
                   },
                   "required": [
@@ -170508,6 +170539,12 @@
                         "deprecated": false,
                         "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                         "minimum": 0,
+                        "example": null
+                      },
+                      "apply_till": {
+                        "type": "integer",
+                        "format": "unix-time",
+                        "deprecated": false,
                         "example": null
                       }
                     },
@@ -174755,6 +174792,12 @@
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
                   "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
+                  "example": null
                 }
               },
               "required": [
@@ -176765,6 +176808,12 @@
                   "format": "int64",
                   "deprecated": false,
                   "minimum": 0,
+                  "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
                   "example": null
                 }
               },
@@ -184967,7 +185016,8 @@
           "contract_terms",
           "consolidated_invoicing",
           "advanced_invoices",
-          "auto_adjust_low_amount_due_invoices"
+          "auto_adjust_low_amount_due_invoices",
+          "order_processing"
         ],
         "example": null
       },
@@ -186079,6 +186129,12 @@
                   "deprecated": false,
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
+                  "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
                   "example": null
                 }
               },
@@ -187258,6 +187314,12 @@
                   "deprecated": false,
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
+                  "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
                   "example": null
                 }
               },
