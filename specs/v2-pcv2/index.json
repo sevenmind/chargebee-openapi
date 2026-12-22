@@ -7,7 +7,7 @@
       "url": "https://www.chargebee.com",
       "email": "support@chargebee.com"
     },
-    "version": "2026-12-18.9ac22499b276",
+    "version": "2026-12-21.7101e1af50c6",
     "x-cb-api-version": 2,
     "x-cb-product-catalog-version": 2
   },
@@ -79828,7 +79828,7 @@
                     "type": "object",
                     "additionalProperties": {},
                     "deprecated": false,
-                    "description": "Overrides the site-level Checkout \\& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.\n\nExample:\n\n```json\n{\n  \"payment_methods\": {\n    \"payment_method_visibility\": { \"allowed\": [\"card\"] }\n  },\n  \"cart_management\": { \"change_plan_quantity\": true }\n}\n```\n\n**How overrides work**\n\n* Every group and field is optional.\n* An omitted field, or a field set to `null`, keeps the site-level setting.\n* A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.\n* `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).\n* An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.\n\n**Fields**\n\n* `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.\n* `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.\n* `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.\n* `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.\n* `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.\n* `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.\n* `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.\n* `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.\n\n**Payment method values**\n\n* `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).\n* Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.\n* If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.\n* An empty `allowed` or `sort_order` array is treated as not set.\n",
+                    "description": "Overrides the site-level Checkout \\& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.\n\nExample:\n\n```json\n{\n  \"payment_methods\": {\n    \"payment_method_visibility\": { \"allowed\": [\"card\"] }\n  },\n  \"cart_management\": { \"change_plan_quantity\": true }\n}\n```\n\n**How overrides work**\n\n* Every group and field is optional.\n* An omitted field, or a field set to `null`, keeps the site-level setting.\n* A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.\n* `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).\n* An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.\n\n**Fields**\n\n* `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.\n* `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.\n* `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.\n* `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.\n* `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.\n* `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.\n* `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.\n* `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.\n\n**Payment method values**\n\n* `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).\n* Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.\n* An empty `allowed` or `sort_order` array is treated as not set.\n",
                     "example": null
                   },
                   "customer": {
@@ -83871,7 +83871,7 @@
                     "type": "object",
                     "additionalProperties": {},
                     "deprecated": false,
-                    "description": "Overrides the site-level Checkout \\& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.\n\nExample:\n\n```json\n{\n  \"payment_methods\": {\n    \"payment_method_visibility\": { \"allowed\": [\"card\"] }\n  },\n  \"cart_management\": { \"change_plan_quantity\": true }\n}\n```\n\n**How overrides work**\n\n* Every group and field is optional.\n* An omitted field, or a field set to `null`, keeps the site-level setting.\n* A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.\n* `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).\n* An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.\n\n**Fields**\n\n* `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.\n* `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.\n* `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.\n* `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.\n* `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.\n* `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.\n* `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.\n* `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.\n\n**Payment method values**\n\n* `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).\n* Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.\n* If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.\n* An empty `allowed` or `sort_order` array is treated as not set.\n",
+                    "description": "Overrides the site-level Checkout \\& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.\n\nExample:\n\n```json\n{\n  \"payment_methods\": {\n    \"payment_method_visibility\": { \"allowed\": [\"card\"] }\n  },\n  \"cart_management\": { \"change_plan_quantity\": true }\n}\n```\n\n**How overrides work**\n\n* Every group and field is optional.\n* An omitted field, or a field set to `null`, keeps the site-level setting.\n* A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.\n* `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).\n* An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.\n\n**Fields**\n\n* `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.\n* `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.\n* `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.\n* `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.\n* `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.\n* `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.\n* `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.\n* `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.\n\n**Payment method values**\n\n* `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).\n* Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.\n* An empty `allowed` or `sort_order` array is treated as not set.\n",
                     "example": null
                   },
                   "allow_offline_payment_methods": {
@@ -85683,7 +85683,7 @@
                     "type": "object",
                     "additionalProperties": {},
                     "deprecated": false,
-                    "description": "Overrides the site-level Checkout \\& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.\n\nExample:\n\n```json\n{\n  \"payment_methods\": {\n    \"payment_method_visibility\": { \"allowed\": [\"card\"] }\n  },\n  \"cart_management\": { \"change_plan_quantity\": true }\n}\n```\n\n**How overrides work**\n\n* Every group and field is optional.\n* An omitted field, or a field set to `null`, keeps the site-level setting.\n* A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.\n* `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).\n* An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.\n\n**Fields**\n\n* `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.\n* `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.\n* `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.\n* `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.\n* `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.\n* `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.\n* `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.\n* `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.\n\n**Payment method values**\n\n* `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).\n* Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.\n* If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.\n* An empty `allowed` or `sort_order` array is treated as not set.\n",
+                    "description": "Overrides the site-level Checkout \\& Self-Serve Portal settings for this checkout session only. Send one JSON-encoded object. Bracketed or dotted form fields are not assembled into the object and are ignored.\n\nExample:\n\n```json\n{\n  \"payment_methods\": {\n    \"payment_method_visibility\": { \"allowed\": [\"card\"] }\n  },\n  \"cart_management\": { \"change_plan_quantity\": true }\n}\n```\n\n**How overrides work**\n\n* Every group and field is optional.\n* An omitted field, or a field set to `null`, keeps the site-level setting.\n* A field you set changes only that setting, and only for this checkout session. For example, `cart_management.change_plan_quantity` does not change the add-on or charge quantity settings.\n* `checkout_controls` can only be set with a [full-access API key](https://www.chargebee.com/docs/billing/2.0/site-configuration/api_keys#full-access-key).\n* An unknown key, a value of the wrong type, or an unknown payment method type is rejected with `param_wrong_value`.\n\n**Fields**\n\n* `payment_methods.payment_method_visibility.allowed` (array of strings): the payment methods the checkout shows. It replaces the default list, so a method hidden at the site level is shown.\n* `payment_methods.payment_method_visibility.sort_order` (array of strings): the display order of payment methods. Methods not listed are shown after the listed ones.\n* `cart_management.change_plan_quantity` (boolean): whether the buyer can edit plan quantities.\n* `cart_management.change_addon_quantity` (boolean): whether the buyer can edit add-on quantities. It applies only to optional add-ons. Add-ons attached to the plan as mandatory keep a fixed quantity.\n* `cart_management.change_charge_quantity` (boolean): whether the buyer can edit charge quantities.\n* `user_management.identify_existing_customers` (boolean): `true` shows the returning-customer identification step (email and one-time password), with the same conditions as other checkouts. `false` or omitted keeps the default: checkouts created through the API do not show this step. It does not override single sign-on (SSO) or other login-eligibility guards.\n* `coupon_management.allow_coupon_addition` (boolean): whether the buyer can add coupons.\n* `coupon_management.multiple_coupon_addition` (boolean): whether the buyer can add more than one coupon. It has an effect only when coupon addition is allowed. If `allow_coupon_addition` is `false`, this field is ignored and no coupon can be added.\n\n**Payment method values**\n\n* `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).\n* Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.\n* An empty `allowed` or `sort_order` array is treated as not set.\n",
                     "example": null
                   },
                   "allow_offline_payment_methods": {
@@ -171867,6 +171867,12 @@
               "schema": {
                 "type": "object",
                 "properties": {
+                  "id": {
+                    "type": "string",
+                    "deprecated": false,
+                    "maxLength": 50,
+                    "example": null
+                  },
                   "name": {
                     "type": "string",
                     "deprecated": false,
@@ -177796,7 +177802,7 @@
               "properties": {
                 "is": {
                   "type": "string",
-                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices",
+                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices\n* `order_processing` - Order Processing",
                   "enum": [
                     "unbilled_charges",
                     "update_subscriptions",
@@ -177813,13 +177819,14 @@
                     "contract_terms",
                     "consolidated_invoicing",
                     "advanced_invoices",
-                    "auto_adjust_low_amount_due_invoices"
+                    "auto_adjust_low_amount_due_invoices",
+                    "order_processing"
                   ],
                   "example": null
                 },
                 "in": {
                   "type": "string",
-                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices",
+                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices\n* `order_processing` - Order Processing",
                   "enum": [
                     "unbilled_charges",
                     "update_subscriptions",
@@ -177836,9 +177843,10 @@
                     "contract_terms",
                     "consolidated_invoicing",
                     "advanced_invoices",
-                    "auto_adjust_low_amount_due_invoices"
+                    "auto_adjust_low_amount_due_invoices",
+                    "order_processing"
                   ],
-                  "pattern": "^\\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices))*\\]$",
+                  "pattern": "^\\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing))*\\]$",
                   "example": null
                 }
               }
@@ -178461,7 +178469,7 @@
               "properties": {
                 "is": {
                   "type": "string",
-                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices",
+                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices\n* `order_processing` - Order Processing",
                   "enum": [
                     "unbilled_charges",
                     "update_subscriptions",
@@ -178478,13 +178486,14 @@
                     "contract_terms",
                     "consolidated_invoicing",
                     "advanced_invoices",
-                    "auto_adjust_low_amount_due_invoices"
+                    "auto_adjust_low_amount_due_invoices",
+                    "order_processing"
                   ],
                   "example": null
                 },
                 "in": {
                   "type": "string",
-                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices",
+                  "description": "* `unbilled_charges` - Unbilled Charges\n* `update_subscriptions` - Update Subscriptions\n* `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices\n* `subscription_reactivation` - Subscription Reactivation\n* `trial_end_actions` - Trial End Actions\n* `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue\n* `pause_subscription` - Pause Subscription\n* `sub_cancelation` - Subscription Cancellation\n* `gift_subscription` - Gift Subscription\n* `account_hierarchy` - Account Hierarchy\n* `billing_coupon_preferences` - Billing Coupon Preferences\n* `price_override` - Price Override\n* `contract_terms` - Contract Terms\n* `consolidated_invoicing` - Consolidated Invoicing\n* `advanced_invoices` - Advance Invoices\n* `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices\n* `order_processing` - Order Processing",
                   "enum": [
                     "unbilled_charges",
                     "update_subscriptions",
@@ -178501,9 +178510,10 @@
                     "contract_terms",
                     "consolidated_invoicing",
                     "advanced_invoices",
-                    "auto_adjust_low_amount_due_invoices"
+                    "auto_adjust_low_amount_due_invoices",
+                    "order_processing"
                   ],
-                  "pattern": "^\\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices))*\\]$",
+                  "pattern": "^\\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing))*\\]$",
                   "example": null
                 }
               }
@@ -224839,7 +224849,8 @@
             "enum": [
               "is",
               "in",
-              "contains"
+              "contains",
+              "is_not"
             ],
             "example": null
           },
@@ -227395,13 +227406,6 @@
             ],
             "example": null
           },
-          "deleted": {
-            "type": "boolean",
-            "default": false,
-            "deprecated": false,
-            "description": "Indicates that the business entity has been deleted.\n",
-            "example": null
-          },
           "created_at": {
             "type": "integer",
             "format": "unix-time",
@@ -227426,7 +227430,6 @@
         },
         "required": [
           "created_at",
-          "deleted",
           "id",
           "name",
           "status"
@@ -233569,6 +233572,12 @@
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
                   "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
+                  "example": null
                 }
               },
               "required": [
@@ -235157,6 +235166,12 @@
                   "format": "int64",
                   "deprecated": false,
                   "minimum": 0,
+                  "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
                   "example": null
                 }
               },
@@ -242818,6 +242833,12 @@
                       "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                       "minimum": 0,
                       "example": null
+                    },
+                    "apply_till": {
+                      "type": "integer",
+                      "format": "unix-time",
+                      "deprecated": false,
+                      "example": null
                     }
                   },
                   "required": [
@@ -243735,6 +243756,12 @@
                         "deprecated": false,
                         "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                         "minimum": 0,
+                        "example": null
+                      },
+                      "apply_till": {
+                        "type": "integer",
+                        "format": "unix-time",
+                        "deprecated": false,
                         "example": null
                       }
                     },
@@ -244779,6 +244806,12 @@
                       "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                       "minimum": 0,
                       "example": null
+                    },
+                    "apply_till": {
+                      "type": "integer",
+                      "format": "unix-time",
+                      "deprecated": false,
+                      "example": null
                     }
                   },
                   "required": [
@@ -245695,6 +245728,12 @@
                         "deprecated": false,
                         "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                         "minimum": 0,
+                        "example": null
+                      },
+                      "apply_till": {
+                        "type": "integer",
+                        "format": "unix-time",
+                        "deprecated": false,
                         "example": null
                       }
                     },
@@ -251696,6 +251735,12 @@
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
                   "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
+                  "example": null
                 }
               },
               "required": [
@@ -253709,6 +253754,12 @@
                   "format": "int64",
                   "deprecated": false,
                   "minimum": 0,
+                  "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
                   "example": null
                 }
               },
@@ -268978,7 +269029,8 @@
               "contract_terms",
               "consolidated_invoicing",
               "advanced_invoices",
-              "auto_adjust_low_amount_due_invoices"
+              "auto_adjust_low_amount_due_invoices",
+              "order_processing"
             ],
             "example": null
           },
@@ -269098,7 +269150,8 @@
               "contract_terms",
               "consolidated_invoicing",
               "advanced_invoices",
-              "auto_adjust_low_amount_due_invoices"
+              "auto_adjust_low_amount_due_invoices",
+              "order_processing"
             ],
             "example": null
           },
@@ -269177,7 +269230,8 @@
                   "enum": [
                     "is",
                     "in",
-                    "contains"
+                    "contains",
+                    "is_not"
                   ],
                   "example": null
                 },
@@ -269605,7 +269659,8 @@
           "contract_terms",
           "consolidated_invoicing",
           "advanced_invoices",
-          "auto_adjust_low_amount_due_invoices"
+          "auto_adjust_low_amount_due_invoices",
+          "order_processing"
         ],
         "example": null
       },
@@ -271979,6 +272034,12 @@
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
                   "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
+                  "example": null
                 }
               },
               "required": [
@@ -273178,6 +273239,12 @@
                   "deprecated": false,
                   "description": "The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)\n.\n",
                   "minimum": 0,
+                  "example": null
+                },
+                "apply_till": {
+                  "type": "integer",
+                  "format": "unix-time",
+                  "deprecated": false,
                   "example": null
                 }
               },

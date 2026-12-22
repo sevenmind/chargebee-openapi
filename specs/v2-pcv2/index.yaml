@@ -5,7 +5,7 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-18.9ac22499b276
+  version: 2026-12-21.7101e1af50c6
   x-cb-api-version: 2
   x-cb-product-catalog-version: 2
 servers:
@@ -72896,7 +72896,6 @@ paths:
 
                     * `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).
                     * Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.
-                    * If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.
                     * An empty `allowed` or `sort_order` array is treated as not set.
                   example: null
                 customer:
@@ -76693,7 +76692,6 @@ paths:
 
                     * `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).
                     * Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.
-                    * If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.
                     * An empty `allowed` or `sort_order` array is treated as not set.
                   example: null
                 allow_offline_payment_methods:
@@ -78767,7 +78765,6 @@ paths:
 
                     * `allowed` and `sort_order` accept [payment source types](/docs/api/payment_sources/payment_source-object#type) (for example, `card` and `paypal_express_checkout`) and [offline payment methods](/docs/api/customers/customer-object#offline_payment_method) (for example, `bank_transfer`).
                     * Each method in `allowed` must be configured for the site. Otherwise, the request is rejected with `configuration_incompatible`.
-                    * If [Payment Method Display Rules](https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-method-display-rules) is enabled for the site, `allowed` and `sort_order` cannot be set, and the request is rejected with `configuration_incompatible`.
                     * An empty `allowed` or `sort_order` array is treated as not set.
                   example: null
                 allow_offline_payment_methods:
@@ -157473,6 +157470,11 @@ paths:
             schema:
               type: object
               properties:
+                id:
+                  type: string
+                  deprecated: false
+                  maxLength: 50
+                  example: null
                 name:
                   type: string
                   deprecated: false
@@ -162861,6 +162863,7 @@ paths:
                   * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                  * `order_processing` - Order Processing
                 enum:
                   - unbilled_charges
                   - update_subscriptions
@@ -162878,6 +162881,7 @@ paths:
                   - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
+                  - order_processing
                 example: null
               in:
                 type: string
@@ -162898,6 +162902,7 @@ paths:
                   * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                  * `order_processing` - Order Processing
                 enum:
                   - unbilled_charges
                   - update_subscriptions
@@ -162915,7 +162920,8 @@ paths:
                   - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
-                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
+                  - order_processing
+                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing))*\]$
                 example: null
       responses:
         "200":
@@ -163432,6 +163438,7 @@ paths:
                   * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                  * `order_processing` - Order Processing
                 enum:
                   - unbilled_charges
                   - update_subscriptions
@@ -163449,6 +163456,7 @@ paths:
                   - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
+                  - order_processing
                 example: null
               in:
                 type: string
@@ -163469,6 +163477,7 @@ paths:
                   * `consolidated_invoicing` - Consolidated Invoicing
                   * `advanced_invoices` - Advance Invoices
                   * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                  * `order_processing` - Order Processing
                 enum:
                   - unbilled_charges
                   - update_subscriptions
@@ -163486,7 +163495,8 @@ paths:
                   - consolidated_invoicing
                   - advanced_invoices
                   - auto_adjust_low_amount_due_invoices
-                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices))*\]$
+                  - order_processing
+                pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing))*\]$
                 example: null
       responses:
         "200":
@@ -200982,6 +200992,7 @@ components:
             - is
             - in
             - contains
+            - is_not
           example: null
         values:
           type: array
@@ -203345,13 +203356,6 @@ components:
             - active
             - inactive
           example: null
-        deleted:
-          type: boolean
-          default: false
-          deprecated: false
-          description: |
-            Indicates that the business entity has been deleted.
-          example: null
         created_at:
           type: integer
           format: unix-time
@@ -203376,7 +203380,6 @@ components:
           example: null
       required:
         - created_at
-        - deleted
         - id
         - name
         - status
@@ -209675,6 +209678,11 @@ components:
                   .
                 minimum: 0
                 example: null
+              apply_till:
+                type: integer
+                format: unix-time
+                deprecated: false
+                example: null
             required:
               - discount_amount
               - discount_type
@@ -211290,6 +211298,11 @@ components:
                 format: int64
                 deprecated: false
                 minimum: 0
+                example: null
+              apply_till:
+                type: integer
+                format: unix-time
+                deprecated: false
                 example: null
             required:
               - discount_amount
@@ -219541,6 +219554,11 @@ components:
                       .
                     minimum: 0
                     example: null
+                  apply_till:
+                    type: integer
+                    format: unix-time
+                    deprecated: false
+                    example: null
                 required:
                   - discount_amount
                   - discount_type
@@ -220608,6 +220626,11 @@ components:
                         The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)
                         .
                       minimum: 0
+                      example: null
+                    apply_till:
+                      type: integer
+                      format: unix-time
+                      deprecated: false
                       example: null
                   required:
                     - discount_amount
@@ -221802,6 +221825,11 @@ components:
                       .
                     minimum: 0
                     example: null
+                  apply_till:
+                    type: integer
+                    format: unix-time
+                    deprecated: false
+                    example: null
                 required:
                   - discount_amount
                   - discount_type
@@ -222865,6 +222893,11 @@ components:
                         The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)
                         .
                       minimum: 0
+                      example: null
+                    apply_till:
+                      type: integer
+                      format: unix-time
+                      deprecated: false
                       example: null
                   required:
                     - discount_amount
@@ -229463,6 +229496,11 @@ components:
                   .
                 minimum: 0
                 example: null
+              apply_till:
+                type: integer
+                format: unix-time
+                deprecated: false
+                example: null
             required:
               - discount_amount
               - discount_type
@@ -231651,6 +231689,11 @@ components:
                 format: int64
                 deprecated: false
                 minimum: 0
+                example: null
+              apply_till:
+                type: integer
+                format: unix-time
+                deprecated: false
                 example: null
             required:
               - discount_amount
@@ -247432,6 +247475,7 @@ components:
             - consolidated_invoicing
             - advanced_invoices
             - auto_adjust_low_amount_due_invoices
+            - order_processing
           example: null
         value:
           type: string
@@ -247664,6 +247708,7 @@ components:
             - consolidated_invoicing
             - advanced_invoices
             - auto_adjust_low_amount_due_invoices
+            - order_processing
           example: null
         main_group:
           type: string
@@ -247751,6 +247796,7 @@ components:
                   - is
                   - in
                   - contains
+                  - is_not
                 example: null
               values:
                 type: array
@@ -248180,6 +248226,7 @@ components:
         - consolidated_invoicing
         - advanced_invoices
         - auto_adjust_low_amount_due_invoices
+        - order_processing
       example: null
     PreferenceVariant:
       type: object
@@ -250570,6 +250617,11 @@ components:
                   .
                 minimum: 0
                 example: null
+              apply_till:
+                type: integer
+                format: unix-time
+                deprecated: false
+                example: null
             required:
               - discount_amount
               - discount_type
@@ -251967,6 +252019,11 @@ components:
                   The amount deducted. The format of this value depends on the [kind of currency](/docs/api/currencies)
                   .
                 minimum: 0
+                example: null
+              apply_till:
+                type: integer
+                format: unix-time
+                deprecated: false
                 example: null
             required:
               - discount_amount
