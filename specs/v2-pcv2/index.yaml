@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-22.fcd35d9b9726
-  x-cb-api-version: 2
+  version: 2026-12-23.e0a34d55d1be
   x-cb-product-catalog-version: 2
+  x-cb-api-version: 2
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -37562,19 +37562,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37598,19 +37598,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37634,19 +37634,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37670,19 +37670,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37706,19 +37706,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37742,19 +37742,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37778,19 +37778,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37814,19 +37814,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37850,19 +37850,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37886,19 +37886,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37922,19 +37922,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37958,19 +37958,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -37994,19 +37994,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38030,19 +38030,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38066,19 +38066,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38591,19 +38591,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38627,19 +38627,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38663,19 +38663,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38699,19 +38699,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38735,19 +38735,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38771,19 +38771,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38807,19 +38807,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38843,19 +38843,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38879,19 +38879,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38915,19 +38915,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38951,19 +38951,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -38987,19 +38987,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -39023,19 +39023,19 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -51592,13 +51592,13 @@ paths:
             deprecated: false
             example: old_inv_001
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: payment_reference_number
           in: query
@@ -51621,13 +51621,13 @@ paths:
                   To retrieve the PRN, the API requires either the invoice ID or the payment reference number to be provided by the user. If both values are missing, an error will be returned by the API.
                 example: "001234"
                 properties:
-                  is:
-                    type: string
-                    minLength: 1
-                    example: null
                   in:
                     type: string
                     pattern: ^\[(.*)(,.*)*\]$
+                    example: null
+                  is:
+                    type: string
+                    minLength: 1
                     example: null
             example: null
       responses:
@@ -69019,6 +69019,7 @@ paths:
                   * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                   * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                   * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                  * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                   * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                 enum:
                   - chargebee
@@ -69082,6 +69083,7 @@ paths:
                   - moyasar
                   - payway
                   - payu
+                  - payrails
                   - not_applicable
                 example: null
               is_not:
@@ -69150,6 +69152,7 @@ paths:
                   * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                   * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                   * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                  * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                   * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                 enum:
                   - chargebee
@@ -69213,6 +69216,7 @@ paths:
                   - moyasar
                   - payway
                   - payu
+                  - payrails
                   - not_applicable
                 example: null
               in:
@@ -69281,6 +69285,7 @@ paths:
                   * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                   * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                   * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                  * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                   * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                 enum:
                   - chargebee
@@ -69344,8 +69349,9 @@ paths:
                   - moyasar
                   - payway
                   - payu
+                  - payrails
                   - not_applicable
-                pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable))*\]$
+                pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable))*\]$
                 example: null
               not_in:
                 type: string
@@ -69413,6 +69419,7 @@ paths:
                   * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                   * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                   * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                  * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                   * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                 enum:
                   - chargebee
@@ -69476,8 +69483,9 @@ paths:
                   - moyasar
                   - payway
                   - payu
+                  - payrails
                   - not_applicable
-                pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable))*\]$
+                pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable))*\]$
                 example: null
         - name: gateway_account_id
           in: query
@@ -100708,13 +100716,13 @@ paths:
             deprecated: false
             example: day-pass-USD
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
       responses:
         "200":
@@ -106024,14 +106032,26 @@ paths:
 
         For Usage-Based Billing invoices, you can optionally group a metered feature's usage by its configured group-by attributes and choose daily or full-period aggregation for that feature. Automated Metered Billing continues to render the existing ungrouped usage PDF.
 
+        ### Default grouping for a metered feature
+
+        By default, the usage PDF shows usage broken down by subscription, metered feature, and day.
+
+        You can change this for a metered feature by saving a `usage_pdf_breakdown` configuration for it with the [Upsert configurations of a metered feature](/docs/api/meter_configurations/upsert-configurations-of-a-metered-feature) API: choose which of its group-by attributes to also break the usage down by, and whether to keep the split by day. When the request has no `group_by` parameters, the PDF uses the saved breakdown of each metered feature.
+
+        You can override the saved breakdowns for an individual request by passing the `group_by` parameters. No saved breakdown is used in that request: the metered features listed in `group_by[feature_id]` are broken down as the request specifies, and all the others are shown by day.
+
+        If a metered feature's query is changed in the Chargebee app and a column is dropped from its `GROUP BY` clause, that attribute is removed from its saved breakdown. If no attribute is left, `window_size` is set to `day`.
+
+        The usage line limit (1,000 lines by default) applies whether the breakdown comes from the request or from a saved breakdown. A request that exceeds it fails with `exceeds_max_allowed_breakdown_rows`.
+
         ### Aggregation windows in the usage PDF
 
-        The invoice period is the reporting range for the PDF, and only usage within the invoice period is included. For each metered feature in `group_by[feature_id]`, `group_by[window_size]` at the same position controls how its usage is aggregated:
+        The invoice period is the reporting range for the PDF, and only usage within the invoice period is included. When the request includes `group_by`, `group_by[window_size]` at the same position as each metered feature in `group_by[feature_id]` controls how its usage is aggregated. Otherwise, the `window_size` of the metered feature's saved `usage_pdf_breakdown` configuration does:
 
         * `day` (default): Usage is aggregated into calendar-day windows in UTC. A calendar day runs from `00:00:00 UTC` through `23:59:59 UTC`, so the first and last days can contain usage for only part of the day. Each row displays its date.
         * `none`: Usage is aggregated once for the full invoice period. The table has no date column. Instead, it has one column for each group-by attribute and one row for each distinct set of attribute values.
 
-        Metered features that are not listed in `group_by[feature_id]` always use daily aggregation.
+        When the request includes `group_by`, metered features that are not listed in `group_by[feature_id]` use daily aggregation.
 
         #### Daily aggregation example
 
@@ -106065,7 +106085,7 @@ paths:
         gpu_type = "a100", region = "eu-west"  40 hours
         ```
 
-        The order of names in the `group_by[attributes]` array determines their display order. A metered feature that is not included in `group_by[feature_id]` is displayed without attribute grouping and uses daily aggregation.
+        The order of names in the `group_by[attributes]` array determines their display order. When the request includes `group_by`, a metered feature that is not included in `group_by[feature_id]` is displayed without attribute grouping and uses daily aggregation.
 
         **Null and empty group-by attribute values**
 
@@ -106103,7 +106123,7 @@ paths:
 
         **Usage line limit**
 
-        By default, the PDF can contain up to 1,000 usage lines in total across all metered features.
+        By default, the PDF can contain up to 1,000 usage lines in total across all metered features. The limit also applies when the request has no `group_by` and a metered feature's saved breakdown is used.
 
         If the request exceeds the limit, it fails with `invalid_request` and the error code `exceeds_max_allowed_breakdown_rows`.
       operationId: retrieve_usages_for_an_invoice_as_pdf
@@ -115961,6 +115981,7 @@ paths:
                             * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                             * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                             * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                            * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                             * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                           enum:
                             - chargebee
@@ -116024,6 +116045,7 @@ paths:
                             - moyasar
                             - payway
                             - payu
+                            - payrails
                             - not_applicable
                           example: null
                         is_not:
@@ -116092,6 +116114,7 @@ paths:
                             * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                             * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                             * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                            * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                             * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                           enum:
                             - chargebee
@@ -116155,6 +116178,7 @@ paths:
                             - moyasar
                             - payway
                             - payu
+                            - payrails
                             - not_applicable
                           example: null
                         in:
@@ -116223,6 +116247,7 @@ paths:
                             * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                             * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                             * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                            * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                             * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                           enum:
                             - chargebee
@@ -116286,8 +116311,9 @@ paths:
                             - moyasar
                             - payway
                             - payu
+                            - payrails
                             - not_applicable
-                          pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable))*\]$
+                          pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable))*\]$
                           example: null
                         not_in:
                           type: string
@@ -116355,6 +116381,7 @@ paths:
                             * `moyasar` - Moyasar is a fully integrated online payment services that makes accepting payments simple and secure
                             * `payway` - Payway is a payment gateway that enables secure card and payment acceptance.
                             * `payu` - PayU is a payment gateway that enables secure card payment acceptance via PaymentsOS.
+                            * `payrails` - Payrails is a payment orchestrator that routes payments to the underlying payment gateways it connects to.
                             * `not_applicable` - Indicates that payment gateway is not applicable for this resource.
                           enum:
                             - chargebee
@@ -116418,8 +116445,9 @@ paths:
                             - moyasar
                             - payway
                             - payu
+                            - payrails
                             - not_applicable
-                          pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|not_applicable))*\]$
+                          pattern: ^\[(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable)(,(chargebee|chargebee_payments|adyen|stripe|wepay|braintree|authorize_net|paypal_pro|pin|eway|eway_rapid|worldpay|balanced_payments|beanstream|bluepay|elavon|first_data_global|hdfc|migs|nmi|ogone|paymill|paypal_payflow_pro|sage_pay|tco|wirecard|amazon_payments|paypal_express_checkout|gocardless|orbital|moneris_us|moneris|bluesnap|cybersource|vantiv|checkout_com|paypal|ingenico_direct|exact|mollie|quickbooks|razorpay|global_payments|bank_of_america|ecentric|metrics_global|windcave|pay_com|ebanx|dlocal|nuvei|solidgate|paystack|jp_morgan|deutsche_bank|ezidebit|twikey|tempus|moyasar|payway|payu|payrails|not_applicable))*\]$
                           example: null
                     gateway_account_id:
                       type: object
@@ -117016,19 +117044,6 @@ paths:
                         , or `draft`.
                       example: SCHEDULED
                       properties:
-                        is:
-                          type: string
-                          description: |-
-                            * `scheduled` - Status of the subscription schedule on creation. 
-                            * `succeeded` - The execution status of the schedule if success. 
-                            * `failed` - The execution status of the schedule if failed. 
-                            * `draft` - Status of the subscription schedule considering as draft
-                          enum:
-                            - scheduled
-                            - succeeded
-                            - failed
-                            - draft
-                          example: null
                         in:
                           type: string
                           description: |-
@@ -117043,6 +117058,19 @@ paths:
                             - draft
                           pattern: ^\[(scheduled|succeeded|failed|draft)(,(scheduled|succeeded|failed|draft))*\]$
                           example: null
+                        is:
+                          type: string
+                          description: |-
+                            * `scheduled` - Status of the subscription schedule on creation. 
+                            * `succeeded` - The execution status of the schedule if success. 
+                            * `failed` - The execution status of the schedule if failed. 
+                            * `draft` - Status of the subscription schedule considering as draft
+                          enum:
+                            - scheduled
+                            - succeeded
+                            - failed
+                            - draft
+                          example: null
                     subscription_id:
                       type: object
                       deprecated: false
@@ -117050,13 +117078,13 @@ paths:
                         The ID of the subscription for which the ramp was created. Use this filter to export ramps that belong to specific subscriptions.
                       example: 8gsnbYfsMLds
                       properties:
-                        is:
-                          type: string
-                          minLength: 1
-                          example: null
                         in:
                           type: string
                           pattern: ^\[(.*)(,.*)*\]$
+                          example: null
+                        is:
+                          type: string
+                          minLength: 1
                           example: null
                     effective_from:
                       type: object
@@ -117669,16 +117697,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -119093,16 +119121,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -119513,16 +119541,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -122523,13 +122551,13 @@ paths:
                         **Supported operators:** is, in
                       example: user-licenses
                       properties:
-                        is:
-                          type: string
-                          minLength: 1
-                          example: null
                         in:
                           type: string
                           pattern: ^\[(.*)(,.*)*\]$
+                          example: null
+                        is:
+                          type: string
+                          minLength: 1
                           example: null
                     entity_type:
                       type: object
@@ -122539,21 +122567,6 @@ paths:
                         **Supported operators:** is, in
                       example: plan_price
                       properties:
-                        is:
-                          type: string
-                          description: |-
-                            * `plan` - Plan
-                            * `addon` - Addon
-                            * `charge` - Charge
-                            * `plan_price` - Plan Price
-                            * `addon_price` - Addon Price
-                          enum:
-                            - plan
-                            - addon
-                            - charge
-                            - plan_price
-                            - addon_price
-                          example: null
                         in:
                           type: string
                           description: |-
@@ -122570,6 +122583,21 @@ paths:
                             - addon_price
                           pattern: ^\[(plan|addon|charge|plan_price|addon_price)(,(plan|addon|charge|plan_price|addon_price))*\]$
                           example: null
+                        is:
+                          type: string
+                          description: |-
+                            * `plan` - Plan
+                            * `addon` - Addon
+                            * `charge` - Charge
+                            * `plan_price` - Plan Price
+                            * `addon_price` - Addon Price
+                          enum:
+                            - plan
+                            - addon
+                            - charge
+                            - plan_price
+                            - addon_price
+                          example: null
                     entity_id:
                       type: object
                       deprecated: false
@@ -122578,13 +122606,13 @@ paths:
                         **Supported operators:** is, in
                       example: usd-professional-monthly
                       properties:
-                        is:
-                          type: string
-                          minLength: 1
-                          example: null
                         in:
                           type: string
                           pattern: ^\[(.*)(,.*)*\]$
+                          example: null
+                        is:
+                          type: string
+                          minLength: 1
                           example: null
                   example: null
               example: null
@@ -126513,13 +126541,13 @@ paths:
                     *applicable_item_price_ids\[in\] = "day-pass-USD"*
                   example: day-pass-USD
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     in:
                       type: string
                       pattern: ^\[(.*)(,.*)*\]$
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 coupon:
                   type: object
@@ -128105,16 +128133,16 @@ paths:
                     *business_entity_id\[is_present\] = "true"*
                   example: business_entity_id
                   properties:
-                    is:
-                      type: string
-                      minLength: 1
-                      example: null
                     is_present:
                       type: string
                       format: boolean
                       enum:
                         - "true"
                         - "false"
+                      example: null
+                    is:
+                      type: string
+                      minLength: 1
                       example: null
                 include_site_level_resources:
                   type: object
@@ -131842,16 +131870,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -136553,16 +136581,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -138788,16 +138816,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -142226,16 +142254,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -146957,16 +146985,16 @@ paths:
             deprecated: false
             example: business_entity_id
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               is_present:
                 type: string
                 format: boolean
                 enum:
                   - "true"
                   - "false"
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: include_site_level_resources
           in: query
@@ -150672,15 +150700,6 @@ paths:
             deprecated: false
             example: active
             properties:
-              is:
-                type: string
-                description: |-
-                  * `active` - The credit unit is active.
-                  * `archived` - The credit unit is archived; it can be reactivated.
-                enum:
-                  - active
-                  - archived
-                example: null
               in:
                 type: string
                 description: |-
@@ -150690,6 +150709,15 @@ paths:
                   - active
                   - archived
                 pattern: ^\[(active|archived)(,(active|archived))*\]$
+                example: null
+              is:
+                type: string
+                description: |-
+                  * `active` - The credit unit is active.
+                  * `archived` - The credit unit is archived; it can be reactivated.
+                enum:
+                  - active
+                  - archived
                 example: null
         - name: id
           in: query
@@ -150711,13 +150739,13 @@ paths:
             deprecated: false
             example: ai-tokens
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
       responses:
         "200":
@@ -153777,13 +153805,13 @@ paths:
             deprecated: false
             example: user-licenses
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: entity_type
           in: query
@@ -153808,21 +153836,6 @@ paths:
             deprecated: false
             example: plan_price
             properties:
-              is:
-                type: string
-                description: |-
-                  * `plan` - Plan
-                  * `addon` - Addon
-                  * `charge` - Charge
-                  * `plan_price` - Plan Price
-                  * `addon_price` - Addon Price
-                enum:
-                  - plan
-                  - addon
-                  - charge
-                  - plan_price
-                  - addon_price
-                example: null
               in:
                 type: string
                 description: |-
@@ -153838,6 +153851,21 @@ paths:
                   - plan_price
                   - addon_price
                 pattern: ^\[(plan|addon|charge|plan_price|addon_price)(,(plan|addon|charge|plan_price|addon_price))*\]$
+                example: null
+              is:
+                type: string
+                description: |-
+                  * `plan` - Plan
+                  * `addon` - Addon
+                  * `charge` - Charge
+                  * `plan_price` - Plan Price
+                  * `addon_price` - Addon Price
+                enum:
+                  - plan
+                  - addon
+                  - charge
+                  - plan_price
+                  - addon_price
                 example: null
         - name: entity_id
           in: query
@@ -153861,13 +153889,13 @@ paths:
             deprecated: false
             example: usd-professional-monthly
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
       responses:
         "200":
@@ -162844,45 +162872,6 @@ paths:
             deprecated: false
             example: subscription_reactivation
             properties:
-              is:
-                type: string
-                description: |-
-                  * `unbilled_charges` - Unbilled Charges
-                  * `update_subscriptions` - Update Subscriptions
-                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
-                  * `subscription_reactivation` - Subscription Reactivation
-                  * `trial_end_actions` - Trial End Actions
-                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
-                  * `pause_subscription` - Pause Subscription
-                  * `sub_cancelation` - Subscription Cancellation
-                  * `gift_subscription` - Gift Subscription
-                  * `account_hierarchy` - Account Hierarchy
-                  * `billing_coupon_preferences` - Billing Coupon Preferences
-                  * `price_override` - Price Override
-                  * `contract_terms` - Contract Terms
-                  * `consolidated_invoicing` - Consolidated Invoicing
-                  * `advanced_invoices` - Advance Invoices
-                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
-                  * `order_processing` - Order Processing
-                enum:
-                  - unbilled_charges
-                  - update_subscriptions
-                  - backdating_subscriptions_and_invoices
-                  - subscription_reactivation
-                  - trial_end_actions
-                  - flexible_monthly_recurring_revenue
-                  - pause_subscription
-                  - sub_cancelation
-                  - gift_subscription
-                  - account_hierarchy
-                  - billing_coupon_preferences
-                  - price_override
-                  - contract_terms
-                  - consolidated_invoicing
-                  - advanced_invoices
-                  - auto_adjust_low_amount_due_invoices
-                  - order_processing
-                example: null
               in:
                 type: string
                 description: |-
@@ -162922,6 +162911,45 @@ paths:
                   - auto_adjust_low_amount_due_invoices
                   - order_processing
                 pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing))*\]$
+                example: null
+              is:
+                type: string
+                description: |-
+                  * `unbilled_charges` - Unbilled Charges
+                  * `update_subscriptions` - Update Subscriptions
+                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
+                  * `subscription_reactivation` - Subscription Reactivation
+                  * `trial_end_actions` - Trial End Actions
+                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
+                  * `pause_subscription` - Pause Subscription
+                  * `sub_cancelation` - Subscription Cancellation
+                  * `gift_subscription` - Gift Subscription
+                  * `account_hierarchy` - Account Hierarchy
+                  * `billing_coupon_preferences` - Billing Coupon Preferences
+                  * `price_override` - Price Override
+                  * `contract_terms` - Contract Terms
+                  * `consolidated_invoicing` - Consolidated Invoicing
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                  * `order_processing` - Order Processing
+                enum:
+                  - unbilled_charges
+                  - update_subscriptions
+                  - backdating_subscriptions_and_invoices
+                  - subscription_reactivation
+                  - trial_end_actions
+                  - flexible_monthly_recurring_revenue
+                  - pause_subscription
+                  - sub_cancelation
+                  - gift_subscription
+                  - account_hierarchy
+                  - billing_coupon_preferences
+                  - price_override
+                  - contract_terms
+                  - consolidated_invoicing
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
+                  - order_processing
                 example: null
       responses:
         "200":
@@ -163419,45 +163447,6 @@ paths:
             deprecated: false
             example: subscription_reactivation
             properties:
-              is:
-                type: string
-                description: |-
-                  * `unbilled_charges` - Unbilled Charges
-                  * `update_subscriptions` - Update Subscriptions
-                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
-                  * `subscription_reactivation` - Subscription Reactivation
-                  * `trial_end_actions` - Trial End Actions
-                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
-                  * `pause_subscription` - Pause Subscription
-                  * `sub_cancelation` - Subscription Cancellation
-                  * `gift_subscription` - Gift Subscription
-                  * `account_hierarchy` - Account Hierarchy
-                  * `billing_coupon_preferences` - Billing Coupon Preferences
-                  * `price_override` - Price Override
-                  * `contract_terms` - Contract Terms
-                  * `consolidated_invoicing` - Consolidated Invoicing
-                  * `advanced_invoices` - Advance Invoices
-                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
-                  * `order_processing` - Order Processing
-                enum:
-                  - unbilled_charges
-                  - update_subscriptions
-                  - backdating_subscriptions_and_invoices
-                  - subscription_reactivation
-                  - trial_end_actions
-                  - flexible_monthly_recurring_revenue
-                  - pause_subscription
-                  - sub_cancelation
-                  - gift_subscription
-                  - account_hierarchy
-                  - billing_coupon_preferences
-                  - price_override
-                  - contract_terms
-                  - consolidated_invoicing
-                  - advanced_invoices
-                  - auto_adjust_low_amount_due_invoices
-                  - order_processing
-                example: null
               in:
                 type: string
                 description: |-
@@ -163497,6 +163486,45 @@ paths:
                   - auto_adjust_low_amount_due_invoices
                   - order_processing
                 pattern: ^\[(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing)(,(unbilled_charges|update_subscriptions|backdating_subscriptions_and_invoices|subscription_reactivation|trial_end_actions|flexible_monthly_recurring_revenue|pause_subscription|sub_cancelation|gift_subscription|account_hierarchy|billing_coupon_preferences|price_override|contract_terms|consolidated_invoicing|advanced_invoices|auto_adjust_low_amount_due_invoices|order_processing))*\]$
+                example: null
+              is:
+                type: string
+                description: |-
+                  * `unbilled_charges` - Unbilled Charges
+                  * `update_subscriptions` - Update Subscriptions
+                  * `backdating_subscriptions_and_invoices` - Backdating Subscriptions And Invoices
+                  * `subscription_reactivation` - Subscription Reactivation
+                  * `trial_end_actions` - Trial End Actions
+                  * `flexible_monthly_recurring_revenue` - Flexible Monthly Recurring Revenue
+                  * `pause_subscription` - Pause Subscription
+                  * `sub_cancelation` - Subscription Cancellation
+                  * `gift_subscription` - Gift Subscription
+                  * `account_hierarchy` - Account Hierarchy
+                  * `billing_coupon_preferences` - Billing Coupon Preferences
+                  * `price_override` - Price Override
+                  * `contract_terms` - Contract Terms
+                  * `consolidated_invoicing` - Consolidated Invoicing
+                  * `advanced_invoices` - Advance Invoices
+                  * `auto_adjust_low_amount_due_invoices` - Auto Adjust Low Amount Due Invoices
+                  * `order_processing` - Order Processing
+                enum:
+                  - unbilled_charges
+                  - update_subscriptions
+                  - backdating_subscriptions_and_invoices
+                  - subscription_reactivation
+                  - trial_end_actions
+                  - flexible_monthly_recurring_revenue
+                  - pause_subscription
+                  - sub_cancelation
+                  - gift_subscription
+                  - account_hierarchy
+                  - billing_coupon_preferences
+                  - price_override
+                  - contract_terms
+                  - consolidated_invoicing
+                  - advanced_invoices
+                  - auto_adjust_low_amount_due_invoices
+                  - order_processing
                 example: null
       responses:
         "200":
@@ -166274,19 +166302,6 @@ paths:
             deprecated: false
             example: SCHEDULED
             properties:
-              is:
-                type: string
-                description: |-
-                  * `scheduled` - Status of the subscription schedule on creation. 
-                  * `succeeded` - The execution status of the schedule if success. 
-                  * `failed` - The execution status of the schedule if failed. 
-                  * `draft` - Status of the subscription schedule considering as draft
-                enum:
-                  - scheduled
-                  - succeeded
-                  - failed
-                  - draft
-                example: null
               in:
                 type: string
                 description: |-
@@ -166300,6 +166315,19 @@ paths:
                   - failed
                   - draft
                 pattern: ^\[(scheduled|succeeded|failed|draft)(,(scheduled|succeeded|failed|draft))*\]$
+                example: null
+              is:
+                type: string
+                description: |-
+                  * `scheduled` - Status of the subscription schedule on creation. 
+                  * `succeeded` - The execution status of the schedule if success. 
+                  * `failed` - The execution status of the schedule if failed. 
+                  * `draft` - Status of the subscription schedule considering as draft
+                enum:
+                  - scheduled
+                  - succeeded
+                  - failed
+                  - draft
                 example: null
         - name: subscription_id
           in: query
@@ -166325,13 +166353,13 @@ paths:
             deprecated: false
             example: 8gsnbYfsMLds
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: effective_from
           in: query
@@ -175360,10 +175388,6 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              between:
-                type: string
-                pattern: ^\[\d{10},\d{10}\]$
-                example: null
               after:
                 type: string
                 format: unix-time
@@ -175373,6 +175397,10 @@ paths:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
+                example: null
+              between:
+                type: string
+                pattern: ^\[\d{10},\d{10}\]$
                 example: null
         - name: purchased_at
           in: query
@@ -175400,10 +175428,6 @@ paths:
                 format: unix-time
                 pattern: ^\d{10}$
                 example: null
-              between:
-                type: string
-                pattern: ^\[\d{10},\d{10}\]$
-                example: null
               after:
                 type: string
                 format: unix-time
@@ -175413,6 +175437,10 @@ paths:
                 type: string
                 format: unix-time
                 pattern: ^\d{10}$
+                example: null
+              between:
+                type: string
+                pattern: ^\[\d{10},\d{10}\]$
                 example: null
         - name: sort_by
           in: query
@@ -179656,6 +179684,10 @@ paths:
       tags:
         - metered_features
       summary: Remove configuration of a metered feature
+      description: |
+        Removes the configurations named in `meter_configurations[name]` from a [metered feature](/docs/api/metered_features), if they exist. The API returns the configurations of the metered feature after the operation is completed.
+
+        After the `usage_pdf_breakdown` configuration is removed, a [usage PDF](/docs/api/usages/retrieve-usages-for-an-invoice-as-pdf) requested without `group_by` shows this metered feature's usage by day.
       operationId: remove_configuration_of_a_metered_feature
       parameters:
         - name: chargebee-request-origin-device
@@ -179783,12 +179815,18 @@ paths:
                 meter_configurations:
                   type: object
                   deprecated: false
+                  description: |
+                    The names of the configurations to remove from the metered feature.
                   properties:
                     name:
                       type: array
                       items:
                         type: string
                         deprecated: false
+                        description: |
+                          The name of the configuration to remove.
+
+                          * usage_pdf_breakdown - The default breakdown of this metered feature's usage in the [usage PDF](/docs/api/usages/retrieve-usages-for-an-invoice-as-pdf). It is applied when the usage PDF is requested without `group_by`.
                         enum:
                           - usage_pdf_breakdown
                         example: null
@@ -179809,11 +179847,20 @@ paths:
               schema:
                 type: object
                 properties:
-                  meter_configuration:
-                    $ref: '#/components/schemas/MeterConfiguration'
-                    description: Resource object representing meter_configuration
+                  list:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        meter_configuration:
+                          $ref: '#/components/schemas/MeterConfiguration'
+                          description: Resource object representing meter_configuration
+                      required:
+                        - meter_configuration
+                      example: null
+                    example: null
                 required:
-                  - meter_configuration
+                  - list
                 example: null
         "400":
           description: on error
@@ -179883,6 +179930,8 @@ paths:
       tags:
         - metered_features
       summary: List configurations of a metered feature
+      description: |
+        Retrieves the list of configurations saved for a [metered feature](/docs/api/metered_features).
       operationId: list_configurations_of_a_metered_feature
       parameters:
         - name: chargebee-request-origin-device
@@ -179961,29 +180010,29 @@ paths:
             example: null
         - name: limit
           in: query
+          description: |
+            The number of resources to be returned.
           required: false
           deprecated: false
-          $ref: '#/components/parameters/limit'
           style: form
           explode: true
           schema:
             type: integer
             format: int32
             default: 10
-            description: The number of resources to be returned.
             maximum: 100
             minimum: 1
             example: null
         - name: offset
           in: query
+          description: |
+            Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set `offset` to the value of `next_offset` obtained in the previous iteration of the API call.
           required: false
           deprecated: false
-          $ref: '#/components/parameters/offset'
           style: form
           explode: true
           schema:
             type: string
-            description: Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set 'offset' to the value of 'next_offset' obtained in the previous iteration of the API call.
             maxLength: 1000
             example: null
       responses:
@@ -180008,7 +180057,8 @@ paths:
                     example: null
                   next_offset:
                     type: string
-                    description: This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
+                    description: |
+                      This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
                     maxLength: 1000
                     example: null
                 required:
@@ -180081,6 +180131,10 @@ paths:
       tags:
         - metered_features
       summary: Upsert configurations of a metered feature
+      description: |
+        Creates or replaces a set of configurations for a [metered feature](/docs/api/metered_features). If a configuration with the specified `name` already exists, its entire `value` is replaced. The API returns the configurations of the metered feature after the operation is completed.
+
+        Use this operation to save the default breakdown of a metered feature's usage in the [usage PDF](/docs/api/usages/retrieve-usages-for-an-invoice-as-pdf).
       operationId: upsert_configurations_of_a_metered_feature
       parameters:
         - name: chargebee-request-origin-device
@@ -180208,18 +180262,39 @@ paths:
                 meter_configurations:
                   type: object
                   deprecated: false
+                  description: |
+                    The configurations to create or replace for the metered feature. Pass each configuration's `name` and its `value` at the same index.
                   properties:
                     name:
                       type: array
                       items:
                         type: string
                         deprecated: false
+                        description: |
+                          The name of the configuration to upsert. A name cannot be passed more than once in a request.
+
+                          * usage_pdf_breakdown - The default breakdown of this metered feature's usage in the [usage PDF](/docs/api/usages/retrieve-usages-for-an-invoice-as-pdf). It is applied when the usage PDF is requested without `group_by`.
                         enum:
                           - usage_pdf_breakdown
                         example: null
                       example: null
                     value:
                       type: array
+                      description: |
+                        The value of the configuration at the corresponding position in `meter_configurations[name]`, as a JSON object.
+
+                        When `name` is `usage_pdf_breakdown`, the object contains:
+
+                        * `group_by`: An ordered list of attributes. The usage is grouped by these attributes, with the outermost grouping first. Pass each attribute as an object that holds its name in `attribute`.
+                        * `window_size`: The aggregation window. `day` (default) shows one row per day. `none` aggregates the usage over the whole invoice period.
+
+                        For example: `{"group_by":[{"attribute":"gpu_type"},{"attribute":"region"}],"window_size":"day"}`.  
+                        **Constraints**
+
+                        * Each attribute must be a column in the `GROUP BY` clause of the metered feature's `query`.
+                        * An attribute cannot be listed more than once.
+                        * When `window_size` is `none`, `group_by` must contain at least one attribute.
+                        * The value can be at most 2,000 characters long.
                       items:
                         type: object
                         additionalProperties: {}
@@ -180243,11 +180318,20 @@ paths:
               schema:
                 type: object
                 properties:
-                  meter_configuration:
-                    $ref: '#/components/schemas/MeterConfiguration'
-                    description: Resource object representing meter_configuration
+                  list:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        meter_configuration:
+                          $ref: '#/components/schemas/MeterConfiguration'
+                          description: Resource object representing meter_configuration
+                      required:
+                        - meter_configuration
+                      example: null
+                    example: null
                 required:
-                  - meter_configuration
+                  - list
                 example: null
         "400":
           description: on error
@@ -180908,13 +180992,13 @@ paths:
             deprecated: false
             example: HmaT0avT2mtbTL3mR
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: reference_id
           in: query
@@ -180936,13 +181020,13 @@ paths:
             deprecated: false
             example: einvoice_ref_123
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
         - name: updated_at
           in: query
@@ -189560,19 +189644,19 @@ paths:
             deprecated: false
             example: us-east
             properties:
-              is_not:
+              in:
                 type: string
-                minLength: 1
+                pattern: ^\[(.*)(,.*)*\]$
                 example: null
               is:
                 type: string
                 minLength: 1
                 example: null
-              not_in:
+              is_not:
                 type: string
-                pattern: ^\[(.*)(,.*)*\]$
+                minLength: 1
                 example: null
-              in:
+              not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
                 example: null
@@ -195754,13 +195838,13 @@ paths:
             type: object
             deprecated: false
             properties:
-              is:
-                type: string
-                minLength: 1
-                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is:
+                type: string
+                minLength: 1
                 example: null
             example: null
         - name: credit_unit_id
@@ -198064,31 +198148,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is:
-                type: string
-                description: |-
-                  * `allocation` - Allocation Operation
-                  * `capture` - Capture Operation
-                  * `authorize` - Authorization Operation
-                  * `release_authorization` - Release Authorization Operation
-                  * `capture_authorization` - Capture Authorization Operation
-                  * `expiry` - Expiry Operation
-                  * `void` - Void Operation
-                  * `rollover` - Rollover Operation
-                  * `adjustment` - Overdraft Adjustment Operation
-                  * `overdraft_settlement` - Settle Overdraft Amount Operation
-                enum:
-                  - allocation
-                  - capture
-                  - authorize
-                  - release_authorization
-                  - capture_authorization
-                  - expiry
-                  - void
-                  - rollover
-                  - adjustment
-                  - overdraft_settlement
-                example: null
               in:
                 type: string
                 description: |-
@@ -198114,6 +198173,31 @@ paths:
                   - adjustment
                   - overdraft_settlement
                 pattern: ^\[(allocation|capture|authorize|release_authorization|capture_authorization|expiry|void|rollover|adjustment|overdraft_settlement)(,(allocation|capture|authorize|release_authorization|capture_authorization|expiry|void|rollover|adjustment|overdraft_settlement))*\]$
+                example: null
+              is:
+                type: string
+                description: |-
+                  * `allocation` - Allocation Operation
+                  * `capture` - Capture Operation
+                  * `authorize` - Authorization Operation
+                  * `release_authorization` - Release Authorization Operation
+                  * `capture_authorization` - Capture Authorization Operation
+                  * `expiry` - Expiry Operation
+                  * `void` - Void Operation
+                  * `rollover` - Rollover Operation
+                  * `adjustment` - Overdraft Adjustment Operation
+                  * `overdraft_settlement` - Settle Overdraft Amount Operation
+                enum:
+                  - allocation
+                  - capture
+                  - authorize
+                  - release_authorization
+                  - capture_authorization
+                  - expiry
+                  - void
+                  - rollover
+                  - adjustment
+                  - overdraft_settlement
                 example: null
             example: null
         - name: sort_by
@@ -199407,19 +199491,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is:
-                type: string
-                description: |-
-                  * `credit` - Credit Ledger Entry
-                  * `debit` - Debit Ledger Entry
-                  * `hold` - Hold Ledger Entry
-                  * `unhold` - Unhold Ledger Entry
-                enum:
-                  - credit
-                  - debit
-                  - hold
-                  - unhold
-                example: null
               in:
                 type: string
                 description: |-
@@ -199433,6 +199504,19 @@ paths:
                   - hold
                   - unhold
                 pattern: ^\[(credit|debit|hold|unhold)(,(credit|debit|hold|unhold))*\]$
+                example: null
+              is:
+                type: string
+                description: |-
+                  * `credit` - Credit Ledger Entry
+                  * `debit` - Debit Ledger Entry
+                  * `hold` - Hold Ledger Entry
+                  * `unhold` - Unhold Ledger Entry
+                enum:
+                  - credit
+                  - debit
+                  - hold
+                  - unhold
                 example: null
             example: null
         - name: sort_by
@@ -203356,6 +203440,13 @@ components:
             - active
             - inactive
           example: null
+        deleted:
+          type: boolean
+          default: false
+          deprecated: false
+          description: |
+            Indicates that the business entity has been deleted.
+          example: null
         created_at:
           type: integer
           format: unix-time
@@ -203380,6 +203471,7 @@ components:
           example: null
       required:
         - created_at
+        - deleted
         - id
         - name
         - status
@@ -204956,6 +205048,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         gateway_account_id:
@@ -214696,6 +214789,7 @@ components:
                 - moyasar
                 - payway
                 - payu
+                - payrails
                 - not_applicable
               example: null
             gateway_account_id:
@@ -225691,6 +225785,7 @@ components:
         - moyasar
         - payway
         - payu
+        - payrails
         - gocardless
         - not_applicable
       example: null
@@ -225880,6 +225975,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         gateway_customer_id:
@@ -235712,10 +235808,35 @@ components:
       example: null
     MeterConfiguration:
       type: object
+      description: |
+        A meter configuration is a named setting saved for a [metered feature](/docs/api/metered_features). The `name` identifies the setting and the `value` holds it as a JSON object. A metered feature has at most one configuration for each `name`.
+
+        ### Usage PDF breakdown
+
+        The `usage_pdf_breakdown` configuration is the default breakdown of the metered feature's usage in the [usage PDF](/docs/api/usages/retrieve-usages-for-an-invoice-as-pdf). It is applied when the usage PDF is requested without `group_by`.
+
+        ```json
+        {
+          "group_by": [
+            {"attribute": "gpu_type"},
+            {"attribute": "region"}
+          ],
+          "window_size": "day"
+        }
+        ```
+
+        * `group_by`: An ordered list of the attributes to group the usage by, with the outermost grouping first. Each attribute is an object that holds its name in `attribute`. It is optional when `window_size` is `day`. Each attribute must be a column in the `GROUP BY` clause of the metered feature's `query`, and cannot be listed more than once.
+        * `window_size`: The aggregation window. `day` (default) shows one row per day. `none` aggregates the usage over the whole invoice period and requires at least one attribute in `group_by`.
+
+        If the metered feature's query is changed in the Chargebee app and a column is dropped from its `GROUP BY` clause, that attribute is removed from the saved breakdown. If no attribute is left, `window_size` is set to `day`.
       properties:
         name:
           type: string
           deprecated: false
+          description: |
+            The name that identifies the configuration. A metered feature has at most one configuration for each `name`.
+
+            * usage_pdf_breakdown - The default breakdown of this metered feature's usage in the [usage PDF](/docs/api/usages/retrieve-usages-for-an-invoice-as-pdf). It is applied when the usage PDF is requested without `group_by`.
           enum:
             - usage_pdf_breakdown
           example: null
@@ -235723,16 +235844,29 @@ components:
           type: integer
           format: unix-time
           deprecated: false
+          description: |
+            The time when the configuration was created, in UTC epoch seconds.
           example: null
         updated_at:
           type: integer
           format: unix-time
           deprecated: false
+          description: |
+            The time when the configuration was last updated, in UTC epoch seconds.
           example: null
         value:
           type: object
           additionalProperties: {}
           deprecated: false
+          description: |
+            The configuration, as a JSON object. Its structure depends on `name`.
+
+            When `name` is `usage_pdf_breakdown`, the object contains:
+
+            * `group_by`: An ordered list of objects, each holding the name of an attribute in `attribute`. The usage is grouped by these attributes, with the outermost grouping first. It is optional when `window_size` is `day`.
+            * `window_size`: The aggregation window. `day` (default) shows one row per day. `none` aggregates the usage over the whole invoice period and requires at least one attribute in `group_by`.
+
+            For example: `{"group_by":[{"attribute":"gpu_type"},{"attribute":"region"}],"window_size":"day"}`.
           example: null
       example: null
     MeterType:
@@ -244854,6 +244988,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         gateway_account_id:
@@ -245499,6 +245634,21 @@ components:
               description: |
                 Email address associated Customer's klarna payment source.
               maxLength: 70
+              example: null
+          example: null
+        cash_app_pay:
+          type: object
+          deprecated: false
+          properties:
+            cashtag:
+              type: string
+              deprecated: false
+              maxLength: 255
+              example: null
+            buyer_id:
+              type: string
+              deprecated: false
+              maxLength: 255
               example: null
           example: null
         mandates:
@@ -246239,6 +246389,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         payload:
@@ -266665,6 +266816,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         gateway_account_id:
@@ -267514,6 +267666,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         gateway_account_id:
@@ -268232,6 +268385,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         type:
@@ -268900,6 +269054,11 @@ components:
           deprecated: false
           properties:
             acquirer_reference_id:
+              type: string
+              deprecated: false
+              maxLength: 255
+              example: null
+            cash_app_transaction_id:
               type: string
               deprecated: false
               maxLength: 255
@@ -271470,6 +271629,7 @@ components:
             - moyasar
             - payway
             - payu
+            - payrails
             - not_applicable
           example: null
         gateway_account_id:
