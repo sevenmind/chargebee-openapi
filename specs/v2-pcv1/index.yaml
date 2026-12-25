@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-23.e0a34d55d1be
-  x-cb-api-version: 2
+  version: 2026-12-24.43e631808a5e
   x-cb-product-catalog-version: 1
+  x-cb-api-version: 2
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -38466,10 +38466,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38477,6 +38473,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38502,10 +38502,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38513,6 +38509,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38538,10 +38538,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38549,6 +38545,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38574,10 +38574,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38585,6 +38581,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38610,10 +38610,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38621,6 +38617,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38646,10 +38646,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38657,6 +38653,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38682,10 +38682,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38693,6 +38689,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38718,10 +38718,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38729,6 +38725,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38754,10 +38754,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38765,6 +38761,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38790,10 +38790,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38801,6 +38797,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38826,10 +38826,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38837,6 +38833,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38862,10 +38862,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38873,6 +38869,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38898,10 +38898,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38909,6 +38905,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38934,10 +38934,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38945,6 +38941,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -38970,10 +38970,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -38981,6 +38977,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39469,10 +39469,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39480,6 +39476,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39505,10 +39505,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39516,6 +39512,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39541,10 +39541,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39552,6 +39548,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39577,10 +39577,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39588,6 +39584,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39613,10 +39613,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39624,6 +39620,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39649,10 +39649,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39660,6 +39656,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39685,10 +39685,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39696,6 +39692,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39721,10 +39721,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39732,6 +39728,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39757,10 +39757,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39768,6 +39764,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39793,10 +39793,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39804,6 +39800,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39829,10 +39829,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39840,6 +39836,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39865,10 +39865,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39876,6 +39872,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
@@ -39901,10 +39901,6 @@ paths:
             type: object
             deprecated: false
             properties:
-              is_not:
-                type: string
-                minLength: 1
-                example: null
               is:
                 type: string
                 minLength: 1
@@ -39912,6 +39908,10 @@ paths:
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
+                example: null
+              is_not:
+                type: string
+                minLength: 1
                 example: null
               not_in:
                 type: string
