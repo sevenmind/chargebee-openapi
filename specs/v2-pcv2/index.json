@@ -7,9 +7,9 @@
       "url": "https://www.chargebee.com",
       "email": "support@chargebee.com"
     },
-    "version": "2026-12-29.94df533ac156",
-    "x-cb-product-catalog-version": 2,
-    "x-cb-api-version": 2
+    "version": "2026-12-30.c26a44551378",
+    "x-cb-api-version": 2,
+    "x-cb-product-catalog-version": 2
   },
   "servers": [
     {
@@ -428,7 +428,7 @@
     },
     {
       "name": "webhook_endpoints",
-      "description": "A webhook endpoint receives real-time notifications from your Chargebee site when specific events occur, such as invoice generation, payment failures, or subscription updates."
+      "description": "Operations on the `webhook_endpoints` resource."
     }
   ],
   "paths": {
@@ -40354,14 +40354,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40369,7 +40369,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40390,14 +40390,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40405,7 +40405,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40426,14 +40426,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40441,7 +40441,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40462,14 +40462,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40477,7 +40477,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40498,14 +40498,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40513,7 +40513,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40534,14 +40534,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40549,7 +40549,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40570,14 +40570,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40585,7 +40585,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40606,14 +40606,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40621,7 +40621,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40642,14 +40642,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40657,7 +40657,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40678,14 +40678,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40693,7 +40693,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40714,14 +40714,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40729,7 +40729,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40750,14 +40750,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40765,7 +40765,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40786,14 +40786,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40801,7 +40801,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40822,14 +40822,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40837,7 +40837,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -40858,14 +40858,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -40873,7 +40873,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41502,14 +41502,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41517,7 +41517,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41538,14 +41538,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41553,7 +41553,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41574,14 +41574,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41589,7 +41589,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41610,14 +41610,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41625,7 +41625,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41646,14 +41646,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41661,7 +41661,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41682,14 +41682,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41697,7 +41697,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41718,14 +41718,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41733,7 +41733,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41754,14 +41754,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41769,7 +41769,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41790,14 +41790,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41805,7 +41805,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41826,14 +41826,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41841,7 +41841,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41862,14 +41862,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41877,7 +41877,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41898,14 +41898,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41913,7 +41913,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -41934,14 +41934,14 @@
               "type": "object",
               "deprecated": false,
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -41949,7 +41949,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -128857,7 +128857,7 @@
                       "enabled_in_portal": {
                         "type": "object",
                         "deprecated": false,
-                        "description": "Allow customers to change their subscription to this plan via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nApplies only for plan-items. This requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription)\n.\n",
+                        "description": "Allow customers to change their subscription to this item via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nThis requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription)\n.\n",
                         "properties": {
                           "is": {
                             "type": "string",
@@ -148062,7 +148062,7 @@
                     "type": "boolean",
                     "default": true,
                     "deprecated": false,
-                    "description": "Allow customers to change their subscription to this plan via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nApplies only for plan-items. This requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription).\nOnly the in-app version of the Portal is supported for Product Catalog v2.\n",
+                    "description": "Allow customers to change their subscription to this item via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nThis requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription).\nOnly the in-app version of the Portal is supported for Product Catalog v2.\n",
                     "example": null
                   },
                   "redirect_url": {
@@ -148199,7 +148199,7 @@
                         "items": {
                           "type": "string",
                           "deprecated": false,
-                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat can be added to the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* addon - A recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one [`plan`](/docs/api/items/item-object#type)\n  item must be associated with the bundle.\n",
+                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat can be added to the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* addon - A recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one [`plan`](/docs/api/items/item-object#type) or `addon`\n  item must be associated with the bundle.\n",
                           "enum": [
                             "plan",
                             "addon",
@@ -149108,7 +149108,7 @@
                     "type": "boolean",
                     "default": true,
                     "deprecated": false,
-                    "description": "Allow customers to change their subscription to this plan via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nApplies only for plan-items. This requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription)\n.\n",
+                    "description": "Allow customers to change their subscription to this item via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nThis requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription)\n.\n",
                     "example": null
                   },
                   "redirect_url": {
@@ -149230,7 +149230,7 @@
                         "items": {
                           "type": "string",
                           "deprecated": false,
-                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat can be added to the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* addon - A recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan item must be associated with the bundle.\n",
+                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat can be added to the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* addon - A recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan or addon item must be associated with the bundle.\n",
                           "enum": [
                             "plan",
                             "addon",
@@ -149290,7 +149290,7 @@
                         "items": {
                           "type": "string",
                           "deprecated": false,
-                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat you want to update from the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* addon - A recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan item must be associated with the bundle.\n",
+                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat you want to update from the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* addon - A recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan or addon item must be associated with the bundle.\n",
                           "enum": [
                             "plan",
                             "addon",
@@ -149350,7 +149350,7 @@
                         "items": {
                           "type": "string",
                           "deprecated": false,
-                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat you want to remove from the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan item must be associated with the bundle.\n* addon - A recurring component that can be added to a bundle plan.\n",
+                          "description": "[`item_type`](/docs/api/items/item-object#type)\nthat you want to remove from the bundle.\n\n* charge - A non-recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan or addon item must be associated with the bundle.\n* addon - A recurring component that can be added to a bundle plan.\n",
                           "enum": [
                             "plan",
                             "addon",
@@ -193322,12 +193322,13 @@
               "deprecated": false,
               "example": "1777556762",
               "properties": {
-                "between": {
+                "on": {
                   "type": "string",
-                  "pattern": "^\\[\\d{10},\\d{10}\\]$",
+                  "format": "unix-time",
+                  "pattern": "^\\d{10}$",
                   "example": null
                 },
-                "on": {
+                "before": {
                   "type": "string",
                   "format": "unix-time",
                   "pattern": "^\\d{10}$",
@@ -193339,10 +193340,9 @@
                   "pattern": "^\\d{10}$",
                   "example": null
                 },
-                "before": {
+                "between": {
                   "type": "string",
-                  "format": "unix-time",
-                  "pattern": "^\\d{10}$",
+                  "pattern": "^\\[\\d{10},\\d{10}\\]$",
                   "example": null
                 }
               }
@@ -193361,12 +193361,13 @@
               "deprecated": false,
               "example": "1777556271",
               "properties": {
-                "between": {
+                "on": {
                   "type": "string",
-                  "pattern": "^\\[\\d{10},\\d{10}\\]$",
+                  "format": "unix-time",
+                  "pattern": "^\\d{10}$",
                   "example": null
                 },
-                "on": {
+                "before": {
                   "type": "string",
                   "format": "unix-time",
                   "pattern": "^\\d{10}$",
@@ -193378,10 +193379,9 @@
                   "pattern": "^\\d{10}$",
                   "example": null
                 },
-                "before": {
+                "between": {
                   "type": "string",
-                  "format": "unix-time",
-                  "pattern": "^\\d{10}$",
+                  "pattern": "^\\[\\d{10},\\d{10}\\]$",
                   "example": null
                 }
               }
@@ -196457,12 +196457,12 @@
               "type": "object",
               "deprecated": false,
               "properties": {
-                "is": {
+                "starts_with": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
                 },
-                "starts_with": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -202816,8 +202816,7 @@
         "tags": [
           "webhook_endpoints"
         ],
-        "summary": "Delete a webhook endpoint",
-        "description": "Deletes a webhook endpoint using its unique identifier. Use this API to remove obsolete or inactive webhook endpoints from your Chargebee site. Deleting an endpoint ensures it no longer receives event notifications.\n",
+        "summary": "Delete a webhook_endpoint",
         "operationId": "delete_a_webhook_endpoint",
         "parameters": [
           {
@@ -202977,7 +202976,7 @@
                   "properties": {
                     "webhook_endpoint": {
                       "$ref": "#/components/schemas/WebhookEndpoint",
-                      "description": "The `webhook_endpoint`\nresource object that contains the configuration and details of the created webhook.\n"
+                      "description": "Resource object representing webhook_endpoint"
                     }
                   },
                   "required": [
@@ -203103,7 +203102,6 @@
           "webhook_endpoints"
         ],
         "summary": "Retrieve a webhook endpoint",
-        "description": "Retrieves the details of a specific webhook endpoint using its unique identifier. Use this API to inspect an endpoint's configuration, such as the target URL, subscribed events, and authentication settings.\n",
         "operationId": "retrieve_a_webhook_endpoint",
         "parameters": [
           {
@@ -203209,7 +203207,7 @@
                   "properties": {
                     "webhook_endpoint": {
                       "$ref": "#/components/schemas/WebhookEndpoint",
-                      "description": "The `webhook_endpoint`\nresource object that contains the configuration and details of the created webhook.\n"
+                      "description": "Resource object representing webhook_endpoint"
                     }
                   },
                   "required": [
@@ -203332,8 +203330,7 @@
         "tags": [
           "webhook_endpoints"
         ],
-        "summary": "Update webhook endpoint",
-        "description": "Updates the configuration of an existing webhook endpoint using its unique identifier. You can use this API to change properties such as the name, URL, subscribed events, authentication credentials, or API version. This is useful when rotating endpoints, updating destination URLs, or modifying which events your system listens to.\n",
+        "summary": "Update a webhook_endpoint",
         "operationId": "update_a_webhook_endpoint",
         "parameters": [
           {
@@ -203492,7 +203489,6 @@
                   "name": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "A name to identify the webhook endpoint.\n",
                     "maxLength": 50,
                     "example": null
                   },
@@ -203500,7 +203496,6 @@
                     "type": "string",
                     "default": "v2",
                     "deprecated": false,
-                    "description": "The API version used to format the webhook payload. Ensure this version matches the client library used by your webhook server.\n\n* v1 - If selected, the payload includes only attributes from API v1 resources.\n* v2 - If selected, the payload includes only attributes from API v2 resources.\n",
                     "enum": [
                       "v1",
                       "v2"
@@ -203510,7 +203505,6 @@
                   "url": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "The target URL where webhook notifications will be sent.  \n**Note**\nOnly URL ports `80`, `443`, `8080`, or `8443` are allowed.\n",
                     "maxLength": 512,
                     "example": null
                   },
@@ -203518,27 +203512,23 @@
                     "type": "boolean",
                     "default": false,
                     "deprecated": false,
-                    "description": "Controls whether card-related resources are included in the webhook payload. Card details are always masked.\n",
                     "example": null
                   },
                   "send_card_resource": {
                     "type": "boolean",
                     "default": false,
                     "deprecated": false,
-                    "description": "Specifies whether card-related resources should be included in the webhook payload.\n",
                     "example": null
                   },
                   "basic_auth_password": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "The password used for basic authentication to secure webhook delivery.\n",
                     "maxLength": 250,
                     "example": null
                   },
                   "basic_auth_username": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "Username for basic authentication used to secure webhook delivery.\n",
                     "maxLength": 250,
                     "example": null
                   },
@@ -203546,13 +203536,11 @@
                     "type": "boolean",
                     "default": false,
                     "deprecated": false,
-                    "description": "Indicates whether the webhook endpoint is disabled. Set to `true`\nto disable the endpoint, set to `false`\nto enable the endpoint.\n",
                     "example": null
                   },
                   "enabled_events": {
                     "type": "array",
                     "deprecated": false,
-                    "description": "A list of event types that trigger this webhook.  \n**Note**\nIf this field is left empty, the webhook will enable [all event types](/docs/api/webhook_endpoints) by default.\n",
                     "items": {
                       "type": "string",
                       "deprecated": false,
@@ -203851,7 +203839,7 @@
                   "properties": {
                     "webhook_endpoint": {
                       "$ref": "#/components/schemas/WebhookEndpoint",
-                      "description": "The `webhook_endpoint`\nresource object that contains the configuration and details of the created webhook.\n"
+                      "description": "Resource object representing webhook_endpoint"
                     }
                   },
                   "required": [
@@ -203977,7 +203965,6 @@
           "webhook_endpoints"
         ],
         "summary": "List webhook endpoints",
-        "description": "Retrieves all webhook endpoints configured on your Chargebee site. The response includes each endpoint's ID, name, and target URL. Use this API to view, audit, or manage the list of webhook endpoints currently active or configured in your site.\n",
         "operationId": "list_webhook_endpoints",
         "parameters": [
           {
@@ -204062,15 +204049,16 @@
           {
             "name": "limit",
             "in": "query",
-            "description": "The number of resources to be returned.\n",
             "required": false,
             "deprecated": false,
+            "$ref": "#/components/parameters/limit",
             "style": "form",
             "explode": true,
             "schema": {
               "type": "integer",
               "format": "int32",
               "default": 10,
+              "description": "The number of resources to be returned.",
               "maximum": 100,
               "minimum": 1,
               "example": null
@@ -204079,13 +204067,14 @@
           {
             "name": "offset",
             "in": "query",
-            "description": "Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set `offset`\nto the value of `next_offset`\nobtained in the previous iteration of the API call.\n",
             "required": false,
             "deprecated": false,
+            "$ref": "#/components/parameters/offset",
             "style": "form",
             "explode": true,
             "schema": {
               "type": "string",
+              "description": "Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set 'offset' to the value of 'next_offset' obtained in the previous iteration of the API call.",
               "maxLength": 1000,
               "example": null
             }
@@ -204118,7 +204107,7 @@
                     },
                     "next_offset": {
                       "type": "string",
-                      "description": "This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.\n",
+                      "description": "This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.",
                       "maxLength": 1000,
                       "example": null
                     }
@@ -204243,8 +204232,7 @@
         "tags": [
           "webhook_endpoints"
         ],
-        "summary": "Create a webhook endpoint",
-        "description": "Create a new webhook API endpoint on your Chargebee Site.\n",
+        "summary": "Create a webhook_endpoint",
         "operationId": "create_a_webhook_endpoint",
         "parameters": [
           {
@@ -204390,7 +204378,6 @@
                   "name": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "A name to identify the webhook endpoint.\n",
                     "maxLength": 50,
                     "example": null
                   },
@@ -204398,7 +204385,6 @@
                     "type": "string",
                     "default": "v2",
                     "deprecated": false,
-                    "description": "The API version used to format the webhook payload. Ensure this version matches the client library used by your webhook server\n\n* v1 - If selected, the payload includes only attributes from API v1 resources.\n* v2 - If selected, the payload includes only attributes from API v2 resources.\n",
                     "enum": [
                       "v1",
                       "v2"
@@ -204408,7 +204394,6 @@
                   "url": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "The target URL where webhook notifications will be sent.  \n**Note**\nOnly URL ports `80`, `443`, `8080`, or `8443` are allowed.\n",
                     "maxLength": 512,
                     "example": null
                   },
@@ -204416,27 +204401,23 @@
                     "type": "boolean",
                     "default": false,
                     "deprecated": false,
-                    "description": "Indicates whether this webhook is marked as the primary endpoint. If only one exists, it is primary by default.\n",
                     "example": null
                   },
                   "disabled": {
                     "type": "boolean",
                     "default": false,
                     "deprecated": false,
-                    "description": "Indicates whether the webhook endpoint is disabled. Set to `true`\nto disable the endpoint, set to `false`\nto enable the endpoint.\n",
                     "example": null
                   },
                   "basic_auth_password": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "The password used for basic authentication to secure webhook delivery.\n",
                     "maxLength": 250,
                     "example": null
                   },
                   "basic_auth_username": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "Username for basic authentication used to secure webhook delivery.\n",
                     "maxLength": 250,
                     "example": null
                   },
@@ -204444,13 +204425,11 @@
                     "type": "boolean",
                     "default": false,
                     "deprecated": false,
-                    "description": "Controls whether card-related resources are included in the webhook payload. Card details are always masked.\n",
                     "example": null
                   },
                   "chargebee_response_schema_type": {
                     "type": "string",
                     "deprecated": false,
-                    "description": "Indicates the response schema used in the webhook payload, based on the product catalog version configured for the site.  \n**Note**\nThis field is only applicable if the site is in [`compat`](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog-coexistence-ui-changes) mode.\n\n* compat - The webhook payload uses a schema compatible with both Product Catalog 1.0 and 2.0. This is applicable only to sites automatically upgraded to Product Catalog 2.0.\n* plans_addons -\n  The webhook payload follows the [Product Catalog 1.0](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog)\n  schema and uses the [Plans](/docs/api/v2/pcv-1/plans)\n  and [Addons](/docs/api/v2/pcv-1/addons)\n  model.\n* items -\n  The webhook payload follows the [Product Catalog 2.0](https://www.chargebee.com/docs/billing/2.0/product-catalog/product-catalog)\n  schema and uses the [Items API model](/docs/api/items)\n  .\n",
                     "enum": [
                       "plans_addons",
                       "items",
@@ -204461,7 +204440,6 @@
                   "enabled_events": {
                     "type": "array",
                     "deprecated": false,
-                    "description": "A list of event types that trigger this webhook.  \n**Note**\nIf this field is left empty, the webhook will enable [all event types](/docs/api/webhook_endpoints) by default.\n",
                     "items": {
                       "type": "string",
                       "deprecated": false,
@@ -204764,7 +204742,7 @@
                   "properties": {
                     "webhook_endpoint": {
                       "$ref": "#/components/schemas/WebhookEndpoint",
-                      "description": "The `webhook_endpoint`\nresource object that contains the configuration and details of the created webhook.\n"
+                      "description": "Resource object representing webhook_endpoint"
                     }
                   },
                   "required": [
@@ -211286,14 +211264,14 @@
               "deprecated": false,
               "example": "us-east",
               "properties": {
+                "is_not": {
+                  "type": "string",
+                  "minLength": 1,
+                  "example": null
+                },
                 "in": {
                   "type": "string",
                   "pattern": "^\\[(.*)(,.*)*\\]$",
-                  "example": null
-                },
-                "is": {
-                  "type": "string",
-                  "minLength": 1,
                   "example": null
                 },
                 "not_in": {
@@ -211301,7 +211279,7 @@
                   "pattern": "^\\[(.*)(,.*)*\\]$",
                   "example": null
                 },
-                "is_not": {
+                "is": {
                   "type": "string",
                   "minLength": 1,
                   "example": null
@@ -254599,7 +254577,7 @@
             "type": "boolean",
             "default": true,
             "deprecated": false,
-            "description": "Allow customers to change their subscription to this plan via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nApplies only for plan-items. This requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription)\n.\n",
+            "description": "Allow customers to change their subscription to this item via the [Self-Serve Portal](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html).\nThis requires the Portal configuration to [allow changing subscriptions](https://www.chargebee.com/docs/2.0/inapp-self-serve-portal.html#allow-change-subscription)\n.\n",
             "example": null
           },
           "included_in_mrr": {
@@ -254727,14 +254705,14 @@
                 "item_id": {
                   "type": "string",
                   "deprecated": false,
-                  "description": "The ID of the item(plan, addon, or charge) associated with this bundle.\n**Note:**\nAt least one plan item must be associated with this bundle.\n",
+                  "description": "The ID of the item(plan, addon, or charge) associated with this bundle.\n**Note:**\nAt least one plan or addon item must be associated with this bundle.\n",
                   "maxLength": 100,
                   "example": null
                 },
                 "item_type": {
                   "type": "string",
                   "deprecated": false,
-                  "description": "Type of item\n\n* addon - A recurring component that can be added to a bundle plan.\n* charge - A non-recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan item should be associated with the bundle.\n",
+                  "description": "Type of item\n\n* addon - A recurring component that can be added to a bundle plan.\n* charge - A non-recurring component that can be added to a bundle plan.\n* plan -\n  An essential component of the bundle plan.\n  **Note:**\n  At least one plan or addon item must be associated with the bundle.\n",
                   "enum": [
                     "plan",
                     "addon",
@@ -292385,26 +292363,22 @@
       },
       "WebhookEndpoint": {
         "type": "object",
-        "description": "A webhook endpoint receives real-time notifications from your Chargebee site when specific events occur, such as invoice generation, payment failures, or subscription updates. It allows your application, server, or third-party service to automatically respond to these changes, eliminating the need for manual checks or polling the API.\nEach webhook endpoint includes details such as a unique ID, target URL, list of subscribed events, and status. You can manage webhook endpoints using the Chargebee dashboard or the API.  \n**Note**\nYou can create up to five webhook endpoints per site.\n",
         "properties": {
           "id": {
             "type": "string",
             "deprecated": false,
-            "description": "A unique identifier for the webhook.\n",
             "maxLength": 40,
             "example": null
           },
           "name": {
             "type": "string",
             "deprecated": false,
-            "description": "The name assigned to the webhook.\n",
             "maxLength": 50,
             "example": null
           },
           "url": {
             "type": "string",
             "deprecated": false,
-            "description": "The full URL of the webhook endpoint.\n",
             "maxLength": 512,
             "example": null
           },
@@ -292412,28 +292386,24 @@
             "type": "boolean",
             "default": false,
             "deprecated": false,
-            "description": "Controls whether card-related resources are included in the webhook payload. Card details are always masked.\n",
             "example": null
           },
           "disabled": {
             "type": "boolean",
             "default": false,
             "deprecated": false,
-            "description": "Indicates whether the webhook endpoint is disabled. If `true`\n, the endpoint is disabled; if `false`\n, it is enabled.\n",
             "example": null
           },
           "primary_url": {
             "type": "boolean",
             "default": false,
             "deprecated": false,
-            "description": "Indicates whether this is the primary webhook endpoint. If only one endpoint exists, it is considered primary by default.\n",
             "example": null
           },
           "api_version": {
             "type": "string",
             "default": "v2",
             "deprecated": false,
-            "description": "Specifies the API version used to format the webhook payload. Make sure this version matches the client library version used by your webhook server.\n\n* v1 - If selected, the webhook payload includes only attributes from API v1 resources.\n* v2 - If selected, the webhook payload includes only attributes from API v2 resources.\n",
             "enum": [
               "v1",
               "v2"
@@ -292443,7 +292413,6 @@
           "chargebee_response_schema_type": {
             "type": "string",
             "deprecated": false,
-            "description": "Indicates the response schema used in the webhook payload, based on the product catalog version configured for the site.  \n**Note**\nThis field is only applicable if the site is in [`compat`](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog-coexistence-ui-changes) mode.\n\n* compat - The webhook payload uses a schema compatible with both Product Catalog 1.0 and 2.0. This is applicable only to sites automatically upgraded to Product Catalog 2.0.\n* plans_addons -\n  The webhook payload follows the [Product Catalog 1.0](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog)\n  schema and uses the [Plans](/docs/api/v2/pcv-1/plans)\n  and [Addons](/docs/api/v2/pcv-1/addons)\n  model.\n* items -\n  The webhook payload follows the [Product Catalog 2.0](https://www.chargebee.com/docs/billing/2.0/product-catalog/product-catalog)\n  schema and uses the [Items API model](/docs/api/items)\n  .\n",
             "enum": [
               "plans_addons",
               "items",
@@ -292454,11 +292423,9 @@
           "enabled_events": {
             "type": "array",
             "deprecated": false,
-            "description": "The types of events that trigger this webhook. For a complete list, see [event types](/docs/api/webhook_endpoints)\n.\n",
             "items": {
               "type": "string",
               "deprecated": false,
-              "description": "The types of events that trigger this webhook. For a complete list, see [event types](/docs/api/webhook_endpoints)\n.\n\n* entitlement_overrides_auto_removed - Triggered when subscription entitlement overrides for a feature are automatically removed after expiry.\n* omnichannel_subscription_item_mrr_updated - Triggered when an omnichannel subscription item's MRR is updated.\n* payment_source_expired - Sent when a payment source for a customer expires.\n* business_ruleset_updated - Triggered when a [business ruleset](/docs/api/business_rulesets) is [updated](/docs/api/business_rulesets/update-a-business-ruleset).\n* payment_succeeded - Sent when the payment is successfully collected.\n* order_ready_to_process - Triggered when an order reaches its order date.\n* price_variant_updated - Triggered when a price variant is updated.\n* subscription_scheduled_changes_removed - Sent when a scheduled change for the subscription is removed.\n* collections_payment_promise_broken - Triggered when a collections payment promise is marked as broken.\n* payment_failed - Sent when an attempt to charge the customer's credit card fails.\n* coupon_codes_deleted - Sent when coupon codes are deleted from a coupon set.\n* customer_changed - Sent when a customer is changed.\n* subscription_scheduled_resumption_removed - Triggered when a scheduled resumption is removed for the subscription.\n* differential_price_deleted - Triggered when a differential price is deleted.\n* card_expired - Sent when a card for a customer expires.\n* omnichannel_one_time_order_created - Triggered when an omnichannel one-time order is created.\n* subscription_canceled_with_backdating - Sent when the subscription is cancelled, with the cancellation backdated. If it is cancelled due to non-payment or a missing card, the reason is available in `cancel_reason`.\n* attached_item_deleted - Triggered when an attached item is deleted.\n* hierarchy_created - Triggered when a hierarchy is created.\n* order_cancelled - Triggered when an order is cancelled.\n* refund_failed - Triggered when a refund attempt fails at the gateway.\n* collections_payment_promise_created - Triggered when a collections payment promise is created.\n* business_ruleset_activated - Triggered when a [business ruleset](/docs/api/business_rulesets) is [activated](/docs/api/business_rulesets/activate-a-business-ruleset), so Chargebee starts evaluating the rules it contains.\n* payment_schedules_cancelled - Event triggered when remaining unpaid payment schedules are cancelled for an invoice.\n* payment_due_reminder - Sent after scheduled days of payment failure\n* authorization_succeeded - Triggered when an authorization transaction is created.\n* order_deleted - Triggered when an order is deleted.\n* payment_initiated - Sent when a payment is initiated via direct debit.\n* order_resent - Triggered when an order is resent.\n* coupon_updated - Sent when a coupon is changed.\n* grant_blocks_updated -\n* item_price_updated - Triggered when an item price is updated.\n* coupon_set_created - Sent when a coupon set is created.\n* subscription_cancelled - Sent when the subscription is cancelled. If it is cancelled due to non-payment or a missing card, the reason is available in `cancel_reason`.\n* subscription_paused - Sent when the subscription is paused.\n* transaction_updated - Triggered when a transaction is updated. For example, when a transaction is removed, when an excess payment is applied to an invoice, or when `amount_capturable` is updated.\n* omnichannel_subscription_created - Triggered when an omnichannel subscription is created.\n* order_created - Triggered when an order is created.\n* invoice_updated - Triggered when changes are made to a finalized invoice, including voiding, deletion, invoice address updates, status changes, and payment changes such as applying or removing a payment, applying or removing a credit, and credit note creation. `pending_invoice_updated` is triggered for changes specific to pending invoices; invoice_updated covers all other invoice changes.\n* unbilled_charges_deleted - Triggered when unbilled charges are deleted.\n* collections_reminder_sequence_completed - Triggered when a collections reminder sequence is completed.\n* business_entity_updated - Sent when a business entity is updated.\n* feature_deleted - Triggered when a feature is deleted.\n* omnichannel_subscription_item_dunning_started - Triggered when an omnichannel subscription item's dunning has started.\n* payment_source_business_entity_changed -\n* feature_archived - Triggered when a feature is archived.\n* attached_item_created - Triggered when an attached item is created.\n* collections_dispute_updated - Triggered when a collections dispute is updated.\n* card_updated - Sent when the card is updated for a customer.\n* gift_unclaimed - Triggered when a new gift is unclaimed and is ready to be claimed.\n* subscription_trial_end_reminder - Sent when the customer's trial period is about to end.\n* hierarchy_deleted - Triggered when a hierarchy is deleted.\n* subscription_changed - Sent after the subscription's recurring items have been changed.\n* gift_scheduled - Triggered when a new gift is created.\n* differential_price_created - Triggered when a differential price is created.\n* invoice_generated_with_backdating - Event triggered when a new invoice is generated with a past date as the invoice date.\n* payment_intent_updated - Sent when a payment intent is updated.\n* pending_invoice_updated - Triggered when you make the following changes to a pending invoice: add a charge, add a non-recurring addon, or delete a line item.\n* promotional_credits_deducted - Sent when promotional credits are deducted for a customer.\n* subscription_ramp_created - Triggered when a subscription ramp is created.\n* omnichannel_subscription_item_cancellation_scheduled - Triggered when an omnichannel subscription item is scheduled for cancellation.\n* subscription_started - Sent when a `future` subscription starts on the scheduled date.\n* credit_note_deleted - Sent when a credit note is deleted.\n* collections_payment_promise_cancelled - Triggered when a collections payment promise is cancelled.\n* credit_note_updated - Sent when a credit note is updated.\n* collections_dispute_resolved - Triggered when a collections dispute is resolved.\n* item_family_created - Triggered when an item family is created.\n* contract_term_terminated - Triggered when a contract term is terminated.\n* contract_term_cancelled - Triggered when a contract term is cancelled.\n* sales_order_created - Triggered when a sales order is created.\n* subscription_cancellation_reminder - Sent when the customer's subscription is nearing its scheduled cancellation date.\n* item_family_deleted - Triggered when an item family is deleted.\n* order_returned - Triggered when an order is marked as returned.\n* item_price_created - Triggered when an item price is created.\n* business_entity_created - Sent when a business entity is created.\n* omnichannel_subscription_item_resumed - Triggered when an omnichannel subscription item is resumed.\n* subscription_renewal_reminder - Sent before each subscription renewal, based on the plan's period.\n* item_family_updated - Triggered when an item family is updated.\n* promotional_credits_added - Sent when promotional credits are added for a customer.\n* business_entity_deleted - Sent when a business entity is deleted.\n* business_rule_activated - Triggered when a [business rule](/docs/api/business_rules) is [activated](/docs/api/business_rules/activate-a-business-rule), so Chargebee starts evaluating its released version.\n* virtual_bank_account_deleted - Sent when a virtual bank account is deleted for a customer.\n* chargeback_won - Triggered when a chargeback is resolved in the merchant's favor.\n* payment_schedules_updated - Event triggered when payment schedules are updated for an invoice.\n* dunning_updated - Sent when dunning is paused for an invoice.\n* payment_source_added - Sent when a payment source is added for a customer.\n* customer_entitlements_updated - Triggered when entitlements for a list of customers are updated.\n* private_note_added - Triggered when a private note is added.\n* subscription_moved_in - Triggered when a subscription is moved from another customer.\n* item_created - Triggered when an item is created.\n* record_purchase_failed - Triggered when an omnichannel record purchase fails.\n* subscription_changes_scheduled - Sent when subscription changes are scheduled for later. The changes are applied at the end of the current term.\n* feature_created - Triggered when a feature is created.\n* coupon_set_deleted - Sent when a coupon set is deleted.\n* item_deleted - Triggered when an item is deleted.\n* coupon_set_updated - Sent when a coupon set is changed.\n* subscription_items_renewed - Sent when one or more subscription items are renewed.\n* subscription_scheduled_cancellation_removed - Sent when a scheduled cancellation is removed for the subscription.\n* business_ruleset_deactivated - Triggered when a [business ruleset](/docs/api/business_rulesets) is [deactivated](/docs/api/business_rulesets/deactivate-a-business-ruleset), so Chargebee stops evaluating it.\n* coupon_created - Sent when a coupon is created.\n* omnichannel_subscription_item_upgraded - Triggered when an omnichannel subscription item is upgraded.\n* order_updated - Triggered when an order is updated.\n* item_price_deleted - Triggered when an item price is deleted.\n* purchase_created - Triggered when a purchase action is completed successfully.\n* gift_cancelled - Triggered when a gift is cancelled.\n* subscription_renewed - Sent when the subscription is renewed from the current term.\n* omnichannel_subscription_item_cancelled - Triggered when an omnichannel subscription item is cancelled.\n* subscription_scheduled_pause_removed - Triggered when a scheduled pause is removed for the subscription.\n* grant_blocks_created -\n* quote_updated - Triggered when a quote is updated.\n* customer_created - Sent when a customer is created. This event occurs when a new customer is created on its own, or when a customer is created automatically during subscription creation.\n* tax_withheld_refunded - Sent when a tax withheld refund is made.\n* alert_status_changed -\n  Triggered when an alert's runtime status for a subscription changes between IN_ALARM and WITHIN_LIMIT.\n  This indicates a change in the subscription's usage relative to the alert threshold and applies only to usage-based billing.\n* coupon_deleted - Sent when a coupon is deleted.\n* order_delivered - Triggered when an order is marked as delivered.\n* differential_price_updated - Triggered when a differential price is updated.\n* subscription_pause_scheduled - Sent when the subscription is scheduled to pause.\n* omnichannel_transaction_created - Triggered when an omnichannel transaction is created.\n* usage_file_ingested - Triggered when a usage file is ingested.\n* collections_payment_promise_fulfilled - Triggered when a collections payment promise is fulfilled.\n* subscription_entitlements_updated - Triggered when subscription entitlements are updated because of a subscription change event.\n* voucher_created - Triggered when a payment voucher is created.\n* entitlement_overrides_removed - Triggered when an override entitlement is removed.\n* subscription_business_entity_changed - Sent when a subscription's business entity is changed.\n* subscription_ramp_drafted - Triggered when a subscription ramp is moved to draft status.\n* add_usages_reminder - Sent every month day before renewal date of plan's period\n* contract_term_created - Triggered when a new contract term is created.\n* subscription_resumed - Sent when the subscription is moved from the paused state to the active state.\n* virtual_bank_account_updated - Sent when the virtual bank account is updated for a customer.\n* chargeback_lost - Triggered when a chargeback is resolved in the cardholder's favor.\n* order_ready_to_ship - Triggered when an order reaches its shipping date.\n* omnichannel_subscription_imported - Triggered when an omnichannel subscription item is imported.\n* payment_source_expiring - Sent when the customer's payment source is expiring soon. Sent 30 days before the expiry date.\n* business_ruleset_deleted -\n* ledger_updated -\n* omnichannel_subscription_item_grace_period_started - Triggered when an omnichannel subscription item's grace period has started.\n* subscription_advance_invoice_schedule_removed - Triggered when a scheduled advance invoice is removed for a subscription.\n* subscription_entitlements_created - Triggered when subscription entitlements are created for a new subscription.\n* card_added - Sent when a card is added for a customer.\n* customer_moved_out - Sent when a customer is copied to another site.\n* gift_updated - Triggered when a gift is updated.\n* payment_schedule_scheme_deleted - Event triggered when a payment schedule scheme is deleted.\n* invoice_generated - Event triggered when a new invoice is generated. In case of metered billing, this event is triggered when a \"Pending\" invoice is closed.\n* customer_deleted - Sent when a customer is deleted.\n* price_variant_created - Triggered when a price variant is created.\n* business_ruleset_created - Triggered when a [business ruleset](/docs/api/business_rulesets) is [created](/docs/api/business_rulesets/create-a-business-ruleset). The ruleset is created with `active` set to `false`, so it is not evaluated until it is activated.\n* customer_moved_in - Sent when a customer is copied from another site.\n* payment_schedule_scheme_created - Event triggered when a new payment schedule scheme is created.\n* contract_term_renewed - Triggered when a contract term is renewed.\n* item_entitlements_removed - Triggered when item entitlements are removed for a feature.\n* item_price_entitlements_updated - Triggered when item price entitlements are updated for a feature.\n* price_variant_deleted - Triggered when a price variant is deleted.\n* token_created - Sent when a token is created.\n* voucher_expired - Triggered when a payment voucher expires.\n* collections_payment_promise_updated - Triggered when a collections payment promise is updated.\n* omnichannel_subscription_item_expired - Triggered when an omnichannel subscription item expires.\n* item_updated - Triggered when an item is updated.\n* feature_activated - Triggered when a feature `status` transitions to `active` for the first time.\n* business_rule_deleted - Triggered when a [business rule](/docs/api/business_rules) is [deleted](/docs/api/business_rules/delete-a-business-rule) and removed from every ruleset it belonged to.\n* unbilled_charges_invoiced - Triggered when unbilled charges are invoiced.\n* omnichannel_subscription_item_renewed - Triggered when an omnichannel subscription item is renewed.\n* gift_claimed - Triggered when a gift is claimed.\n* omnichannel_one_time_order_item_cancelled - Triggered when an omnichannel one-time order item is cancelled.\n* unbilled_charges_voided - Triggered when unbilled charges are voided.\n* collections_reminder_sequence_created - Triggered when a collections reminder sequence is created.\n* omnichannel_subscription_item_scheduled_change_removed - Triggered when a scheduled change for an omnichannel subscription item is removed.\n* subscription_created_with_backdating - Sent when a new subscription is created with backdating.\n* subscription_reactivated - Sent when the subscription is moved from the cancelled state to the active or in_trial state.\n* ledger_account_balance_updated -\n* payment_source_locally_deleted - Sent when a payment source for a customer is removed from Chargebee.\n* authorization_voided - Triggered when an authorization transaction is voided. An authorization can be voided either manually or when blocked funds are released by the gateway after a certain period of time.\n* einvoice_created - Triggered when an e-invoice is created for an invoice or credit note.\n* token_expired - Sent when a token expires.\n* omnichannel_subscription_item_reactivated - Triggered when an omnichannel subscription item is reactivated.\n* omnichannel_subscription_item_updated - Triggered when an omnichannel subscription item is updated.\n* subscription_activated_with_backdating - Sent after the subscription changes to `active` from another `status`, while the change is backdated.\n* invoice_deleted - Event triggered when an invoice is deleted.\n* quote_deleted - Triggered when a quote is deleted.\n* subscription_reactivated_with_backdating - Sent when the subscription is moved from the cancelled state to the active or in_trial state, with a past date.\n* subscription_moved_out - Triggered when a subscription is moved to another customer.\n* subscription_shipping_address_updated - Triggered when a shipping address is added or updated for a subscription.\n* token_consumed - Sent when a token is consumed.\n* transaction_deleted - Triggered when a transaction is deleted.\n* subscription_ramp_deleted - Triggered when a subscription ramp is deleted.\n* subscription_trial_extended - Sent when the trial period of a subscription is extended.\n* coupon_codes_updated - Sent when coupon codes are updated.\n* pending_invoice_created - Event triggered (in the case of metered billing) when a \"Pending\" invoice is created that has usage-related charges or line items to be added, before being closed. This is triggered only when the \"Notify for Pending Invoices\" option is enabled.\n* business_rule_created - Triggered when a [business rule](/docs/api/business_rules) is [created](/docs/api/business_rules/create-a-business-rule).\n* subscription_advance_invoice_schedule_added - Triggered when an advance invoice is scheduled for a subscription.\n* vault_token_updated - Triggered when a vaulted payment method is updated.\n* virtual_bank_account_added - Sent when a virtual bank account is added for a customer.\n* subscription_movement_failed - Triggered when a subscription movement fails.\n* tax_withheld_deleted - Triggered when a tax withheld is deleted.\n* omnichannel_subscription_item_change_scheduled - Triggered when an omnichannel subscription item change is scheduled.\n* entitlement_overrides_updated - Triggered when an override entitlement is updated.\n* payment_refunded - Sent when a payment refund is made.\n* collections_dispute_withdrawn - Triggered when a collections dispute is withdrawn.\n* item_entitlements_updated - Triggered when item entitlements are updated for a feature.\n* payment_source_updated - Sent when the payment source is updated for a customer, or when a role is assigned to the payment source.\n* quote_created - Triggered when a quote is created.\n* feature_reactivated - Triggered when a feature `status` transitions to `active` for the second time or more.\n* credit_note_created - Sent when a credit note is created.\n* retry_segment_assigned - Triggered when an invoice's dunning starts and it matches a retry segment, including the default segment. The invoice is retried under the settings locked in the `invoice_retry_context`.\n* gift_expired - Triggered when a gift expires.\n* transaction_created - Triggered when a transaction is recorded.\n* payment_source_deleted - Sent when a payment source is deleted for a customer.\n* coupon_codes_added - Sent when coupon codes are added to a coupon set.\n* omnichannel_subscription_item_recovered - Triggered when an omnichannel subscription item is recovered from a grace period or dunning.\n* rule_created - Triggered when a rule is created.\n* subscription_activated - Sent after the subscription has been moved from the trial state to the active state.\n* customer_business_entity_changed - Sent when a customer's business entity is changed.\n* omnichannel_subscription_item_changed - Triggered when an omnichannel subscription item is changed.\n* omnichannel_subscription_item_grace_period_expired - Triggered when an omnichannel subscription item's grace period has expired.\n* subscription_ramp_updated - Triggered when a subscription ramp is updated.\n* business_rule_deactivated - Triggered when a [business rule](/docs/api/business_rules) is [deactivated](/docs/api/business_rules/deactivate-a-business-rule), so Chargebee stops evaluating it.\n* item_price_entitlements_removed - Triggered when item price entitlements are removed for a feature.\n* subscription_changed_with_backdating - Sent after the subscription's recurring items have been changed, with the change backdated.\n* rule_updated - Triggered when a rule is updated.\n* mrr_updated - Sent when the MRR or CMRR of a subscription changes.\n* feature_updated - Triggered when a feature is updated.\n* subscription_ramp_applied - Triggered when a subscription ramp is applied.\n* card_deleted - Sent when a card is deleted for a customer.\n* omnichannel_subscription_item_pause_scheduled - Triggered when an omnichannel subscription item is scheduled for pause.\n* sales_order_updated - Triggered when a sales order is updated.\n* subscription_cancellation_scheduled - Sent when a subscription is scheduled to be cancelled at the end of the current term.\n* subscription_deleted - Sent when a subscription has been deleted.\n* voucher_create_failed - Triggered when payment voucher creation fails.\n* collections_reminder_sequence_resumed - Triggered when a collections reminder sequence is resumed.\n* omnichannel_subscription_item_dunning_expired - Triggered when an omnichannel subscription item's dunning has expired.\n* collections_reminder_sequence_paused - Triggered when a collections reminder sequence is paused.\n* vault_token_deleted - Triggered when a vaulted payment method is deleted from the vault.\n* card_expiry_reminder - Sent when the customer's credit card is expiring soon. Sent 30 days before the expiry date.\n* subscription_resumption_scheduled - Triggered when the subscription resumption is scheduled.\n* chargeback_initiated - Triggered when a chargeback is raised against a payment.\n* vault_token_created - Triggered when a payment method is tokenized and stored in the vault.\n* omnichannel_subscription_item_resubscribed - Triggered when an omnichannel subscription item is resubscribed.\n* refund_initiated - Sent when a refund is initiated via direct debit.\n* omnichannel_subscription_item_downgraded - Triggered when an omnichannel subscription item is downgraded.\n* omnichannel_subscription_moved_in - Triggered when an omnichannel subscription is moved to another customer.\n* einvoice_updated - Triggered when an e-invoice is updated (for example when its status or provider responses change).\n* omnichannel_subscription_item_paused - Triggered when an omnichannel subscription item is paused.\n* omnichannel_subscription_item_scheduled_cancellation_removed - Triggered when a scheduled cancellation for an omnichannel subscription item is removed.\n* collections_dispute_created - Triggered when a collections dispute is created.\n* payment_schedules_created - Event triggered when new payment schedules are created for an invoice.\n* subscription_advance_invoice_schedule_updated - Triggered when a scheduled advance invoice is updated for a subscription.\n* email_message_received - Triggered when an email message is received.\n* credit_note_created_with_backdating - Sent when a credit note is created with a past date as the credit note date.\n* unbilled_charges_created - Triggered when unbilled charges are created.\n* rule_deleted - Triggered when a rule is deleted.\n* attached_item_updated - Triggered when an attached item is updated.\n* payment_intent_created - Sent when a payment intent is created.\n* contract_term_completed - Triggered when a contract term is completed.\n* tax_withheld_recorded - Triggered when a tax withheld is recorded for an invoice.\n* business_rule_updated - Triggered when the draft of a [business rule](/docs/api/business_rules) is [updated](/docs/api/business_rules/update-a-business-rule-draft). Only the draft changes, so the version Chargebee evaluates is unaffected. [Releasing](/docs/api/business_rules/release-a-business-rule) the draft and [deleting](/docs/api/business_rules/delete-a-business-rule-draft) it do not send this event.\n* subscription_created - Sent when a new subscription is created.\n",
               "enum": [
                 "coupon_created",
                 "coupon_updated",
