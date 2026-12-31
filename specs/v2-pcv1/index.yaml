@@ -5,9 +5,9 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-29.94df533ac156
-  x-cb-api-version: 2
+  version: 2026-12-30.c26a44551378
   x-cb-product-catalog-version: 1
+  x-cb-api-version: 2
 servers:
   - url: '{protocol}://{site}.{environment}:{port}/api/v2'
     variables:
@@ -157,7 +157,7 @@ tags:
   - name: virtual_bank_accounts
     description: A virtual bank account is a unique account number which is generated so you don't need to share your sensitive bank account details with your users.
   - name: webhook_endpoints
-    description: A webhook endpoint receives real-time notifications from your Chargebee site when specific events occur, such as invoice generation, payment failures, or subscription updates.
+    description: Operations on the `webhook_endpoints` resource.
 paths:
   /subscriptions/{subscription-id}/remove_advance_invoice_schedule:
     post:
@@ -38466,6 +38466,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38473,10 +38477,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38502,6 +38502,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38509,10 +38513,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38538,6 +38538,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38545,10 +38549,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38574,6 +38574,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38581,10 +38585,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38610,6 +38610,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38617,10 +38621,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38646,6 +38646,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38653,10 +38657,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38682,6 +38682,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38689,10 +38693,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38718,6 +38718,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38725,10 +38729,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38754,6 +38754,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38761,10 +38765,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38790,6 +38790,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38797,10 +38801,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38826,6 +38826,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38833,10 +38837,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38862,6 +38862,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38869,10 +38873,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38898,6 +38898,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38905,10 +38909,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38934,6 +38934,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38941,10 +38945,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -38970,6 +38970,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -38977,10 +38981,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39469,6 +39469,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39476,10 +39480,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39505,6 +39505,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39512,10 +39516,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39541,6 +39541,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39548,10 +39552,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39577,6 +39577,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39584,10 +39588,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39613,6 +39613,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39620,10 +39624,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39649,6 +39649,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39656,10 +39660,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39685,6 +39685,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39692,10 +39696,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39721,6 +39721,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39728,10 +39732,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39757,6 +39757,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39764,10 +39768,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39793,6 +39793,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39800,10 +39804,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39829,6 +39829,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39836,10 +39840,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39865,6 +39865,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39872,10 +39876,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -39901,6 +39901,10 @@ paths:
             type: object
             deprecated: false
             properties:
+              is_not:
+                type: string
+                minLength: 1
+                example: null
               in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
@@ -39908,10 +39912,6 @@ paths:
               not_in:
                 type: string
                 pattern: ^\[(.*)(,.*)*\]$
-                example: null
-              is_not:
-                type: string
-                minLength: 1
                 example: null
               is:
                 type: string
@@ -134508,9 +134508,7 @@ paths:
     post:
       tags:
         - webhook_endpoints
-      summary: Delete a webhook endpoint
-      description: |
-        Deletes a webhook endpoint using its unique identifier. Use this API to remove obsolete or inactive webhook endpoints from your Chargebee site. Deleting an endpoint ensures it no longer receives event notifications.
+      summary: Delete a webhook_endpoint
       operationId: delete_a_webhook_endpoint
       parameters:
         - name: chargebee-request-origin-device
@@ -134626,9 +134624,7 @@ paths:
                 properties:
                   webhook_endpoint:
                     $ref: '#/components/schemas/WebhookEndpoint'
-                    description: |
-                      The `webhook_endpoint`
-                      resource object that contains the configuration and details of the created webhook.
+                    description: Resource object representing webhook_endpoint
                 required:
                   - webhook_endpoint
                 example: null
@@ -134700,8 +134696,6 @@ paths:
       tags:
         - webhook_endpoints
       summary: Retrieve a webhook endpoint
-      description: |
-        Retrieves the details of a specific webhook endpoint using its unique identifier. Use this API to inspect an endpoint's configuration, such as the target URL, subscribed events, and authentication settings.
       operationId: retrieve_a_webhook_endpoint
       parameters:
         - name: chargebee-request-origin-device
@@ -134775,9 +134769,7 @@ paths:
                 properties:
                   webhook_endpoint:
                     $ref: '#/components/schemas/WebhookEndpoint'
-                    description: |
-                      The `webhook_endpoint`
-                      resource object that contains the configuration and details of the created webhook.
+                    description: Resource object representing webhook_endpoint
                 required:
                   - webhook_endpoint
                 example: null
@@ -134847,9 +134839,7 @@ paths:
     post:
       tags:
         - webhook_endpoints
-      summary: Update webhook endpoint
-      description: |
-        Updates the configuration of an existing webhook endpoint using its unique identifier. You can use this API to change properties such as the name, URL, subscribed events, authentication credentials, or API version. This is useful when rotating endpoints, updating destination URLs, or modifying which events your system listens to.
+      summary: Update a webhook_endpoint
       operationId: update_a_webhook_endpoint
       parameters:
         - name: chargebee-request-origin-device
@@ -134964,19 +134954,12 @@ paths:
                 name:
                   type: string
                   deprecated: false
-                  description: |
-                    A name to identify the webhook endpoint.
                   maxLength: 50
                   example: null
                 api_version:
                   type: string
                   default: v2
                   deprecated: false
-                  description: |
-                    The API version used to format the webhook payload. Ensure this version matches the client library used by your webhook server.
-
-                    * v1 - If selected, the payload includes only attributes from API v1 resources.
-                    * v2 - If selected, the payload includes only attributes from API v2 resources.
                   enum:
                     - v1
                     - v2
@@ -134984,56 +134967,36 @@ paths:
                 url:
                   type: string
                   deprecated: false
-                  description: |
-                    The target URL where webhook notifications will be sent.  
-                    **Note**
-                    Only URL ports `80`, `443`, `8080`, or `8443` are allowed.
                   maxLength: 512
                   example: null
                 primary_url:
                   type: boolean
                   default: false
                   deprecated: false
-                  description: |
-                    Controls whether card-related resources are included in the webhook payload. Card details are always masked.
                   example: null
                 send_card_resource:
                   type: boolean
                   default: false
                   deprecated: false
-                  description: |
-                    Specifies whether card-related resources should be included in the webhook payload.
                   example: null
                 basic_auth_password:
                   type: string
                   deprecated: false
-                  description: |
-                    The password used for basic authentication to secure webhook delivery.
                   maxLength: 250
                   example: null
                 basic_auth_username:
                   type: string
                   deprecated: false
-                  description: |
-                    Username for basic authentication used to secure webhook delivery.
                   maxLength: 250
                   example: null
                 disabled:
                   type: boolean
                   default: false
                   deprecated: false
-                  description: |
-                    Indicates whether the webhook endpoint is disabled. Set to `true`
-                    to disable the endpoint, set to `false`
-                    to enable the endpoint.
                   example: null
                 enabled_events:
                   type: array
                   deprecated: false
-                  description: |
-                    A list of event types that trigger this webhook.  
-                    **Note**
-                    If this field is left empty, the webhook will enable [all event types](/docs/api/v2/pcv-1/webhook_endpoints) by default.
                   items:
                     type: string
                     deprecated: false
@@ -135234,9 +135197,7 @@ paths:
                 properties:
                   webhook_endpoint:
                     $ref: '#/components/schemas/WebhookEndpoint'
-                    description: |
-                      The `webhook_endpoint`
-                      resource object that contains the configuration and details of the created webhook.
+                    description: Resource object representing webhook_endpoint
                 required:
                   - webhook_endpoint
                 example: null
@@ -135308,8 +135269,6 @@ paths:
       tags:
         - webhook_endpoints
       summary: List webhook endpoints
-      description: |
-        Retrieves all webhook endpoints configured on your Chargebee site. The response includes each endpoint's ID, name, and target URL. Use this API to view, audit, or manage the list of webhook endpoints currently active or configured in your site.
       operationId: list_webhook_endpoints
       parameters:
         - name: chargebee-request-origin-device
@@ -135365,31 +135324,29 @@ paths:
             pattern: ^((([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])\.){3}([0-9]|[1-9][0-9]|1[0-9]{2}|2[0-4][0-9]|25[0-5])$|^(([a-fA-F]|[a-fA-F][a-fA-F0-9\-]*[a-fA-F0-9])\.)*([A-Fa-f]|[A-Fa-f][A-Fa-f0-9\-]*[A-Fa-f0-9])$|^(?:(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){6})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:::(?:(?:(?:[0-9a-fA-F]{1,4})):){5})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){4})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,1}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){3})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,2}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:(?:[0-9a-fA-F]{1,4})):){2})(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,3}(?:(?:[0-9a-fA-F]{1,4})))?::(?:(?:[0-9a-fA-F]{1,4})):)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,4}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9]))\.){3}(?:(?:25[0-5]|(?:[1-9]|1[0-9]|2[0-4])?[0-9])))))))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,5}(?:(?:[0-9a-fA-F]{1,4})))?::)(?:(?:[0-9a-fA-F]{1,4})))|(?:(?:(?:(?:(?:(?:[0-9a-fA-F]{1,4})):){0,6}(?:(?:[0-9a-fA-F]{1,4})))?::)))))$
         - name: limit
           in: query
-          description: |
-            The number of resources to be returned.
           required: false
           deprecated: false
+          $ref: '#/components/parameters/limit'
           style: form
           explode: true
           schema:
             type: integer
             format: int32
             default: 10
+            description: The number of resources to be returned.
             maximum: 100
             minimum: 1
             example: null
         - name: offset
           in: query
-          description: |
-            Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set `offset`
-            to the value of `next_offset`
-            obtained in the previous iteration of the API call.
           required: false
           deprecated: false
+          $ref: '#/components/parameters/offset'
           style: form
           explode: true
           schema:
             type: string
+            description: Determines your position in the list for pagination. To ensure that the next page is retrieved correctly, always set 'offset' to the value of 'next_offset' obtained in the previous iteration of the API call.
             maxLength: 1000
             example: null
       responses:
@@ -135414,8 +135371,7 @@ paths:
                     example: null
                   next_offset:
                     type: string
-                    description: |
-                      This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
+                    description: This attribute is returned only if more resources are present. To fetch the next set of resources use this value for the input parameter `offset`.
                     maxLength: 1000
                     example: null
                 required:
@@ -135487,9 +135443,7 @@ paths:
     post:
       tags:
         - webhook_endpoints
-      summary: Create a webhook endpoint
-      description: |
-        Create a new webhook endpoint on your Chargebee Site.
+      summary: Create a webhook_endpoint
       operationId: create_a_webhook_endpoint
       parameters:
         - name: chargebee-request-origin-device
@@ -135594,19 +135548,12 @@ paths:
                 name:
                   type: string
                   deprecated: false
-                  description: |
-                    A name to identify the webhook endpoint.
                   maxLength: 50
                   example: null
                 api_version:
                   type: string
                   default: v2
                   deprecated: false
-                  description: |
-                    The API version used to format the webhook payload. Ensure this version matches the client library used by your webhook server
-
-                    * v1 - If selected, the payload includes only attributes from API v1 resources.
-                    * v2 - If selected, the payload includes only attributes from API v2 resources.
                   enum:
                     - v1
                     - v2
@@ -135614,67 +135561,36 @@ paths:
                 url:
                   type: string
                   deprecated: false
-                  description: |
-                    The target URL where webhook notifications will be sent.  
-                    **Note**
-                    Only URL ports `80`, `443`, `8080`, or `8443` are allowed.
                   maxLength: 512
                   example: null
                 primary_url:
                   type: boolean
                   default: false
                   deprecated: false
-                  description: |
-                    Indicates whether this webhook is marked as the primary endpoint. If only one exists, it is primary by default.
                   example: null
                 disabled:
                   type: boolean
                   default: false
                   deprecated: false
-                  description: |
-                    Indicates whether the webhook endpoint is disabled. Set to `true`
-                    to disable the endpoint, set to `false`
-                    to enable the endpoint.
                   example: null
                 basic_auth_password:
                   type: string
                   deprecated: false
-                  description: |
-                    The password used for basic authentication to secure webhook delivery.
                   maxLength: 250
                   example: null
                 basic_auth_username:
                   type: string
                   deprecated: false
-                  description: |
-                    Username for basic authentication used to secure webhook delivery.
                   maxLength: 250
                   example: null
                 send_card_resource:
                   type: boolean
                   default: false
                   deprecated: false
-                  description: |
-                    Controls whether card-related resources are included in the webhook payload. Card details are always masked.
                   example: null
                 chargebee_response_schema_type:
                   type: string
                   deprecated: false
-                  description: |
-                    Indicates the response schema used in the webhook payload, based on the product catalog version configured for the site.  
-                    **Note**
-                    This field is only applicable if the site is in [`compat`](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog-coexistence-ui-changes) mode.
-
-                    * items -
-                      The webhook payload follows the [Product Catalog 2.0](https://www.chargebee.com/docs/billing/2.0/product-catalog/product-catalog)
-                      schema and uses the [Items API model](/docs/api/items)
-                      .
-                    * compat - The webhook payload uses a schema compatible with both Product Catalog 1.0 and 2.0. This is applicable only to sites automatically upgraded to Product Catalog 2.0.
-                    * plans_addons -
-                      The webhook payload follows the [Product Catalog 1.0](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog)
-                      schema and uses the [Plans](/docs/api/v2/pcv-1/plans)
-                      and [Addons](/docs/api/v2/pcv-1/addons)
-                      model.
                   enum:
                     - plans_addons
                     - items
@@ -135683,10 +135599,6 @@ paths:
                 enabled_events:
                   type: array
                   deprecated: false
-                  description: |
-                    A list of event types that trigger this webhook.  
-                    **Note**
-                    If this field is left empty, the webhook will enable [all event types](/docs/api/v2/pcv-1/webhook_endpoints) by default.
                   items:
                     type: string
                     deprecated: false
@@ -135890,9 +135802,7 @@ paths:
                 properties:
                   webhook_endpoint:
                     $ref: '#/components/schemas/WebhookEndpoint'
-                    description: |
-                      The `webhook_endpoint`
-                      resource object that contains the configuration and details of the created webhook.
+                    description: Resource object representing webhook_endpoint
                 required:
                   - webhook_endpoint
                 example: null
@@ -184060,65 +183970,41 @@ components:
       example: null
     WebhookEndpoint:
       type: object
-      description: |
-        A webhook endpoint receives real-time notifications from your Chargebee site when specific events occur, such as invoice generation, payment failures, or subscription updates. It allows your application, server, or third-party service to automatically respond to these changes, eliminating the need for manual checks or polling the API.
-        Each webhook endpoint includes details such as a unique ID, target URL, list of subscribed events, and status. You can manage webhook endpoints using the Chargebee dashboard or the API.  
-        **Note**
-        You can create up to five webhook endpoints per site.
       properties:
         id:
           type: string
           deprecated: false
-          description: |
-            A unique identifier for the webhook.
           maxLength: 40
           example: null
         name:
           type: string
           deprecated: false
-          description: |
-            The name assigned to the webhook.
           maxLength: 50
           example: null
         url:
           type: string
           deprecated: false
-          description: |
-            The full URL of the webhook endpoint.
           maxLength: 512
           example: null
         send_card_resource:
           type: boolean
           default: false
           deprecated: false
-          description: |
-            Controls whether card-related resources are included in the webhook payload. Card details are always masked.
           example: null
         disabled:
           type: boolean
           default: false
           deprecated: false
-          description: |
-            Indicates whether the webhook endpoint is disabled. If `true`
-            , the endpoint is disabled; if `false`
-            , it is enabled.
           example: null
         primary_url:
           type: boolean
           default: false
           deprecated: false
-          description: |
-            Indicates whether this is the primary webhook endpoint. If only one endpoint exists, it is considered primary by default.
           example: null
         api_version:
           type: string
           default: v2
           deprecated: false
-          description: |
-            Specifies the API version used to format the webhook payload. Make sure this version matches the client library version used by your webhook server.
-
-            * v1 - If selected, the webhook payload includes only attributes from API v1 resources.
-            * v2 - If selected, the webhook payload includes only attributes from API v2 resources.
           enum:
             - v1
             - v2
@@ -184126,21 +184012,6 @@ components:
         chargebee_response_schema_type:
           type: string
           deprecated: false
-          description: |
-            Indicates the response schema used in the webhook payload, based on the product catalog version configured for the site.  
-            **Note**
-            This field is only applicable if the site is in [`compat`](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog-coexistence-ui-changes) mode.
-
-            * items -
-              The webhook payload follows the [Product Catalog 2.0](https://www.chargebee.com/docs/billing/2.0/product-catalog/product-catalog)
-              schema and uses the [Items API model](/docs/api/items)
-              .
-            * compat - The webhook payload uses a schema compatible with both Product Catalog 1.0 and 2.0. This is applicable only to sites automatically upgraded to Product Catalog 2.0.
-            * plans_addons -
-              The webhook payload follows the [Product Catalog 1.0](https://www.chargebee.com/docs/billing/1.0/product-catalog/product-catalog)
-              schema and uses the [Plans](/docs/api/v2/pcv-1/plans)
-              and [Addons](/docs/api/v2/pcv-1/addons)
-              model.
           enum:
             - plans_addons
             - items
@@ -184149,193 +184020,9 @@ components:
         enabled_events:
           type: array
           deprecated: false
-          description: |
-            The types of events that trigger this webhook. For a complete list, see [event types](/docs/api/v2/pcv-1/webhook_endpoints)
-            .
           items:
             type: string
             deprecated: false
-            description: |
-              The types of events that trigger this webhook. For a complete list, see [event types](/docs/api/v2/pcv-1/webhook_endpoints)
-              .
-
-              * order_ready_to_ship - Triggered when an order reaches its shipping date
-              * omnichannel_subscription_imported - Triggered when an omnichannel subscription is imported
-              * payment_source_expiring - Sent when the customer's payment source is expiring soon. Sent 30 days before the expiry date.
-              * omnichannel_subscription_item_grace_period_started - Triggered when an omnichannel subscription item's grace period has started
-              * plan_updated - Sent when a plan is changed.
-              * subscription_advance_invoice_schedule_removed - Triggered when scheduled advance invoice is removed for a subscription.
-              * plan_deleted - Sent when a plan is deleted.
-              * card_added - Sent when a card is added for a customer.
-              * customer_moved_out - Sent when a customer is copied to another site
-              * gift_updated - Triggered when a gift is updated
-              * payment_source_expired - Sent when a payment source for a customer is expired
-              * invoice_generated - Event triggered when a new invoice is generated. In case of metered billing, this event is triggered when a "Pending" invoice is closed.
-              * customer_deleted - Sent when a customer is deleted
-              * plan_created - Sent when a plan is created.
-              * customer_moved_in - Sent when a customer is copied from another site
-              * payment_succeeded - Sent when the payment is successfully collected
-              * order_ready_to_process - Triggered when an order reaches its order date
-              * subscription_scheduled_changes_removed - Sent when scheduled change for the subscription is removed.
-              * contract_term_renewed - Triggered when new contract term is renewed
-              * payment_failed - Sent when an attempt to charge the customer's credit card fails
-              * coupon_codes_deleted - Sent when coupon codes are deleted in coupon set
-              * token_created - Sent when a Token is created
-              * customer_changed - Sent when a customer is changed
-              * subscription_scheduled_resumption_removed - Triggered when scheduled resumption is removed for the subscription.
-              * card_expired - Sent when a card for a customer is expired
-              * voucher_expired - Triggered when a payment voucher is expired
-              * omnichannel_one_time_order_created - Triggered when an omnichannel one time order is created
-              * addon_created - Sent when an addon is created.
-              * subscription_canceled_with_backdating - Sent when the subscription gets cancelled. If cancelled due to non payment or card not present, the subscription will have the possible reason as 'cancel_reason'.
-              * omnichannel_subscription_item_expired - Triggered when an omnichannel subscription item is expired
-              * hierarchy_created - Triggered when a hierarchy is created
-              * order_cancelled - Triggered when an order is cancelled
-              * refund_failed - Triggered when a refund attempt fails at the gateway.
-              * addon_deleted - Sent when an addon is deleted.
-              * unbilled_charges_invoiced - Triggered when unbilled charges are invoiced
-              * omnichannel_subscription_item_renewed - Triggered when an omnichannel subscription item is renewed
-              * authorization_succeeded - Triggered when an authorization transaction is created.
-              * gift_claimed - Triggered when a gift is claimed
-              * omnichannel_one_time_order_item_cancelled - Triggered when an omnichannel one time order item is cancelled
-              * order_deleted - Triggered when an order is deleted
-              * payment_initiated - Sent when a payment is initiated via direct debit
-              * unbilled_charges_voided - Triggered when unbilled charges are voided
-              * omnichannel_subscription_item_scheduled_change_removed - Triggered when an omnichannel subscription item scheduled change is removed
-              * order_resent - Triggered when an order is resent
-              * subscription_created_with_backdating - Sent when a new subscription is created with backdating.
-              * subscription_reactivated - Sent when the subscription is moved from cancelled state to active or in_trial state
-              * coupon_updated - Sent when a coupon is changed.
-              * payment_source_locally_deleted - Sent when a payment source for a customer is removed from Chargebee
-              * authorization_voided - Triggered when an authorization transaction is voided. Authorization can be voided either manually or when blocked funds are released by the gateway after a certain period of time.
-              * coupon_set_created - Sent when a coupon set is created
-              * einvoice_created - Triggered when an e-invoice is created for an invoice or credit note.
-              * subscription_cancelled - Sent when the subscription gets cancelled. If cancelled due to non payment or card not present, the subscription will have the possible reason as 'cancel_reason'.
-              * subscription_paused - Sent when the subscription is paused.
-              * token_expired - Sent when a Token is expired
-              * transaction_updated - Triggered when a transaction is updated. E.g. (1) When a transaction is removed, (2) or when an excess payment is applied on an invoice, (3) or when amount_capturable gets updated.
-              * omnichannel_subscription_item_reactivated - Triggered when an omnichannel subscription item is reactivated
-              * subscription_activated_with_backdating - Sent after the subscription changes to `active` from another `status`, while the change is backdated.
-              * invoice_deleted - Event triggered when an invoice is deleted.
-              * omnichannel_subscription_created - Triggered when an omnichannel subscription is created
-              * order_created - Triggered when an order is created
-              * quote_deleted - Triggered when a quote is deleted
-              * subscription_reactivated_with_backdating - Sent when the subscription is moved from cancelled state to active or in_trial state with past date
-              * invoice_updated - Triggered when the invoice's shipping/billing address is updated, if the invoice is voided, or when the amount due is modified due to payments applied/removed.
-              * unbilled_charges_deleted - Triggered when unbilled charges are deleted
-              * subscription_moved_out - Triggered when a subscription is moved to another customer
-              * subscription_shipping_address_updated - Triggered when shipping address is added or updated for a subscription.
-              * token_consumed - Sent when a Token is consumed
-              * transaction_deleted - Triggered when a transaction is deleted.
-              * subscription_ramp_deleted - Triggered when a subscription ramp is deleted.
-              * subscription_trial_extended - Trial Extension
-              * coupon_codes_updated - Sent when coupon codes are updated
-              * omnichannel_subscription_item_dunning_started - Triggered when an omnichannel subscription item's dunning has started
-              * pending_invoice_created - Event triggered (in the case of metered billing) when a "Pending" invoice is created that has usage related charges or line items to be added, before being closed. This is triggered only when the "Notify for Pending Invoices" option is enabled.
-              * card_updated - Sent when the card is updated for a customer.
-              * gift_unclaimed - Triggered when a new gift is unclaimed and is ready to be claimed
-              * subscription_advance_invoice_schedule_added - Triggered when advance invoice is scheduled for a subscription.
-              * subscription_trial_end_reminder - Sent when the customer's trial period is about to end.
-              * hierarchy_deleted - Triggered when a hierarchy is deleted
-              * subscription_changed - Sent after the subscription's recurring items have been changed
-              * vault_token_updated - Triggered when a vaulted payment method is updated.
-              * gift_scheduled - Triggered when a new gift is created
-              * invoice_generated_with_backdating - Event triggered when a new invoice is generated with past date as invoice date.
-              * payment_intent_updated - Sent when a payment intent is updated
-              * virtual_bank_account_added - Sent when a virtual bank account is added for a customer.
-              * subscription_movement_failed - Triggered when a subscription movement fails
-              * tax_withheld_deleted - Triggered when a tax withheld is deleted
-              * omnichannel_subscription_item_change_scheduled - Triggered when an omnichannel subscription item change is scheduled
-              * pending_invoice_updated - Event triggered when the option "Notify and wait to close invoices" is enabled, and the 'Pending' invoice is updated.
-              * promotional_credits_deducted - Sent when promotional credits are deducted for a customer
-              * payment_refunded - Sent when a payment refund is made
-              * subscription_ramp_created - Triggered when a subscription ramp is created.
-              * omnichannel_subscription_item_cancellation_scheduled - Triggered when an omnichannel subscription item is scheduled for cancellation
-              * subscription_started - Sent when a 'future' subscription gets started at the scheduled date.
-              * credit_note_deleted - Sent when a credit note is deleted
-              * payment_source_updated - Sent when the payment source is updated for a customer or when role is assigned to the payment source.
-              * credit_note_updated - Sent when a credit note is updated
-              * quote_created - Triggered when a quote is created
-              * credit_note_created - Sent when a credit note is created
-              * retry_segment_assigned - Triggered when an invoice's dunning starts and it matches a retry segment, including the default segment. The invoice is retried under the settings locked in the `invoice_retry_context`.
-              * gift_expired - Triggered when a gift expires
-              * transaction_created - Triggered when a transaction is recorded
-              * contract_term_terminated - Triggered when contract term is terminated
-              * payment_source_deleted - Sent when a payment source is deleted for a customer
-              * contract_term_cancelled - Triggered when contract term is cancelled
-              * sales_order_created - Triggered when a sales order is created
-              * subscription_cancellation_reminder - Sent when the customer's subscription is nearing its scheduled cancellation date.
-              * coupon_codes_added - Sent when coupon codes are added in coupon set
-              * order_returned - Triggered when an order is marked as returned
-              * rule_created - Triggered when a rule is created
-              * subscription_activated - Sent after the subscription has been moved from trial to active state
-              * omnichannel_subscription_item_resumed - Triggered when an omnichannel subscription item is resumed
-              * subscription_renewal_reminder - Sent before each subscription's renewal based on plan's period
-              * omnichannel_subscription_item_changed - Triggered when an omnichannel subscription item is changed
-              * omnichannel_subscription_item_grace_period_expired - Triggered when an omnichannel subscription item's grace period has expired
-              * subscription_ramp_updated - Triggered when a subscription ramp is updated.
-              * promotional_credits_added - Sent when promotional credits are added for a customer
-              * virtual_bank_account_deleted - Sent when a virtual bank account is deleted for a customer.
-              * chargeback_won - Triggered when a chargeback is resolved in the merchant's favor.
-              * dunning_updated - Sent when dunning is paused for an invoice
-              * subscription_changed_with_backdating - Sent after the subscription's recurring items have been changed with backdated date
-              * rule_updated - Triggered when a rule is updated
-              * mrr_updated - Sent when either of MRR or CMRR of a subscription changes
-              * payment_source_added - Sent when a payment source is added for a customer.
-              * subscription_ramp_applied - Triggered when a subscription ramp is applied.
-              * card_deleted - Sent when a card is deleted for a customer
-              * omnichannel_subscription_item_pause_scheduled - Triggered when an omnichannel subscription item is scheduled for pause
-              * sales_order_updated - Triggered when a sales order is updated
-              * subscription_cancellation_scheduled - Sent when subscription is scheduled to cancel at end of current term
-              * subscription_deleted - Sent when a subscription has been deleted
-              * subscription_moved_in - Triggered when a subscription is moved from another customer
-              * record_purchase_failed - Triggered when an omnichannel record purchase fails
-              * subscription_changes_scheduled - Sent when subscription changes are scheduled for later. Changes will be applied at the end of current term.
-              * voucher_create_failed - Triggered when payment voucher creation fails
-              * omnichannel_subscription_item_dunning_expired - Triggered when an omnichannel subscription item's dunning has expired
-              * vault_token_deleted - Triggered when a vaulted payment method is deleted from the vault.
-              * coupon_set_deleted - Sent when a coupon set is deleted
-              * coupon_set_updated - Sent when a coupon set is changed
-              * addon_updated - Sent when an addon is changed.
-              * subscription_items_renewed - Sent when one or more Subscription Items are renewed
-              * subscription_scheduled_cancellation_removed - Sent when scheduled cancellation is removed for the subscription.
-              * card_expiry_reminder - Sent when the customer's credit card is expiring soon. Sent 30 days before the expiry date.
-              * coupon_created - Sent when a coupon is created.
-              * subscription_resumption_scheduled - Triggered when the subscription resumption is scheduled.
-              * omnichannel_subscription_item_upgraded - Triggered when an omnichannel subscription item is upgraded
-              * order_updated - Triggered when an order is updated
-              * chargeback_initiated - Triggered when a chargeback is raised against a payment.
-              * vault_token_created - Triggered when a payment method is tokenized and stored in the vault.
-              * omnichannel_subscription_item_resubscribed - Triggered when an omnichannel subscription item is resubscribed
-              * refund_initiated - Sent when a refund is initiated via direct debit
-              * omnichannel_subscription_item_downgraded - Triggered when an omnichannel subscription item is downgraded
-              * einvoice_updated - Triggered when an e-invoice is updated (for example when its status or provider responses change).
-              * gift_cancelled - Triggered when a gift is cancelled.
-              * subscription_renewed - Sent when the subscription is renewed from the current term.
-              * omnichannel_subscription_item_cancelled - Triggered when an omnichannel subscription item is cancelled
-              * subscription_scheduled_pause_removed - Triggered when scheduled pause is removed for the subscription.
-              * omnichannel_subscription_item_paused - Triggered when an omnichannel subscription item is paused
-              * omnichannel_subscription_item_scheduled_cancellation_removed - Triggered when an omnichannel subscription item scheduled cancellation is removed
-              * quote_updated - Triggered when a quote is updated
-              * customer_created - Sent when a customer is created. This event happens when only a new customer is created or when a customer is automatically created during new subscription creation.
-              * tax_withheld_refunded - Sent when a tax withheld refund is made
-              * coupon_deleted - Sent when a coupon is deleted.
-              * order_delivered - Triggered when an order is marked as delivered
-              * subscription_pause_scheduled - Sent when the subscription is scheduled to pause.
-              * subscription_advance_invoice_schedule_updated - Triggered when scheduled advance invoice is updated for a subscription.
-              * voucher_created - Triggered when a payment voucher is created
-              * credit_note_created_with_backdating - Sent when a credit note is created with past date as credit note date
-              * unbilled_charges_created - Triggered when unbilled charges are created
-              * subscription_ramp_drafted - Triggered when a subscription ramp is moved to draft status.
-              * rule_deleted - Triggered when a rule is deleted
-              * payment_intent_created - Sent when a payment intent is created
-              * contract_term_created - Triggered when new contract term is created
-              * contract_term_completed - Triggered when contract term is completed
-              * tax_withheld_recorded - Triggered when a tax withheld is recorded for an invoice
-              * subscription_resumed - Sent when the subscription is moved from paused state to active state
-              * virtual_bank_account_updated - Sent when the virtual bank account is updated for a customer.
-              * chargeback_lost - Triggered when a chargeback is resolved in the cardholder's favor.
-              * subscription_created - Sent when a new subscription is created.
             enum:
               - plan_created
               - plan_updated
