@@ -5,7 +5,7 @@ info:
     name: Chargebee Support
     url: https://www.chargebee.com
     email: support@chargebee.com
-  version: 2026-12-30.c26a44551378
+  version: 2026-12-31.2578f17fe1aa
   x-cb-api-version: 2
   x-cb-product-catalog-version: 2
 servers:
@@ -223863,6 +223863,7 @@ components:
             * differential_price_created - Triggered when a differential price is created
             * subscription_created - Sent when a new subscription is created.
             * collections_dispute_updated - Triggered when a collections dispute is updated.
+            * price_ramp_updated - Triggered when a price ramp is updated.
             * payment_initiated - Sent when a payment is initiated via direct debit
             * quote_updated - Triggered when quote is updated
             * payment_source_added - Sent when a payment source is added for a customer.
@@ -223969,6 +223970,7 @@ components:
             * coupon_deleted - Sent when a coupon is deleted.
             * collections_payment_promise_broken - Triggered when a collections payment promise is marked as broken.
             * quote_deleted - Triggered when quote is deleted
+            * price_ramp_deleted - Triggered when a price ramp is deleted.
             * card_updated - Sent when the card is updated for a customer.
             * coupon_created - Sent when a coupon is created.
             * quote_created - Triggered when quote is created
@@ -223990,6 +223992,7 @@ components:
             * gift_cancelled - Triggered when a gift is cancelled.
             * entitlement_overrides_auto_removed - Triggered when Subscription entitlements overrides for a feature are auto removed after expiry
             * omnichannel_subscription_moved_in - Triggered when an omnichannel subscription is moved to another customer
+            * price_ramp_created - Triggered when a price ramp is created.
             * omnichannel_subscription_item_downgraded - Triggered when an omnichannel subscription item is downgraded
             * ledger_updated - Triggered when a batch of [ledger_operations](/docs/api/ledger_operations) is persisted for a subscription unit. The event content includes the related `ledger_operations`, `ledger_account_balance`, `grant_blocks`, and `ledger_entries`.
             * payment_source_deleted - Sent when a payment source is deleted for a customer
@@ -233624,6 +233627,8 @@ components:
         price_ramp_id:
           type: string
           deprecated: false
+          description: |
+            The `id` of the [price ramp](/docs/api/price_ramps) linked to this item price. Present only when a price ramp is linked to the item price.
           maxLength: 100
           example: null
         proration_type:
@@ -273975,8 +273980,12 @@ webhooks:
           description: Webhook received successfully
       deprecated: true
   price_ramp_updated:
+    description: |
+      Triggered when a price ramp is updated.
     post:
       summary: Triggered when a price ramp is updated.
+      description: |
+        Triggered when a price ramp is updated.
       operationId: onPrice_ramp_updatedWebhook
       requestBody:
         description: Payload for price_ramp_updated event
@@ -276083,8 +276092,12 @@ webhooks:
           description: Webhook received successfully
       deprecated: false
   price_ramp_created:
+    description: |
+      Triggered when a price ramp is created.
     post:
       summary: Triggered when a price ramp is created.
+      description: |
+        Triggered when a price ramp is created.
       operationId: onPrice_ramp_createdWebhook
       requestBody:
         description: Payload for price_ramp_created event
@@ -276437,8 +276450,12 @@ webhooks:
           description: Webhook received successfully
       deprecated: false
   price_ramp_deleted:
+    description: |
+      Triggered when a price ramp is deleted.
     post:
       summary: Triggered when a price ramp is deleted.
+      description: |
+        Triggered when a price ramp is deleted.
       operationId: onPrice_ramp_deletedWebhook
       requestBody:
         description: Payload for price_ramp_deleted event
